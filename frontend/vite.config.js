@@ -6,7 +6,9 @@ export default defineConfig({
     rolldownOptions: {
       input: {
         home: fileURLToPath(new URL('./index.html', import.meta.url)),
-        recover: fileURLToPath(new URL('./recover/index.html', import.meta.url)),
+        recover: fileURLToPath(
+          new URL('./recover/index.html', import.meta.url),
+        ),
       },
     },
   },

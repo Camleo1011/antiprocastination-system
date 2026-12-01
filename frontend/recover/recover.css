@@ -35,16 +35,16 @@
 }
 
 .icon-target {
-  --icon: url("./icons/target.svg");
+  --icon: url('./icons/target.svg');
 }
 
 .icon-success {
-  --icon: url("./icons/success.svg");
+  --icon: url('./icons/success.svg');
   color: var(--notice-icon);
 }
 
 .icon-error {
-  --icon: url("./icons/error.svg");
+  --icon: url('./icons/error.svg');
   width: 16px;
   height: 16px;
 }
