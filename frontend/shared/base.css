@@ -1,6 +1,11 @@
 :root {
   color-scheme: light;
-  font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    sans-serif;
   line-height: 1.5;
   --page: #f5f7fa;
   --mobile-page: #fff;
@@ -88,7 +93,7 @@ input {
   background: var(--surface);
 }
 
-input[aria-invalid="true"] {
+input[aria-invalid='true'] {
   border-color: var(--error-border);
   box-shadow: inset 0 0 0 1px var(--error-border);
 }

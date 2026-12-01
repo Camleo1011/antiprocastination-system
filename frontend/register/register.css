@@ -8,8 +8,8 @@
 
 /* ---------- Header (mismo diseño que recover) ---------- */
 .site-header {
-  display: flex;                    /* por dentro acomoda al logo con flexbox */
-  justify-content: center;          /* escritorio: logo centrado */
+  display: flex; /* por dentro acomoda al logo con flexbox */
+  justify-content: center; /* escritorio: logo centrado */
   padding: 56px 16px 0;
 }
 
@@ -24,7 +24,7 @@
   color: var(--text);
   font-size: 1.125rem;
   font-weight: 700;
-  text-decoration: none;            /* base.css subraya todos los <a> */
+  text-decoration: none; /* base.css subraya todos los <a> */
 }
 
 .brand-mark {
@@ -33,13 +33,13 @@
   justify-content: center;
   border-radius: 8px;
   background: var(--accent);
-  color: var(--on-accent);          /* el SVG usa currentColor */
+  color: var(--on-accent); /* el SVG usa currentColor */
 }
 
 /* ---------- Skip link ---------- */
 .skip-link {
   position: absolute;
-  top: -100px;                      /* fuera de la pantalla… */
+  top: -100px; /* fuera de la pantalla… */
   left: 16px;
   padding: 8px 12px;
   border-radius: 8px;
@@ -48,14 +48,14 @@
 }
 
 .skip-link:focus {
-  top: 8px;                         /* …hasta que recibe el foco */
+  top: 8px; /* …hasta que recibe el foco */
 }
 
 /* ---------- Tarjeta ---------- */
 .register {
   /* min(): 440px, o el ancho de la pantalla menos 32px si es más chica */
   width: min(440px, calc(100% - 32px));
-  margin: 40px auto;                /* auto a los lados = centrado */
+  margin: 40px auto; /* auto a los lados = centrado */
   padding: 32px 31px 31px;
   border: 1px solid var(--border);
   border-radius: 12px;
@@ -65,7 +65,7 @@
 
 .register h1 {
   margin: 0 0 12px;
-  font-size: 1.875rem;              /* 30px */
+  font-size: 1.875rem; /* 30px */
   line-height: 1.2;
 }
 
@@ -73,7 +73,7 @@
 .hint {
   margin: 0;
   color: var(--muted);
-  font-size: 0.875rem;              /* 14px */
+  font-size: 0.875rem; /* 14px */
 }
 
 /* ---------- Formulario ---------- */
@@ -120,7 +120,7 @@
   width: 20px;
   height: 20px;
   color: var(--notice-icon);
-  mask: url("../recover/icons/success.svg") center / contain no-repeat;
+  mask: url('../recover/icons/success.svg') center / contain no-repeat;
 }
 
 .field-error {
@@ -132,10 +132,10 @@
 }
 
 .field-error::before {
-  content: "";
+  content: '';
   width: 16px;
   height: 16px;
-  mask: url("../recover/icons/error.svg") center / contain no-repeat;
+  mask: url('../recover/icons/error.svg') center / contain no-repeat;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -153,15 +153,15 @@
 
 /* ---------- Contraseña con "Mostrar" dentro del input ---------- */
 .password {
-  position: relative;               /* el botón se ubica respecto a esta caja */
+  position: relative; /* el botón se ubica respecto a esta caja */
 }
 
 .password input {
-  padding-right: 88px;              /* que el texto no quede debajo del botón */
+  padding-right: 88px; /* que el texto no quede debajo del botón */
 }
 
 .password-toggle {
-  position: absolute;               /* sale del flujo y queda encima del input */
+  position: absolute; /* sale del flujo y queda encima del input */
   top: 0;
   right: 0;
   height: 44px;
@@ -182,7 +182,7 @@
   background: var(--page);
 }
 
-.age-box:has(input[aria-invalid="true"]) {
+.age-box:has(input[aria-invalid='true']) {
   border-color: var(--error-border);
   box-shadow: inset 0 0 0 1px var(--error-border);
 }
@@ -202,13 +202,13 @@
 /* base.css pone width:100% y min-height:44px a TODOS los input.
    La casilla no debe heredar eso, así que lo deshacemos aquí. */
 .age-check input {
-  flex: none;                       /* que no se estire ni se aplaste */
+  flex: none; /* que no se estire ni se aplaste */
   width: 24px;
   min-height: 0;
   height: 24px;
   margin: 0;
   padding: 0;
-  accent-color: var(--accent);      /* color de la casilla marcada */
+  accent-color: var(--accent); /* color de la casilla marcada */
   cursor: pointer;
 }
 
@@ -221,12 +221,12 @@
 }
 
 .age-note {
-  padding-left: 36px;               /* 24px casilla + 12px gap: alinea con el texto */
+  padding-left: 36px; /* 24px casilla + 12px gap: alinea con el texto */
 }
 
 /* ---------- Botón y enlace ---------- */
 .register .primary-button {
-  align-self: flex-start;           /* escritorio: mide lo que su texto */
+  align-self: flex-start; /* escritorio: mide lo que su texto */
   margin-top: 1px;
 }
 
@@ -238,9 +238,9 @@
 }
 
 .register-links a {
-  display: inline-flex;             /* el <a> es inline: así acepta min-height */
+  display: inline-flex; /* el <a> es inline: así acepta min-height */
   align-items: center;
-  min-height: 44px;                 /* área táctil cómoda */
+  min-height: 44px; /* área táctil cómoda */
   font-weight: 600;
 }
 
@@ -253,7 +253,7 @@
   }
 
   .site-header {
-    justify-content: flex-start;    /* logo a la izquierda */
+    justify-content: flex-start; /* logo a la izquierda */
     padding: 12px 16px;
     border-bottom: 1px solid var(--border);
   }
@@ -269,12 +269,12 @@
 
   .register h1 {
     margin-bottom: 8px;
-    font-size: 1.5rem;              /* 24px */
+    font-size: 1.5rem; /* 24px */
     font-weight: 600;
     line-height: 1.25;
   }
 
   .register .primary-button {
-    align-self: stretch;            /* móvil: todo el ancho */
+    align-self: stretch; /* móvil: todo el ancho */
   }
 }
