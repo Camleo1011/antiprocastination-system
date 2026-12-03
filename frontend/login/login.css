@@ -1,0 +1,240 @@
+/* =========================================================
+   login.css — PAN-002 Inicio de sesión
+   Usa las variables de ../shared/base.css (--accent, --muted…),
+   así el tema oscuro funciona solo.
+   Igual que register.css: estilos de ESCRITORIO primero y
+   @media (max-width: 600px) para MÓVIL.
+   ========================================================= */
+
+/* ---------- Header (mismo diseño que register y recover) ---------- */
+.site-header {
+  display: flex;
+  justify-content: center;
+  padding: 56px 16px 0;
+}
+
+.brand,
+.brand-mark {
+  display: flex;
+  align-items: center;
+}
+
+.brand {
+  gap: 10px;
+  color: var(--text);
+  font-size: 1.125rem;
+  font-weight: 700;
+  text-decoration: none; /* base.css subraya todos los <a> */
+}
+
+.brand-mark {
+  width: 32px;
+  height: 32px;
+  justify-content: center;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--on-accent); /* el SVG usa currentColor */
+}
+
+/* ---------- Skip link ---------- */
+.skip-link {
+  position: absolute;
+  top: -100px; /* fuera de la pantalla… */
+  left: 16px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.skip-link:focus {
+  top: 8px; /* …hasta que recibe el foco */
+}
+
+/* ---------- Tarjeta ---------- */
+.login {
+  width: min(440px, calc(100% - 32px));
+  margin: 40px auto;
+  padding: 32px 31px 31px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: var(--card-shadow);
+}
+
+.login h1 {
+  margin: 0 0 12px;
+  font-size: 1.875rem; /* 30px */
+  line-height: 1.2;
+}
+
+/* ---------- Formulario ---------- */
+.login form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.notice,
+.alert,
+.field-error {
+  display: flex;
+  font-size: 0.875rem;
+}
+
+.notice {
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 16px;
+  padding: 12px;
+  border-inline-start: 4px solid var(--notice-border);
+  border-radius: 8px;
+  background: var(--notice-bg);
+}
+
+.notice p {
+  margin: 0;
+}
+
+.notice-icon,
+.alert-icon,
+.field-error::before {
+  flex: none;
+  background: currentColor;
+}
+
+.notice-icon {
+  width: 20px;
+  height: 20px;
+  color: var(--notice-icon);
+  mask: url('../recover/icons/success.svg') center / contain no-repeat;
+}
+
+/* ---------- Alerta de credenciales inválidas (401) ---------- */
+.alert {
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 16px;
+  padding: 12px;
+  border-inline-start: 4px solid var(--error-border);
+  border-radius: 8px;
+  background: var(--alert-bg);
+}
+
+.alert p {
+  margin: 0;
+}
+
+.alert-icon {
+  width: 20px;
+  height: 20px;
+  color: var(--error);
+  mask: url('../recover/icons/error.svg') center / contain no-repeat;
+}
+
+.field-error {
+  align-items: center;
+  gap: 6px;
+  margin: 4px 0 0;
+  color: var(--error);
+  font-weight: 500;
+}
+
+.field-error::before {
+  content: '';
+  width: 16px;
+  height: 16px;
+  mask: url('../recover/icons/error.svg') center / contain no-repeat;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .field-error:not([hidden]) {
+    animation: field-error-enter 160ms ease-out;
+  }
+
+  @keyframes field-error-enter {
+    from {
+      opacity: 0;
+      transform: translateY(-3px);
+    }
+  }
+}
+
+/* ---------- Contraseña con "Mostrar" dentro del input ---------- */
+.password {
+  position: relative;
+}
+
+.password input {
+  padding-right: 88px;
+}
+
+.password-toggle {
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 44px;
+  padding: 0 12px;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ---------- Botón y enlaces ---------- */
+.login .primary-button {
+  align-self: flex-start; /* escritorio: mide lo que su texto */
+  margin-top: 1px;
+}
+
+.login-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 4px;
+}
+
+.login-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px; /* área táctil cómoda */
+  font-weight: 600;
+}
+
+/* =========================================================
+   MÓVIL (hasta 600px): sin tarjeta, header como barra
+   ========================================================= */
+@media (max-width: 600px) {
+  .login-page {
+    background: var(--mobile-page);
+  }
+
+  .site-header {
+    justify-content: flex-start;
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .login {
+    width: auto;
+    margin: 20px 16px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .login h1 {
+    margin-bottom: 8px;
+    font-size: 1.5rem; /* 24px */
+    font-weight: 600;
+    line-height: 1.25;
+  }
+
+  .login .primary-button {
+    align-self: stretch; /* móvil: todo el ancho */
+  }
+}
