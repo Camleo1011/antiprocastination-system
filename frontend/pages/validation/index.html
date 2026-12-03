@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Validación de formularios | FocusStrike</title>
+    <link rel="stylesheet" href="../shared/base.css" />
+    <link rel="stylesheet" href="./validation.css" />
+    <script type="module" src="./validation.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Saltar al contenido principal</a>
+
+    <header class="app-header">
+      <div class="app-header-inner">
+        <a class="brand" href="../index.html">
+          <span class="brand-mark" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 3a9 9 0 100 18 9 9 0 000-18z" />
+              <path d="M12 8a4 4 0 100 8 4 4 0 000-8z" />
+              <path d="M12 12v.1" />
+            </svg>
+          </span>
+          FocusStrike
+        </a>
+
+        <nav class="app-nav" aria-label="Principal">
+          <a href="../index.html">
+            <svg
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M4 11l8-7 8 7" />
+              <path d="M6 10v10h12V10" />
+            </svg>
+            <span>Inicio</span>
+          </a>
+          <a href="../agenda/">
+            <svg
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M4 6h16v14H4z" />
+              <path d="M4 10h16M8 3v4M16 3v4" />
+            </svg>
+            <span>Agenda</span>
+          </a>
+          <a href="../metas/">
+            <svg
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 3a9 9 0 100 18 9 9 0 000-18z" />
+              <path d="M12 8a4 4 0 100 8 4 4 0 000-8z" />
+              <path d="M12 12v.1" />
+            </svg>
+            <span>Metas</span>
+          </a>
+          <span
+            class="nav-disabled"
+            aria-disabled="true"
+            title="Disponible próximamente"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M8 4h8v6a4 4 0 01-8 0z" />
+              <path d="M8 6H4v2a3 3 0 003 3M16 6h4v2a3 3 0 01-3 3" />
+              <path d="M12 14v4M8 20h8" />
+            </svg>
+            <span>Ranking</span>
+          </span>
+          <span
+            class="nav-disabled"
+            aria-disabled="true"
+            title="Disponible próximamente"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 4a4 4 0 100 8 4 4 0 000-8z" />
+              <path d="M4.5 20a7.5 7.5 0 0115 0" />
+            </svg>
+            <span>Perfil</span>
+          </span>
+        </nav>
+
+        <span class="account">
+          <span class="account-name">Ana Gómez</span>
+          <span class="avatar" aria-hidden="true">A</span>
+        </span>
+      </div>
+    </header>
+
+    <main id="main" class="page" tabindex="-1">
+      <div class="page-title">
+        <h1>Nueva meta</h1>
+        <span class="pattern-tag">Patrón PAN-051</span>
+      </div>
+
+      <ol class="stepper" aria-label="Pasos del asistente">
+        <li aria-current="step"><span aria-hidden="true">1</span> Datos</li>
+        <li><span aria-hidden="true">2</span> Fechas</li>
+        <li><span aria-hidden="true">3</span> Recomendación</li>
+        <li><span aria-hidden="true">4</span> Desglose</li>
+        <li><span aria-hidden="true">5</span> Submetas</li>
+        <li><span aria-hidden="true">6</span> Resumen</li>
+      </ol>
+
+      <div
+        class="error-summary"
+        id="error-summary"
+        role="alert"
+        tabindex="-1"
+        hidden
+      >
+        <h2>No se pudo continuar</h2>
+        <p id="error-summary-text"></p>
+        <ul id="error-summary-list"></ul>
+      </div>
+
+      <p class="form-status" id="form-status" role="status" hidden></p>
+
+      <form class="card validation-form" id="validation-form" novalidate>
+        <div class="field">
+          <label for="nombre">Nombre de la meta</label>
+          <input
+            id="nombre"
+            name="nombre"
+            type="text"
+            maxlength="150"
+            aria-describedby="nombre-help"
+            placeholder="Ej.: Aprender cálculo"
+          />
+          <p class="field-help" id="nombre-help">
+            Escribe un nombre de hasta 150 caracteres.
+          </p>
+          <p class="field-error" id="nombre-error" hidden></p>
+        </div>
+
+        <div class="field">
+          <label for="tiempo_total">Tiempo total (horas)</label>
+          <input
+            id="tiempo_total"
+            name="tiempo_total"
+            type="number"
+            min="1"
+            step="1"
+            inputmode="numeric"
+            aria-describedby="tiempo-total-help"
+          />
+          <p class="field-help" id="tiempo-total-help">
+            Número entero de horas, mínimo 1.
+          </p>
+          <p class="field-error" id="tiempo_total-error" hidden></p>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="horario_inicio">Hora de inicio diaria</label>
+            <input
+              id="horario_inicio"
+              name="horario_inicio"
+              type="time"
+              aria-describedby="horario-inicio-help"
+            />
+            <p class="field-help" id="horario-inicio-help">Formato de 24 h.</p>
+            <p class="field-error" id="horario_inicio-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="horario_fin">Hora de fin diaria</label>
+            <input
+              id="horario_fin"
+              name="horario_fin"
+              type="time"
+              aria-describedby="horario-fin-help"
+            />
+            <p class="field-help" id="horario-fin-help">
+              Debe ser posterior a la hora de inicio.
+            </p>
+            <p class="field-error" id="horario_fin-error" hidden></p>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn" type="button" id="cancel">Cancelar</button>
+          <button class="btn btn-primary" type="submit">Continuar</button>
+        </div>
+      </form>
+
+      <p class="demo-note">
+        Esta pantalla demuestra el patrón de validación 422 (PAN-051). No guarda
+        datos.
+      </p>
+    </main>
+  </body>
+</html>

@@ -6,6 +6,7 @@
     <title>Nueva meta · FocusStrike</title>
     <link rel="stylesheet" href="../../shared/base.css" />
     <link rel="stylesheet" href="../goals.css" />
+    <link rel="stylesheet" href="./wizard.css" />
     <script type="module" src="./wizard.js"></script>
   </head>
   <body>
@@ -21,6 +22,17 @@
       <section id="datos" aria-labelledby="datos-title" hidden>
         <h2 id="datos-title" class="sr-only" tabindex="-1">Datos de la meta</h2>
         <form id="goal-data" novalidate>
+          <div
+            class="wizard-error-summary"
+            id="data-error-summary"
+            role="alert"
+            tabindex="-1"
+            hidden
+          >
+            <h2>No se pudo continuar</h2>
+            <p id="data-error-summary-text"></p>
+            <ul id="data-error-summary-list"></ul>
+          </div>
           <div class="goals-card goal-form-grid">
             <div class="field">
               <label for="nombre">Nombre de la meta</label>
