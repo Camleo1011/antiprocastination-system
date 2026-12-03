@@ -17,6 +17,7 @@ export default defineConfig({
         login: fileURLToPath(new URL('login/index.html', pages)),
         register: fileURLToPath(new URL('register/index.html', pages)),
         goals: fileURLToPath(new URL('metas/index.html', pages)),
+        pomodoro: fileURLToPath(new URL('pomodoro/index.html', pages)),
         newGoal: fileURLToPath(new URL('metas/nueva/index.html', pages)),
       },
     },
