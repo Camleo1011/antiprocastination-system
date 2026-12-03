@@ -1,18 +1,21 @@
 import { fileURLToPath } from 'node:url'
 import { defineConfig } from 'vite'
 
+const pages = new URL('./pages/', import.meta.url)
+
 export default defineConfig({
+  root: fileURLToPath(pages),
+  base: './',
+  publicDir: '../public',
   build: {
+    outDir: '../dist',
+    emptyOutDir: true,
     rolldownOptions: {
       input: {
-        home: fileURLToPath(new URL('./index.html', import.meta.url)),
-        recover: fileURLToPath(
-          new URL('./recover/index.html', import.meta.url),
-        ),
-        login: fileURLToPath(new URL('./login/index.html', import.meta.url)),
-        register: fileURLToPath(
-          new URL('./register/index.html', import.meta.url),
-        ),
+        home: fileURLToPath(new URL('index.html', pages)),
+        recover: fileURLToPath(new URL('recover/index.html', pages)),
+        login: fileURLToPath(new URL('login/index.html', pages)),
+        register: fileURLToPath(new URL('register/index.html', pages)),
       },
     },
   },
