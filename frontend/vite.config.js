@@ -20,6 +20,7 @@ export default defineConfig({
         newGoal: fileURLToPath(new URL('metas/nueva/index.html', pages)),
         validation: fileURLToPath(new URL('validation/index.html', pages)),
         agenda: fileURLToPath(new URL('agenda/index.html', pages)),
+        subgoal: fileURLToPath(new URL('subgoal/index.html', pages)),
       },
     },
   },
