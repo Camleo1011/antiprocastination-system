@@ -1,0 +1,245 @@
+.age-confirmation-page {
+  --warning-bg: #fff4db;
+  --warning-border: #b45309;
+  --warning-icon: #8a4b00;
+}
+
+.site-header,
+.brand,
+.brand-mark,
+.sign-out {
+  display: flex;
+  align-items: center;
+}
+
+.site-header {
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 40px;
+}
+
+.brand {
+  gap: 10px;
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.brand-mark {
+  justify-content: center;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.brand-mark::before,
+.field-error::before {
+  content: '';
+  flex: none;
+  background: currentColor;
+}
+
+.brand-mark::before {
+  width: 20px;
+  height: 20px;
+  mask: url('../recover/icons/target.svg') center / contain no-repeat;
+}
+
+.sign-out {
+  min-height: 44px;
+  font-weight: 600;
+}
+
+.skip-link {
+  position: absolute;
+  z-index: 1;
+  top: -100px;
+  inset-inline-start: 16px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.skip-link:focus {
+  top: 8px;
+}
+
+.age-confirmation {
+  width: min(520px, calc(100% - 32px));
+  margin: 64px auto;
+  padding: 32px 31px 31px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: var(--card-shadow);
+}
+
+.age-confirmation h1 {
+  margin: 0 0 9px;
+  font-size: 1.875rem;
+  line-height: 1.2;
+}
+
+.warning,
+.notice {
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 0.875rem;
+}
+
+.warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  border-inline-start: 4px solid var(--warning-border);
+  background: var(--warning-bg);
+}
+
+.warning svg {
+  flex: none;
+  color: var(--warning-icon);
+}
+
+.warning p {
+  margin: 0;
+}
+
+.age-confirmation form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 16px;
+}
+
+.age-box {
+  width: 100%;
+  padding: 7px 15px 12px;
+  border: 1px solid var(--field-border);
+  border-radius: 8px;
+  background: var(--page);
+}
+
+.age-box:has(input[aria-invalid='true']) {
+  border-color: var(--error-border);
+  box-shadow: inset 0 0 0 1px var(--error-border);
+}
+
+.age-check {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 44px;
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.age-check input {
+  flex: none;
+  width: 22px;
+  min-height: 0;
+  height: 22px;
+  margin: 0;
+  padding: 0;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.age-check input[aria-invalid='true'] {
+  box-shadow: none;
+  outline: 1px solid var(--error-border);
+}
+
+.age-check input[aria-invalid='true']:focus-visible {
+  outline: 2px solid var(--accent);
+}
+
+.age-note {
+  margin: 0;
+  padding-inline-start: 36px;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.field-error {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin: 0;
+  color: var(--error);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.field-error::before {
+  align-self: flex-start;
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
+  mask: url('../recover/icons/error.svg') center / contain no-repeat;
+}
+
+.age-confirmation .primary-button {
+  margin: 16px 0 4px;
+}
+
+.notice {
+  margin: 16px 0 0;
+  border-inline-start: 4px solid var(--notice-border);
+  background: var(--notice-bg);
+}
+
+@media (prefers-color-scheme: dark) {
+  .age-confirmation-page {
+    --warning-bg: #33260a;
+    --warning-border: #f5b93a;
+    --warning-icon: #fcd34d;
+  }
+}
+
+@media (max-width: 600px) {
+  .age-confirmation-page {
+    background: var(--mobile-page);
+  }
+
+  .site-header {
+    padding: 6px 16px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .age-confirmation {
+    width: auto;
+    margin: 28px 16px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .age-confirmation h1 {
+    margin-bottom: 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+
+  .warning p {
+    max-inline-size: 16rem;
+  }
+
+  .age-box {
+    padding-bottom: 10px;
+  }
+
+  .age-note {
+    max-inline-size: 18rem;
+  }
+
+  .age-confirmation .primary-button {
+    align-self: stretch;
+  }
+}
