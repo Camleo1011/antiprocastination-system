@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nueva meta · FocusStrike</title>
+    <link rel="stylesheet" href="../../shared/base.css" />
+    <link rel="stylesheet" href="../goals.css" />
+    <script type="module" src="./wizard.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+    <header class="goals-header"></header>
+    <main id="contenido" class="goals-main" tabindex="-1">
+      <h1>Nueva meta</h1>
+      <ol class="wizard-progress" aria-label="Pasos de creación">
+        <li data-step="datos">Datos</li>
+        <li data-step="fechas">Fechas</li>
+        <li data-step="resumen">Resumen</li>
+      </ol>
+      <section id="datos" aria-labelledby="datos-title" hidden>
+        <h2 id="datos-title" class="sr-only" tabindex="-1">Datos de la meta</h2>
+        <form id="goal-data" novalidate>
+          <div class="goals-card goal-form-grid">
+            <div class="field">
+              <label for="nombre">Nombre de la meta</label>
+              <input
+                id="nombre"
+                name="nombre"
+                required
+                maxlength="150"
+                aria-describedby="nombre-help"
+              />
+              <span class="field-help" id="nombre-help"
+                >Hasta 150 caracteres</span
+              >
+              <span class="field-error" id="nombre-error" hidden></span>
+            </div>
+            <div class="field">
+              <label for="categoria">Categoría</label>
+              <select id="categoria" name="categoria" required>
+                <option value="">Elige una categoría</option>
+              </select>
+              <span class="field-error" id="categoria-error" hidden></span>
+            </div>
+            <div class="field field-wide">
+              <label for="descripcion">Descripción (opcional)</label>
+              <textarea
+                id="descripcion"
+                name="descripcion"
+                rows="3"
+                maxlength="1000"
+                aria-describedby="descripcion-help"
+              ></textarea>
+              <span class="field-help" id="descripcion-help"
+                >Hasta 1000 caracteres</span
+              >
+              <span class="field-error" id="descripcion-error" hidden></span>
+            </div>
+            <div class="field">
+              <label for="tiempo_total">Tiempo total (horas)</label>
+              <input
+                id="tiempo_total"
+                name="tiempo_total"
+                type="number"
+                required
+                min="1"
+                step="1"
+                aria-describedby="tiempo_total-help"
+              />
+              <span class="field-help" id="tiempo_total-help"
+                >Horas enteras para toda la meta, mínimo 1.</span
+              >
+              <span class="field-error" id="tiempo_total-error" hidden></span>
+            </div>
+            <div class="field">
+              <label for="horario_inicio">Hora de inicio diaria</label>
+              <input
+                id="horario_inicio"
+                name="horario_inicio"
+                type="time"
+                required
+              />
+              <span class="field-error" id="horario_inicio-error" hidden></span>
+            </div>
+            <div class="field">
+              <label for="horario_fin">Hora de fin diaria</label>
+              <input
+                id="horario_fin"
+                name="horario_fin"
+                type="time"
+                required
+                aria-describedby="horario_fin-help"
+              />
+              <label class="end-of-day">
+                <input
+                  id="end-of-day"
+                  type="checkbox"
+                  aria-describedby="horario_fin-help horario_fin-error"
+                />
+                Fin del día (24:00)
+              </label>
+              <span class="field-help" id="horario_fin-help"
+                >Marca esta opción para terminar a medianoche del día
+                elegido.</span
+              >
+              <span class="field-error" id="horario_fin-error" hidden></span>
+            </div>
+            <div class="field">
+              <label for="modo_inicio">Modo de inicio</label>
+              <select
+                id="modo_inicio"
+                name="modo_inicio"
+                aria-describedby="modo_inicio-help"
+              >
+                <option value="manual">Manual</option>
+                <option value="automatico">Automático</option>
+              </select>
+              <span class="field-help" id="modo_inicio-help"
+                >El inicio automático requiere el servicio de submetas.</span
+              >
+              <span class="field-error" id="modo_inicio-error" hidden></span>
+            </div>
+          </div>
+          <div class="wizard-actions">
+            <a class="secondary-button button-link" id="cancel" href="../"
+              >Cancelar</a
+            >
+            <button class="primary-button" type="submit">Continuar</button>
+          </div>
+        </form>
+      </section>
+      <section id="fechas" aria-labelledby="fechas-title" hidden>
+        <h2 id="fechas-title" class="sr-only" tabindex="-1">
+          Fechas de trabajo
+        </h2>
+        <form id="goal-date" novalidate>
+          <div class="date-grid">
+            <div class="goals-card">
+              <h3 id="calendar-title">Elige los días de trabajo</h3>
+              <p id="calendar-help" class="field-help">
+                Pulsa una fecha para seleccionarla o quitarla. Puedes elegir
+                fechas de distintos meses.
+              </p>
+              <div class="calendar-heading">
+                <button
+                  class="secondary-button"
+                  type="button"
+                  id="previous-month"
+                  aria-label="Mes anterior"
+                >
+                  ‹
+                </button>
+                <p id="calendar-month" role="status"></p>
+                <button
+                  class="secondary-button"
+                  type="button"
+                  id="next-month"
+                  aria-label="Mes siguiente"
+                >
+                  ›
+                </button>
+              </div>
+              <table
+                class="work-calendar"
+                aria-labelledby="calendar-title calendar-month"
+                aria-describedby="calendar-help"
+              >
+                <thead>
+                  <tr>
+                    <th scope="col" aria-label="lunes">lun</th>
+                    <th scope="col" aria-label="martes">mar</th>
+                    <th scope="col" aria-label="miércoles">mié</th>
+                    <th scope="col" aria-label="jueves">jue</th>
+                    <th scope="col" aria-label="viernes">vie</th>
+                    <th scope="col" aria-label="sábado">sáb</th>
+                    <th scope="col" aria-label="domingo">dom</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+            <div class="goals-card">
+              <h3>Resumen</h3>
+              <dl class="goal-facts">
+                <div>
+                  <dt>Días elegidos</dt>
+                  <dd id="days-selected" aria-live="polite">0</dd>
+                </div>
+                <div>
+                  <dt>Horas asignadas por día</dt>
+                  <dd id="daily-hours"></dd>
+                </div>
+                <div>
+                  <dt>Capacidad diaria en horas enteras</dt>
+                  <dd id="daily-capacity"></dd>
+                </div>
+              </dl>
+              <p
+                class="field-error"
+                id="date-plan-error"
+                role="status"
+                tabindex="-1"
+              ></p>
+              <h3>Fechas seleccionadas</h3>
+              <ul class="selected-dates" id="selected-dates"></ul>
+              <p id="no-selected-dates">Aún no has elegido fechas.</p>
+              <label for="fecha">Elegir fecha manualmente</label>
+              <input id="fecha" name="fecha" type="date" max="9999-12-31" />
+              <span class="field-error" id="fecha-error" hidden></span>
+              <button
+                class="secondary-button add-date"
+                id="add-date"
+                type="button"
+              >
+                Añadir fecha
+              </button>
+            </div>
+          </div>
+          <div class="wizard-actions">
+            <button class="secondary-button" type="button" data-go="datos">
+              Atrás
+            </button>
+            <button class="primary-button" type="submit">Continuar</button>
+          </div>
+        </form>
+      </section>
+      <section id="resumen" aria-labelledby="resumen-title" hidden>
+        <h2 id="resumen-title" class="sr-only" tabindex="-1">
+          Resumen de la meta
+        </h2>
+        <form id="goal-summary">
+          <div class="goals-card">
+            <div class="summary-row">
+              <div>
+                <h3>Datos</h3>
+                <p id="summary-goal"></p>
+                <p id="summary-description"></p>
+                <p id="summary-schedule"></p>
+              </div>
+              <button
+                class="secondary-button"
+                type="button"
+                data-go="datos"
+                aria-label="Cambiar datos de la meta"
+              >
+                Cambiar
+              </button>
+            </div>
+            <div class="summary-row">
+              <div>
+                <h3>Fechas y submetas</h3>
+                <p id="summary-subgoal-count"></p>
+                <ul class="summary-subgoals" id="summary-subgoals"></ul>
+              </div>
+              <button
+                class="secondary-button"
+                type="button"
+                data-go="fechas"
+                aria-label="Cambiar fechas de trabajo"
+              >
+                Cambiar
+              </button>
+            </div>
+          </div>
+          <p class="field-error" id="save-error" role="alert" hidden></p>
+          <div class="wizard-actions">
+            <button class="secondary-button" type="button" data-go="fechas">
+              Atrás
+            </button>
+            <button class="primary-button" type="submit">Guardar meta</button>
+          </div>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
