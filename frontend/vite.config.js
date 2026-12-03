@@ -9,6 +9,7 @@ export default defineConfig({
         recover: fileURLToPath(
           new URL('./recover/index.html', import.meta.url),
         ),
+        login: fileURLToPath(new URL('./login/index.html', import.meta.url)),
       },
     },
   },
