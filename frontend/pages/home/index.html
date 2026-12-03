@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inicio | FocusStrike</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="../shared/base.css" />
+    <link rel="stylesheet" href="./home.css" />
+    <script type="module" src="./home.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Saltar al contenido principal</a>
+
+    <svg class="icon-definitions" aria-hidden="true">
+      <symbol id="icon-home" viewBox="0 0 24 24">
+        <path d="m3 11 9-8 9 8M6 10v10h12V10" />
+      </symbol>
+      <symbol id="icon-calendar" viewBox="0 0 24 24">
+        <path d="M4 6h16v14H4zM4 10h16M8 3v5m8-5v5" />
+      </symbol>
+      <symbol id="icon-target" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <circle cx="12" cy="12" r="4" />
+        <path d="M12 12h.01" />
+      </symbol>
+      <symbol id="icon-ranking" viewBox="0 0 24 24">
+        <path
+          d="M8 4h8v7a4 4 0 0 1-8 0V4Zm0 2H4v2c0 2.3 1.8 4 4 4m8-6h4v2c0 2.3-1.8 4-4 4m-4 3v5m-4 0h8"
+        />
+      </symbol>
+      <symbol id="icon-profile" viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="4" />
+        <path d="M4 21a8 8 0 0 1 16 0" />
+      </symbol>
+      <symbol id="icon-star" viewBox="0 0 24 24">
+        <path
+          d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z"
+        />
+      </symbol>
+      <symbol id="icon-fire" viewBox="0 0 24 24">
+        <path
+          d="M12 3c.5 4-3 5-3 8 0 1 .5 1.5 1 2-2 0-3-2-3-3-1 1.5-2 3-2 5a7 7 0 0 0 14 0c0-4-3-6-7-12Z"
+        />
+      </symbol>
+    </svg>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <span class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg><use href="#icon-target" /></svg>
+          </span>
+          FocusStrike
+        </span>
+        <nav class="main-nav" aria-label="Principal">
+          <a href="./" aria-current="page">
+            <svg aria-hidden="true"><use href="#icon-home" /></svg> Inicio
+          </a>
+          <button type="button" disabled>
+            <svg aria-hidden="true"><use href="#icon-calendar" /></svg> Agenda
+          </button>
+          <button type="button" disabled>
+            <svg aria-hidden="true"><use href="#icon-target" /></svg> Metas
+          </button>
+          <button type="button" disabled>
+            <svg aria-hidden="true"><use href="#icon-ranking" /></svg> Ranking
+          </button>
+          <button type="button" disabled>
+            <svg aria-hidden="true"><use href="#icon-profile" /></svg> Perfil
+          </button>
+        </nav>
+        <button
+          class="account"
+          type="button"
+          aria-label="Menú de cuenta"
+          disabled
+        >
+          <span class="account-name"></span>
+          <span class="avatar" aria-hidden="true">
+            <svg><use href="#icon-profile" /></svg>
+          </span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main" class="shell home" tabindex="-1">
+      <h1>Hola</h1>
+      <p class="day-line">
+        <time id="today"></time>
+        <span class="preview-label" hidden>Datos de ejemplo</span>
+      </p>
+
+      <div class="home-grid">
+        <section class="card current" aria-labelledby="current-title" hidden>
+          <h2 id="current-title">Ahora</h2>
+          <div id="current-subgoal"></div>
+          <p class="current-note" hidden></p>
+          <button class="primary-button" type="button" disabled>
+            Abrir submeta
+          </button>
+        </section>
+
+        <dl class="metrics" aria-label="Resumen de actividad">
+          <div class="card metric">
+            <dt>
+              <span>Puntaje<span class="desktop-label"> acumulado</span></span>
+              <svg aria-hidden="true"><use href="#icon-star" /></svg>
+            </dt>
+            <dd><strong id="score">—</strong><span>puntos</span></dd>
+          </div>
+          <div class="card metric">
+            <dt>
+              <span>Racha<span class="desktop-label"> actual</span></span>
+              <svg aria-hidden="true"><use href="#icon-fire" /></svg>
+            </dt>
+            <dd><strong id="streak">—</strong><span>días seguidos</span></dd>
+          </div>
+          <div class="card metric">
+            <dt>
+              <span class="desktop-label">Posición</span>
+              <span class="mobile-label">Puesto</span>
+              <svg aria-hidden="true"><use href="#icon-ranking" /></svg>
+            </dt>
+            <dd><strong id="rank">—</strong><span>en el ranking</span></dd>
+          </div>
+        </dl>
+
+        <section class="card agenda" aria-labelledby="agenda-title">
+          <h2 id="agenda-title">Agenda de hoy</h2>
+          <p id="agenda-empty">No tienes submetas programadas para hoy.</p>
+          <ul id="agenda-items" class="agenda-items" hidden></ul>
+          <div class="agenda-actions">
+            <button class="outline-button" type="button" disabled>
+              Ver agenda
+            </button>
+            <button class="outline-button" type="button" disabled>
+              Crear meta
+            </button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <template id="subgoal-row">
+      <div class="subgoal">
+        <div class="subgoal-text">
+          <strong class="subgoal-name"></strong>
+          <span class="subgoal-schedule"></span>
+        </div>
+        <span class="badge"
+          ><span class="badge-icon" aria-hidden="true"></span
+          ><span class="badge-label"></span
+        ></span>
+      </div>
+    </template>
+  </body>
+</html>

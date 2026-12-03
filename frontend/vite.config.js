@@ -18,6 +18,7 @@ export default defineConfig({
         register: fileURLToPath(new URL('register/index.html', pages)),
         goals: fileURLToPath(new URL('metas/index.html', pages)),
         newGoal: fileURLToPath(new URL('metas/nueva/index.html', pages)),
+        dashboard: fileURLToPath(new URL('home/index.html', pages)),
       },
     },
   },
