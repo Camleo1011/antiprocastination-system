@@ -10,6 +10,9 @@ export default defineConfig({
           new URL('./recover/index.html', import.meta.url),
         ),
         login: fileURLToPath(new URL('./login/index.html', import.meta.url)),
+        register: fileURLToPath(
+          new URL('./register/index.html', import.meta.url),
+        ),
       },
     },
   },
