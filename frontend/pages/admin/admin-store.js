@@ -1,0 +1,379 @@
+const LEVEL_KEY = 'focusstrike:admin:level:v1'
+const ACCOUNTS_KEY = 'focusstrike:admin:accounts:v1'
+const METRICS_KEY = 'focusstrike:admin:metrics:v1'
+
+export const levels = {
+  soporte: { label: 'Soporte' },
+  moderador: { label: 'Moderador' },
+  super: { label: 'Super' },
+}
+
+export const levelOrder = ['soporte', 'moderador', 'super']
+
+export const adminRoutes = {
+  accountDetail: null,
+  accountCreate: null,
+  accountEdit: null,
+  evidences: null,
+  persistentErrors: null,
+  llmMetrics: null,
+}
+
+export function getAdminLevel() {
+  const value = localStorage.getItem(LEVEL_KEY)
+  return Object.hasOwn(levels, value) ? value : 'moderador'
+}
+
+export function setAdminLevel(level) {
+  if (Object.hasOwn(levels, level)) localStorage.setItem(LEVEL_KEY, level)
+}
+
+function seedAccounts() {
+  const stored = localStorage.getItem(ACCOUNTS_KEY)
+  if (stored) {
+    try {
+      return JSON.parse(stored)
+    } catch {
+      localStorage.removeItem(ACCOUNTS_KEY)
+    }
+  }
+
+  const temporalUntil = new Date(Date.now() + 2 * 60 * 60 * 1000).toISOString()
+  const accounts = [
+    {
+      id: 1,
+      nombre: 'Ana Gómez',
+      correo: 'ana.gomez@correo.com',
+      rol: 'cliente',
+      nivel: null,
+      estado: 'activa',
+      bloqueo_temporal_hasta: null,
+      puntaje: 1240,
+      fecha_registro: '2025-01-12',
+      tiene_datos: true,
+    },
+    {
+      id: 2,
+      nombre: 'Luis Prada',
+      correo: 'luis.prada@correo.com',
+      rol: 'cliente',
+      nivel: null,
+      estado: 'bloqueada',
+      bloqueo_temporal_hasta: null,
+      puntaje: 310,
+      fecha_registro: '2025-02-03',
+      tiene_datos: true,
+    },
+    {
+      id: 3,
+      nombre: 'Marta Ríos',
+      correo: 'marta.rios@correo.com',
+      rol: 'cliente',
+      nivel: null,
+      estado: 'temporal',
+      bloqueo_temporal_hasta: temporalUntil,
+      puntaje: 95,
+      fecha_registro: '2025-02-18',
+      tiene_datos: true,
+    },
+    {
+      id: 4,
+      nombre: 'Tomás Beltrán',
+      correo: 'tomas.beltran@correo.com',
+      rol: 'cliente',
+      nivel: null,
+      estado: 'activa',
+      bloqueo_temporal_hasta: null,
+      puntaje: 1180,
+      fecha_registro: '2025-03-01',
+      tiene_datos: true,
+    },
+    {
+      id: 5,
+      nombre: 'Pedro Ruiz',
+      correo: 'pedro.ruiz@correo.com',
+      rol: 'cliente',
+      nivel: null,
+      estado: 'bloqueada',
+      bloqueo_temporal_hasta: null,
+      puntaje: 860,
+      fecha_registro: '2025-03-11',
+      tiene_datos: true,
+    },
+    {
+      id: 6,
+      nombre: 'Camila Torres',
+      correo: 'camila.torres@correo.com',
+      rol: 'cliente',
+      nivel: null,
+      estado: 'activa',
+      bloqueo_temporal_hasta: null,
+      puntaje: 990,
+      fecha_registro: '2025-03-22',
+      tiene_datos: true,
+    },
+    {
+      id: 7,
+      nombre: 'Diego Salazar',
+      correo: 'diego.salazar@correo.com',
+      rol: 'cliente',
+      nivel: null,
+      estado: 'activa',
+      bloqueo_temporal_hasta: null,
+      puntaje: 720,
+      fecha_registro: '2025-04-02',
+      tiene_datos: true,
+    },
+    {
+      id: 8,
+      nombre: 'Valentina Cruz',
+      correo: 'valentina.cruz@correo.com',
+      rol: 'cliente',
+      nivel: null,
+      estado: 'activa',
+      bloqueo_temporal_hasta: null,
+      puntaje: 1340,
+      fecha_registro: '2025-04-14',
+      tiene_datos: true,
+    },
+    {
+      id: 9,
+      nombre: 'Andrés Molina',
+      correo: 'andres.molina@correo.com',
+      rol: 'cliente',
+      nivel: null,
+      estado: 'activa',
+      bloqueo_temporal_hasta: null,
+      puntaje: 640,
+      fecha_registro: '2025-04-25',
+      tiene_datos: true,
+    },
+    {
+      id: 10,
+      nombre: 'Laura Peña',
+      correo: 'laura.pena@correo.com',
+      rol: 'cliente',
+      nivel: null,
+      estado: 'activa',
+      bloqueo_temporal_hasta: null,
+      puntaje: 1180,
+      fecha_registro: '2025-05-06',
+      tiene_datos: true,
+    },
+    {
+      id: 11,
+      nombre: 'Juan Rojas',
+      correo: 'juan.rojas@correo.com',
+      rol: 'cliente',
+      nivel: null,
+      estado: 'activa',
+      bloqueo_temporal_hasta: null,
+      puntaje: 410,
+      fecha_registro: '2025-05-19',
+      tiene_datos: true,
+    },
+    {
+      id: 12,
+      nombre: 'Sara Cárdenas',
+      correo: 'sara.cardenas@correo.com',
+      rol: 'cliente',
+      nivel: null,
+      estado: 'activa',
+      bloqueo_temporal_hasta: null,
+      puntaje: 0,
+      fecha_registro: '2025-06-01',
+      tiene_datos: false,
+    },
+    {
+      id: 13,
+      nombre: 'Felipe Vargas',
+      correo: 'felipe.vargas@correo.com',
+      rol: 'cliente',
+      nivel: null,
+      estado: 'activa',
+      bloqueo_temporal_hasta: null,
+      puntaje: 520,
+      fecha_registro: '2025-06-12',
+      tiene_datos: true,
+    },
+    {
+      id: 14,
+      nombre: 'Natalia Herrera',
+      correo: 'natalia.herrera@correo.com',
+      rol: 'cliente',
+      nivel: null,
+      estado: 'activa',
+      bloqueo_temporal_hasta: null,
+      puntaje: 860,
+      fecha_registro: '2025-06-24',
+      tiene_datos: true,
+    },
+    {
+      id: 15,
+      nombre: 'Óscar León',
+      correo: 'oscar.leon@correo.com',
+      rol: 'cliente',
+      nivel: null,
+      estado: 'activa',
+      bloqueo_temporal_hasta: null,
+      puntaje: 150,
+      fecha_registro: '2025-07-05',
+      tiene_datos: true,
+    },
+    {
+      id: 16,
+      nombre: 'Paula Mendoza',
+      correo: 'paula.mendoza@correo.com',
+      rol: 'cliente',
+      nivel: null,
+      estado: 'activa',
+      bloqueo_temporal_hasta: null,
+      puntaje: 1080,
+      fecha_registro: '2025-07-17',
+      tiene_datos: true,
+    },
+    {
+      id: 17,
+      nombre: 'Julián Ortiz',
+      correo: 'julian.ortiz@correo.com',
+      rol: 'cliente',
+      nivel: null,
+      estado: 'activa',
+      bloqueo_temporal_hasta: null,
+      puntaje: 760,
+      fecha_registro: '2025-08-01',
+      tiene_datos: true,
+    },
+    {
+      id: 18,
+      nombre: 'Sofía Vega',
+      correo: 'sofia.vega@correo.com',
+      rol: 'administrador',
+      nivel: 'soporte',
+      estado: 'activa',
+      bloqueo_temporal_hasta: null,
+      puntaje: null,
+      fecha_registro: '2025-01-05',
+      tiene_datos: false,
+    },
+    {
+      id: 19,
+      nombre: 'Diana López',
+      correo: 'diana.lopez@correo.com',
+      rol: 'administrador',
+      nivel: 'moderador',
+      estado: 'activa',
+      bloqueo_temporal_hasta: null,
+      puntaje: null,
+      fecha_registro: '2025-01-08',
+      tiene_datos: false,
+    },
+    {
+      id: 20,
+      nombre: 'Mario Cano',
+      correo: 'mario.cano@correo.com',
+      rol: 'administrador',
+      nivel: 'super',
+      estado: 'activa',
+      bloqueo_temporal_hasta: null,
+      puntaje: null,
+      fecha_registro: '2025-01-03',
+      tiene_datos: false,
+    },
+  ]
+
+  localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(accounts))
+  return accounts
+}
+
+function normalizeAccount(account) {
+  if (
+    account.estado === 'temporal' &&
+    account.bloqueo_temporal_hasta &&
+    new Date(account.bloqueo_temporal_hasta) <= new Date()
+  ) {
+    return {
+      ...account,
+      estado: 'activa',
+      bloqueo_temporal_hasta: null,
+    }
+  }
+  return account
+}
+
+export function listAccounts() {
+  return seedAccounts().map(normalizeAccount)
+}
+
+export function getAccount(id) {
+  return listAccounts().find((account) => String(account.id) === String(id))
+}
+
+function seedMetrics() {
+  const stored = localStorage.getItem(METRICS_KEY)
+  if (stored) {
+    try {
+      return JSON.parse(stored)
+    } catch {
+      localStorage.removeItem(METRICS_KEY)
+    }
+  }
+
+  const metrics = {
+    usuarios: 128,
+    metas: 412,
+    evidencias: 905,
+    errores_persistentes: 2,
+  }
+  localStorage.setItem(METRICS_KEY, JSON.stringify(metrics))
+  return metrics
+}
+
+export function getAppMetrics() {
+  return seedMetrics()
+}
+
+export function getPersistentErrorCount() {
+  return seedMetrics().errores_persistentes
+}
+
+export function getAdminRanking() {
+  const clients = listAccounts().filter((account) => account.rol === 'cliente')
+  const sorted = [...clients].sort((a, b) => {
+    const byScore = (b.puntaje ?? 0) - (a.puntaje ?? 0)
+    return byScore || a.nombre.localeCompare(b.nombre, 'es')
+  })
+
+  let previousScore = null
+  let previousPosition = 0
+
+  return sorted.map((account, index) => {
+    const score = account.puntaje ?? 0
+    const position = score === previousScore ? previousPosition : index + 1
+    previousScore = score
+    previousPosition = position
+    return { ...account, posicion: position }
+  })
+}
+
+export function canViewMetrics(level) {
+  return level !== 'soporte'
+}
+
+export function canViewPersistentErrors(level) {
+  return level !== 'soporte'
+}
+
+export function canViewLlm(level) {
+  return level === 'super'
+}
+
+export function canCreateAccount(level) {
+  return level !== 'soporte'
+}
+
+export function canManageAccount(level, account) {
+  if (level === 'soporte') return false
+  if (level === 'super') return true
+  return account.rol === 'cliente'
+}
