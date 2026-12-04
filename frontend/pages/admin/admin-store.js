@@ -434,6 +434,34 @@ export function setAccountState(id, estado) {
   return { account: updated }
 }
 
+export function changeAccountLevel(id, nivel) {
+  const accounts = seedAccounts()
+  const index = accounts.findIndex(
+    (account) => String(account.id) === String(id),
+  )
+  if (index === -1) return { code: 'RECURSO_NO_ENCONTRADO' }
+
+  const account = accounts[index]
+  if (account.rol !== 'administrador') {
+    return { code: 'RECURSO_NO_ENCONTRADO' }
+  }
+  if (!Object.hasOwn(levels, nivel)) {
+    return {
+      code: 'VALIDACION_FALLIDA',
+      fieldErrors: { nivel: 'Elige un nivel de acceso.' },
+    }
+  }
+  if (isCurrentAdmin(account)) return { code: 'AUTO_MODIFICACION' }
+  if (isLastSuper(account) && nivel !== 'super') {
+    return { code: 'ULTIMO_SUPER' }
+  }
+
+  const updated = { ...account, nivel }
+  accounts[index] = updated
+  localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(accounts))
+  return { account: updated }
+}
+
 export function changeAccountRole(id, rol, nivel) {
   if (!['cliente', 'administrador'].includes(rol)) {
     return {

@@ -1,6 +1,7 @@
 import {
   adminRoutes,
   canManageAccount,
+  changeAccountLevel,
   changeAccountRole,
   getAccount,
   isCurrentAdmin,
@@ -107,6 +108,13 @@ function roleAction(account) {
     </div>`
 }
 
+function levelAction(account) {
+  return `
+    <div class="admin-action-row">
+      <button class="admin-button" type="button" data-action="level">Cambiar nivel</button>
+    </div>`
+}
+
 function actionsMarkup(account) {
   if (level === 'soporte') {
     return '<p class="admin-readonly-note">Solo lectura. Tu nivel no permite modificar cuentas.</p>'
@@ -132,7 +140,16 @@ function actionsMarkup(account) {
       }
     }
     if (account.rol === 'administrador') {
-      rows.push(actionRow('Cambiar nivel', 'Disponible próximamente.'))
+      if (isCurrentAdmin(account)) {
+        rows.push(
+          actionRow(
+            'Cambiar nivel',
+            'No puedes cambiar el nivel de tu propia cuenta desde la demo.',
+          ),
+        )
+      } else {
+        rows.push(levelAction(account))
+      }
     }
     const deleteReason =
       isLastSuper(account) ?
@@ -218,6 +235,41 @@ function openRoleDialog(account) {
   levelField.hidden = role.value !== 'administrador'
   role.addEventListener('change', () => {
     levelField.hidden = role.value !== 'administrador'
+  })
+}
+
+function openLevelDialog(account) {
+  const levelOptions = levelOrder
+    .map(
+      (key) =>
+        `<option value="${key}"${key === account.nivel ? ' selected' : ''}>${levels[key].label}</option>`,
+    )
+    .join('')
+
+  openDialog({
+    title: `Cambiar el nivel de ${escapeHtml(account.nombre)}`,
+    body: `
+      <div class="admin-field">
+        <label for="level-target">Nivel de acceso</label>
+        <select id="level-target" name="nivel">
+          <option value="">Elige un nivel</option>
+          ${levelOptions}
+        </select>
+      </div>
+      <p class="admin-dialog-text">
+        Soporte: lectura de cuentas, evidencias y ranking.<br>
+        Moderador: además crea, edita y bloquea clientes, ve métricas y Error persistente.<br>
+        Super: además administra administradores y ve las métricas del LLM.
+      </p>`,
+    confirmLabel: 'Guardar nivel',
+    focusCancel: false,
+    onConfirm: async (data) => {
+      if (!data.nivel) return { error: 'Elige un nivel de acceso.' }
+      const result = changeAccountLevel(account.id, data.nivel)
+      if (result.code) return { error: codeMessage(result.code) }
+      render()
+      showToast('Nivel actualizado.')
+    },
   })
 }
 
@@ -310,6 +362,9 @@ function render() {
   main
     .querySelector('[data-action="role"]')
     ?.addEventListener('click', () => openRoleDialog(account))
+  main
+    .querySelector('[data-action="level"]')
+    ?.addEventListener('click', () => openLevelDialog(account))
 
   if (pendingAction === 'block') {
     pendingAction = null
