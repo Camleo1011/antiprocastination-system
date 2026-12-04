@@ -2,6 +2,7 @@ const LEVEL_KEY = 'focusstrike:admin:level:v1'
 const ACCOUNTS_KEY = 'focusstrike:admin:accounts:v1'
 const METRICS_KEY = 'focusstrike:admin:metrics:v1'
 const LLM_METRICS_KEY = 'focusstrike:admin:llm-metrics:v1'
+const PERSISTENT_ERRORS_KEY = 'focusstrike:admin:persistent-errors:v1'
 
 export const levels = {
   soporte: { label: 'Soporte' },
@@ -18,7 +19,7 @@ export const adminRoutes = {
   accountCreate: 'accounts/new/',
   accountEdit: 'accounts/edit/',
   evidences: null,
-  persistentErrors: null,
+  persistentErrors: 'persistent-errors/',
   llmMetrics: 'metrics/llm/',
 }
 
@@ -341,7 +342,7 @@ export function getAppMetrics() {
 }
 
 export function getPersistentErrorCount() {
-  return seedMetrics().errores_persistentes
+  return listPersistentErrors().length
 }
 
 export function getAdminRanking() {
@@ -748,4 +749,112 @@ export function getLlmMetrics(desde) {
       { llamadas: 0, tokens: 0, costo: 0 },
     ),
   }
+}
+
+function seedPersistentErrors() {
+  const stored = localStorage.getItem(PERSISTENT_ERRORS_KEY)
+  if (stored) {
+    try {
+      return JSON.parse(stored)
+    } catch {
+      localStorage.removeItem(PERSISTENT_ERRORS_KEY)
+    }
+  }
+
+  const hoursAgo = (hours) =>
+    new Date(Date.now() - hours * 60 * 60 * 1000).toISOString()
+  const dayAgo = (days) => {
+    const date = new Date()
+    date.setDate(date.getDate() - days)
+    return date.toISOString().slice(0, 10)
+  }
+
+  const records = [
+    {
+      id: 1,
+      accountId: 3,
+      usuario: 'Marta Ríos',
+      correo: 'marta.rios@correo.com',
+      meta: 'Leer 2 libros',
+      submeta: 'Leer capítulo 2',
+      fecha_programada: dayAgo(2),
+      horario_inicio: '14:00',
+      horario_fin: '15:00',
+      error_desde: hoursAgo(91),
+      puntaje_provisional: 50,
+      evidencias: [
+        {
+          envio: 1,
+          archivo: 'capitulo2.pdf',
+          dictamen: 'Incoherente',
+          puntos: 50,
+          estado: 'Evaluada',
+        },
+        {
+          envio: 2,
+          archivo: 'capitulo2-v2.pdf',
+          dictamen: null,
+          puntos: null,
+          estado: 'Error persistente',
+        },
+      ],
+    },
+    {
+      id: 2,
+      accountId: 2,
+      usuario: 'Luis Prada',
+      correo: 'luis.prada@correo.com',
+      meta: 'Aprender cálculo',
+      submeta: 'Resolver guía 2',
+      fecha_programada: dayAgo(1),
+      horario_inicio: '16:00',
+      horario_fin: '18:00',
+      error_desde: hoursAgo(66),
+      puntaje_provisional: 50,
+      evidencias: [
+        {
+          envio: 1,
+          archivo: 'guia2.docx',
+          dictamen: 'Incoherente',
+          puntos: 50,
+          estado: 'Evaluada',
+        },
+        {
+          envio: 2,
+          archivo: 'guia2-v2.pdf',
+          dictamen: null,
+          puntos: null,
+          estado: 'Error persistente',
+        },
+      ],
+    },
+  ]
+
+  localStorage.setItem(PERSISTENT_ERRORS_KEY, JSON.stringify(records))
+  return records
+}
+
+export function listPersistentErrors() {
+  return seedPersistentErrors()
+    .map((record) => ({
+      ...record,
+      horas: Math.max(
+        0,
+        Math.floor(
+          (Date.now() - new Date(record.error_desde).getTime()) /
+            (60 * 60 * 1000),
+        ),
+      ),
+    }))
+    .filter((record) => record.horas >= 48)
+    .sort(
+      (first, second) =>
+        new Date(first.error_desde) - new Date(second.error_desde),
+    )
+}
+
+export function getPersistentError(id) {
+  return listPersistentErrors().find(
+    (record) => String(record.id) === String(id),
+  )
 }

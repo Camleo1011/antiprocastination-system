@@ -44,6 +44,9 @@ export default defineConfig({
         adminMetricsLlm: fileURLToPath(
           new URL('admin/metrics/llm/index.html', pages),
         ),
+        adminPersistentErrors: fileURLToPath(
+          new URL('admin/persistent-errors/index.html', pages),
+        ),
       },
     },
   },
