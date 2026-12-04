@@ -31,6 +31,7 @@ export default defineConfig({
           new URL('admin/accounts/index.html', pages),
         ),
         adminRanking: fileURLToPath(new URL('admin/ranking/index.html', pages)),
+        adminMetrics: fileURLToPath(new URL('admin/metrics/index.html', pages)),
       },
     },
   },
