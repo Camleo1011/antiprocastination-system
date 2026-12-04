@@ -1,7 +1,9 @@
 import {
   canViewPersistentErrors,
+  closePersistentError,
   getPersistentError,
 } from '../../admin-store.js'
+import { openDialog } from '../../admin-dialog.js'
 import {
   escapeHtml,
   formatDate,
@@ -147,17 +149,46 @@ if (!canViewPersistentErrors(level)) {
               class="admin-button admin-button--danger"
               type="button"
               id="close-submeta"
-              disabled
-              title="Disponible próximamente"
             >
               Cerrar submeta con el puntaje provisional
             </button>
-            <p class="admin-action-reason">
-              La confirmación se habilitará en PAN-046.
-            </p>
             <a class="admin-button" href="${base}persistent-errors/">Volver</a>
           </div>
         </section>
       </aside>
     </div>`
+
+  main.querySelector('#close-submeta')?.addEventListener('click', () => {
+    openDialog({
+      title: `¿Cerrar la submeta con ${record.puntaje_provisional} puntos?`,
+      body: `
+        <p class="admin-dialog-text">
+          La submeta «${escapeHtml(record.submeta)}» de ${escapeHtml(record.usuario)} se cerrará con ${record.puntaje_provisional} puntos (provisional), que se sumarán a su acumulado una sola vez.
+        </p>
+        <p class="admin-dialog-text">
+          El usuario ya no podrá reintentar. No cuenta como acierto en el primer envío ni activa el día.
+        </p>
+        <label class="admin-check">
+          <input type="checkbox" name="confirmar" value="1" />
+          Entiendo las consecuencias
+        </label>`,
+      confirmLabel: 'Cerrar submeta',
+      danger: true,
+      onConfirm: async (data) => {
+        if (data.confirmar !== '1') {
+          return { error: 'Marca la casilla para continuar.' }
+        }
+        const result = closePersistentError(record.id, true)
+        if (result.code) {
+          return {
+            error:
+              result.code === 'CIERRE_ADMIN_NO_PROCEDE' ?
+                'La evaluación ya se resolvió o la submeta ya está cerrada.'
+              : 'No se pudo cerrar la submeta.',
+          }
+        }
+        location.href = '../?closed=1'
+      },
+    })
+  })
 }

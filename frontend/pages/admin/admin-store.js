@@ -858,3 +858,26 @@ export function getPersistentError(id) {
     (record) => String(record.id) === String(id),
   )
 }
+
+export function closePersistentError(id, confirmar = false) {
+  if (!confirmar) return { code: 'CONFIRMACION_REQUERIDA' }
+
+  const records = seedPersistentErrors()
+  const index = records.findIndex((record) => String(record.id) === String(id))
+  if (index === -1) return { code: 'CIERRE_ADMIN_NO_PROCEDE' }
+
+  const record = records[index]
+  records.splice(index, 1)
+  localStorage.setItem(PERSISTENT_ERRORS_KEY, JSON.stringify(records))
+
+  const accounts = seedAccounts()
+  const account = accounts.find(
+    (item) => String(item.id) === String(record.accountId),
+  )
+  if (account) {
+    account.puntaje = (account.puntaje ?? 0) + (record.puntaje_provisional ?? 0)
+    localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(accounts))
+  }
+
+  return { record }
+}
