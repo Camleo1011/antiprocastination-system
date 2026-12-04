@@ -29,7 +29,8 @@
 
 .goals-header-inner,
 .goals-header nav,
-.goals-header a {
+.goals-header a,
+.goals-header nav span {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -40,16 +41,29 @@
   gap: 48px;
 }
 
-.goals-header a {
+.goals-header a,
+.goals-header nav span {
   min-height: 44px;
   color: var(--muted);
   font-weight: 600;
   text-decoration: none;
 }
 
-.goals-header nav a {
-  padding-inline: 14px;
+.goals-header nav > * {
+  padding-inline: 8px;
   border-radius: 8px;
+}
+
+.goals-header nav svg,
+.goals-brand-mark svg {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .goals-header nav [aria-current] {
@@ -63,15 +77,19 @@
   font-weight: 700;
 }
 
-.goals-brand span {
+.goals-brand-mark {
   display: grid;
+  flex: none;
   place-items: center;
   width: 32px;
   height: 32px;
   border-radius: 8px;
   background: var(--accent);
   color: var(--on-accent);
-  font-size: 1.5rem;
+}
+
+.goals-brand-mark svg {
+  stroke-width: 2.5;
 }
 
 .goals-main {
@@ -531,16 +549,22 @@
     position: fixed;
     z-index: 1;
     inset: auto 0 0;
-    justify-content: space-around;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0;
     min-height: calc(64px + env(safe-area-inset-bottom));
     padding-bottom: env(safe-area-inset-bottom);
     background: var(--surface);
     border-top: 1px solid var(--border);
   }
 
-  .goals-header nav a {
+  .goals-header nav > * {
+    flex-direction: column;
     justify-content: center;
-    width: calc(50% - 16px);
+    gap: 2px;
+    min-height: 52px;
+    padding-inline: 2px;
+    font-size: 0.75rem;
   }
 
   .goals-main {

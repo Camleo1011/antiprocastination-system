@@ -1,0 +1,45 @@
+.wizard-error-summary {
+  margin-bottom: 16px;
+  padding: 14px 16px;
+  border: 1px solid var(--error-border);
+  border-inline-start: 4px solid var(--error-border);
+  border-radius: 8px;
+  background: var(--alert-bg);
+  color: var(--error);
+  font-size: 0.875rem;
+  overflow-wrap: anywhere;
+}
+
+.wizard-error-summary h2 {
+  margin: 0 0 4px;
+  font-size: 1rem;
+}
+
+.wizard-error-summary p {
+  margin: 0 0 8px;
+}
+
+.wizard-error-summary ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.wizard-error-summary a {
+  color: var(--error);
+  font-weight: 600;
+}
+
+.field-error {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.field-error:empty {
+  display: none;
+}
+
+.field-error:not(:empty)::before {
+  content: '⚠';
+  flex: none;
+}

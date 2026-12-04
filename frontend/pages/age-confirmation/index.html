@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Declaración de mayoría de edad | FocusStrike</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="../shared/base.css" />
+    <link rel="stylesheet" href="./age-confirmation.css" />
+    <script type="module" src="./age-confirmation.js"></script>
+  </head>
+  <body class="age-confirmation-page">
+    <a class="skip-link" href="#main">Saltar al contenido principal</a>
+
+    <header class="site-header">
+      <span class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        FocusStrike
+      </span>
+      <a class="sign-out" href="../login/">Cerrar sesión</a>
+    </header>
+
+    <main id="main" class="age-confirmation" tabindex="-1">
+      <h1>Antes de continuar</h1>
+      <div class="warning">
+        <svg
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.1"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M12 3.5 2.8 19.5h18.4L12 3.5ZM12 10v4.5m0 2.7v.1" />
+        </svg>
+        <p>
+          Tu cuenta fue creada por un administrador. Antes de usar FocusStrike
+          debes declarar que eres mayor de 18 años.
+        </p>
+      </div>
+
+      <form method="post">
+        <div class="age-box">
+          <label class="age-check">
+            <input
+              id="age"
+              name="confirma_mayoria_edad"
+              type="checkbox"
+              required
+              aria-describedby="age-note"
+            />
+            Declaro ser mayor de 18 años
+          </label>
+          <p class="field-error" id="age-error" hidden>
+            Debes declarar que eres mayor de 18 años
+          </p>
+          <p class="age-note" id="age-note">
+            Solo guardamos la fecha y hora de tu declaración, nunca tu fecha de
+            nacimiento.
+          </p>
+        </div>
+
+        <button class="primary-button" type="submit" disabled>Continuar</button>
+        <a class="sign-out" href="../login/">
+          No soy mayor de 18 años: cerrar sesión
+        </a>
+      </form>
+
+      <div role="status">
+        <p class="notice" hidden>
+          <strong>Vista previa.</strong> La declaración es válida. Aún no se ha
+          guardado.
+        </p>
+      </div>
+
+      <noscript>
+        <p>Activa JavaScript para probar el formulario.</p>
+      </noscript>
+    </main>
+  </body>
+</html>

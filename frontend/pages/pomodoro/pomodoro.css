@@ -1,0 +1,457 @@
+:root {
+  --clock-track: #e3e8ef;
+  --nav-selected-bg: #eef0ff;
+  --nav-selected-text: #3730a3;
+  --badge-neutral: #ebeef3;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --clock-track: var(--border);
+    --nav-selected-bg: #23264a;
+    --nav-selected-text: #c7cdfe;
+    --badge-neutral: var(--surface);
+  }
+}
+
+.skip-link {
+  position: absolute;
+  z-index: 2;
+  inset: 8px auto auto 8px;
+  padding: 8px 12px;
+  background: var(--surface);
+  transform: translateY(calc(-100% - 12px));
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+.pomodoro-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.header-inner,
+.pomodoro-main {
+  width: min(100% - 80px, 1200px);
+  margin-inline: auto;
+}
+
+.header-inner,
+.brand,
+.client-nav,
+.client-nav > *,
+.brand-mark,
+.account-mark {
+  display: flex;
+  align-items: center;
+}
+
+.header-inner {
+  min-height: 64px;
+  column-gap: clamp(16px, 4vw, 52px);
+}
+
+.brand {
+  gap: 10px;
+  min-height: 44px;
+  color: var(--text);
+  font-size: 1.125rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.brand-mark,
+.account-mark {
+  flex: none;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.account-mark {
+  margin-inline-start: auto;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.client-nav {
+  gap: 4px;
+}
+
+.client-nav > * {
+  gap: 8px;
+  justify-content: center;
+  min-height: 44px;
+  padding-inline: 12px;
+  border-radius: 8px;
+  color: var(--muted);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.client-nav a:hover {
+  text-decoration: underline;
+}
+
+.client-nav .nav-active {
+  color: var(--nav-selected-text);
+  background: var(--nav-selected-bg);
+  font-weight: 700;
+}
+
+.pomodoro-main {
+  padding-block: 28px 24px;
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: 1.875rem;
+  line-height: 1.25;
+}
+
+h2 {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.pomodoro-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 24px;
+}
+
+.card,
+dialog {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--card-shadow);
+}
+
+.clock {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: min(100%, 236px);
+  margin: 4px auto 0;
+  aspect-ratio: 1;
+}
+
+.clock-ring {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  fill: none;
+  stroke-width: 12;
+}
+
+.clock-track {
+  stroke: var(--clock-track);
+}
+
+.clock-ring circle {
+  vector-effect: non-scaling-stroke;
+}
+
+.clock-progress {
+  stroke: var(--accent);
+  stroke-linecap: round;
+}
+
+.clock-progress[stroke-dasharray='0 100'] {
+  visibility: hidden;
+}
+
+.clock-face {
+  position: relative;
+  text-align: center;
+  padding-top: 18px;
+}
+
+#timer {
+  font:
+    700 clamp(2rem, 12vw, 3rem) / 1.15 'JetBrains Mono',
+    ui-monospace,
+    monospace;
+}
+
+#phase {
+  margin: 4px 0 0;
+  color: var(--accent);
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.durations,
+.muted,
+.history-note,
+.session-subgoal {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.durations {
+  margin: 18px 0 12px;
+  text-align: center;
+}
+
+.timer-actions,
+.dialog-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.timer-actions .primary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.secondary-button {
+  min-height: 44px;
+  padding: 8px 18px;
+  border: 2px solid var(--accent);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--accent);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.subgoal-field {
+  margin-top: 16px;
+}
+
+select {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 11px;
+  border: 1px solid var(--field-border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  text-overflow: ellipsis;
+}
+
+.edit-times {
+  min-height: 44px;
+  margin-top: 4px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--accent);
+  font-weight: 600;
+  text-align: start;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+#timer-notice,
+#subgoal-notice,
+#history-error {
+  margin: 0;
+}
+
+#timer-notice:not(:empty),
+#subgoal-notice:not(:empty),
+#history-error:not(:empty) {
+  margin-top: 8px;
+}
+
+.error {
+  color: var(--error);
+  font-size: 0.875rem;
+}
+
+.history-list {
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.session-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding-block: 12px;
+  overflow-wrap: anywhere;
+}
+
+.session-row + .session-row {
+  border-top: 1px solid var(--border);
+}
+
+.session-summary,
+.session-subgoal {
+  margin: 0;
+}
+
+.session-summary {
+  font-weight: 600;
+}
+
+.session-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+  align-self: center;
+  min-height: 28px;
+  padding-inline: 9px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--badge-neutral);
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.session-badge--completed {
+  border-color: transparent;
+  background: var(--notice-bg);
+  color: var(--notice-icon);
+}
+
+.session-badge .icon {
+  width: 16px;
+  height: 16px;
+}
+
+.history-note {
+  margin: 12px 0 0;
+}
+
+dialog {
+  width: min(440px, 100% - 32px);
+}
+
+dialog::backdrop {
+  background: rgb(0 0 0 / 55%);
+}
+
+.duration-fields {
+  display: grid;
+  gap: 12px;
+  margin-block: 16px;
+}
+
+.dialog-actions {
+  justify-content: flex-end;
+}
+
+@media (max-width: 900px) {
+  .header-inner,
+  .pomodoro-main {
+    width: calc(100% - 32px);
+  }
+
+  .header-inner {
+    min-height: 56px;
+  }
+
+  .client-nav {
+    position: fixed;
+    z-index: 1;
+    inset: auto 0 0;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0;
+    padding-bottom: env(safe-area-inset-bottom);
+    border-top: 1px solid var(--border);
+    background: var(--surface);
+  }
+
+  .client-nav > * {
+    flex-direction: column;
+    gap: 3px;
+    min-height: 64px;
+    padding-inline: 0;
+    border-radius: 0;
+    font-size: clamp(0.6875rem, 3.75vw, 0.875rem);
+  }
+
+  .client-nav .icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  .client-nav .nav-active {
+    min-height: 56px;
+    margin: 4px 6px;
+    border-radius: 8px;
+  }
+
+  .client-nav a:focus-visible {
+    outline-offset: -3px;
+  }
+
+  .pomodoro-main {
+    padding-block: 20px calc(88px + env(safe-area-inset-bottom));
+  }
+
+  h1 {
+    margin-bottom: 8px;
+    font-size: 1.5rem;
+    font-weight: 600;
+  }
+
+  .pomodoro-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .card {
+    padding: 16px;
+  }
+
+  .clock {
+    width: min(100%, 196px);
+    margin-top: 5px;
+  }
+
+  .durations {
+    margin-top: 14px;
+  }
+
+  .timer-actions {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .session-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .session-badge {
+    align-self: flex-start;
+  }
+}
