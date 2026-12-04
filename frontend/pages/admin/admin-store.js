@@ -1,6 +1,8 @@
 const LEVEL_KEY = 'focusstrike:admin:level:v1'
 const ACCOUNTS_KEY = 'focusstrike:admin:accounts:v1'
 const METRICS_KEY = 'focusstrike:admin:metrics:v1'
+const LLM_METRICS_KEY = 'focusstrike:admin:llm-metrics:v1'
+const PERSISTENT_ERRORS_KEY = 'focusstrike:admin:persistent-errors:v1'
 
 export const levels = {
   soporte: { label: 'Soporte' },
@@ -10,13 +12,15 @@ export const levels = {
 
 export const levelOrder = ['soporte', 'moderador', 'super']
 
+export const CURRENT_ADMIN_ID = 20
+
 export const adminRoutes = {
   accountDetail: 'accounts/detail/',
   accountCreate: 'accounts/new/',
-  accountEdit: null,
+  accountEdit: 'accounts/edit/',
   evidences: 'evidence-list/',
-  persistentErrors: null,
-  llmMetrics: null,
+  persistentErrors: 'persistent-errors/',
+  llmMetrics: 'metrics/llm/',
 }
 
 export function getAdminLevel() {
@@ -338,7 +342,7 @@ export function getAppMetrics() {
 }
 
 export function getPersistentErrorCount() {
-  return seedMetrics().errores_persistentes
+  return listPersistentErrors().length
 }
 
 export function getAdminRanking() {
@@ -404,6 +408,119 @@ export function isLastSuper(account) {
     activeSupers.length === 1 &&
     String(activeSupers[0].id) === String(account.id)
   )
+}
+
+export function isCurrentAdmin(account) {
+  return String(account.id) === String(CURRENT_ADMIN_ID)
+}
+
+export function setAccountState(id, estado) {
+  if (!['activa', 'bloqueada'].includes(estado)) {
+    return { code: 'VALIDACION_FALLIDA' }
+  }
+  const accounts = seedAccounts()
+  const index = accounts.findIndex(
+    (account) => String(account.id) === String(id),
+  )
+  if (index === -1) return { code: 'RECURSO_NO_ENCONTRADO' }
+
+  const account = accounts[index]
+  if (estado === 'bloqueada') {
+    if (isCurrentAdmin(account)) return { code: 'AUTO_BLOQUEO' }
+    if (isLastSuper(account)) return { code: 'ULTIMO_SUPER' }
+  }
+
+  const updated = {
+    ...account,
+    estado,
+    bloqueo_temporal_hasta: null,
+  }
+  accounts[index] = updated
+  localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(accounts))
+  return { account: updated }
+}
+
+export function deleteAccount(id) {
+  const accounts = seedAccounts()
+  const index = accounts.findIndex(
+    (account) => String(account.id) === String(id),
+  )
+  if (index === -1) return { code: 'RECURSO_NO_ENCONTRADO' }
+
+  const account = accounts[index]
+  if (isCurrentAdmin(account)) return { code: 'AUTOELIMINACION' }
+  if (isLastSuper(account)) return { code: 'ULTIMO_SUPER' }
+
+  accounts.splice(index, 1)
+  localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(accounts))
+  return { account }
+}
+
+export function changeAccountLevel(id, nivel) {
+  const accounts = seedAccounts()
+  const index = accounts.findIndex(
+    (account) => String(account.id) === String(id),
+  )
+  if (index === -1) return { code: 'RECURSO_NO_ENCONTRADO' }
+
+  const account = accounts[index]
+  if (account.rol !== 'administrador') {
+    return { code: 'RECURSO_NO_ENCONTRADO' }
+  }
+  if (!Object.hasOwn(levels, nivel)) {
+    return {
+      code: 'VALIDACION_FALLIDA',
+      fieldErrors: { nivel: 'Elige un nivel de acceso.' },
+    }
+  }
+  if (isCurrentAdmin(account)) return { code: 'AUTO_MODIFICACION' }
+  if (isLastSuper(account) && nivel !== 'super') {
+    return { code: 'ULTIMO_SUPER' }
+  }
+
+  const updated = { ...account, nivel }
+  accounts[index] = updated
+  localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(accounts))
+  return { account: updated }
+}
+
+export function changeAccountRole(id, rol, nivel) {
+  if (!['cliente', 'administrador'].includes(rol)) {
+    return {
+      code: 'VALIDACION_FALLIDA',
+      fieldErrors: { rol: 'Elige un rol.' },
+    }
+  }
+  const accounts = seedAccounts()
+  const index = accounts.findIndex(
+    (account) => String(account.id) === String(id),
+  )
+  if (index === -1) return { code: 'RECURSO_NO_ENCONTRADO' }
+
+  const account = accounts[index]
+  if (account.tiene_datos) return { code: 'CUENTA_CON_DATOS' }
+  if (isCurrentAdmin(account)) return { code: 'AUTO_MODIFICACION' }
+  if (rol === 'administrador' && !Object.hasOwn(levels, nivel)) {
+    return {
+      code: 'VALIDACION_FALLIDA',
+      fieldErrors: { nivel: 'Elige un nivel de acceso.' },
+    }
+  }
+  if (isLastSuper(account) && (rol !== 'administrador' || nivel !== 'super')) {
+    return { code: 'ULTIMO_SUPER' }
+  }
+
+  const updated = {
+    ...account,
+    rol,
+    nivel: rol === 'administrador' ? nivel : null,
+    puntaje: rol === 'cliente' ? 0 : null,
+    zona_horaria: account.zona_horaria ?? 'America/Bogota',
+    tiene_datos: false,
+  }
+  accounts[index] = updated
+  localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(accounts))
+  return { account: updated }
 }
 
 export function createAccount(data, actorLevel = 'super') {
@@ -479,4 +596,292 @@ export function createAccount(data, actorLevel = 'super') {
   accounts.push(account)
   localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(accounts))
   return { account }
+}
+
+export function updateAccount(id, data) {
+  const accounts = seedAccounts()
+  const index = accounts.findIndex(
+    (account) => String(account.id) === String(id),
+  )
+  if (index === -1) return { code: 'RECURSO_NO_ENCONTRADO' }
+
+  const current = accounts[index]
+  const fieldErrors = {}
+  const nombre = String(data.nombre ?? '').trim()
+  const correo = String(data.correo ?? '')
+    .trim()
+    .toLowerCase()
+  let duplicateEmail = false
+
+  if (!nombre || Array.from(nombre).length > 150) {
+    fieldErrors.nombre = 'Escribe un nombre de hasta 150 caracteres.'
+  }
+
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(correo)) {
+    fieldErrors.correo = 'Escribe un correo como nombre@dominio.com.'
+  } else {
+    duplicateEmail = accounts.some(
+      (account) =>
+        String(account.id) !== String(id) &&
+        account.correo.toLowerCase() === correo,
+    )
+    if (duplicateEmail) {
+      fieldErrors.correo = 'Ese correo ya está registrado.'
+    }
+  }
+
+  if (Object.keys(fieldErrors).length) {
+    return {
+      fieldErrors,
+      code: duplicateEmail ? 'CORREO_DUPLICADO' : 'VALIDACION_FALLIDA',
+    }
+  }
+
+  const account = { ...current, nombre, correo }
+  accounts[index] = account
+  localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(accounts))
+  return { account }
+}
+
+function seedLlmMetrics() {
+  const stored = localStorage.getItem(LLM_METRICS_KEY)
+  if (stored) {
+    try {
+      return JSON.parse(stored)
+    } catch {
+      localStorage.removeItem(LLM_METRICS_KEY)
+    }
+  }
+
+  const day = (offset) => {
+    const date = new Date()
+    date.setDate(date.getDate() - offset)
+    return date.toISOString().slice(0, 10)
+  }
+
+  const rows = [
+    {
+      operacion: 'desglose',
+      fecha: day(2),
+      llamadas: 120,
+      tokens: 310000,
+      costo: 4.2,
+      latencia: 38000,
+    },
+    {
+      operacion: 'fechas',
+      fecha: day(3),
+      llamadas: 45,
+      tokens: 40000,
+      costo: 0.6,
+      latencia: 6000,
+    },
+    {
+      operacion: 'recomendacion',
+      fecha: day(5),
+      llamadas: 60,
+      tokens: 52000,
+      costo: 0.75,
+      latencia: 8000,
+    },
+    {
+      operacion: 'evaluacion',
+      fecha: day(7),
+      llamadas: 1020,
+      tokens: 1900000,
+      costo: 28.1,
+      latencia: 22000,
+    },
+  ]
+
+  localStorage.setItem(LLM_METRICS_KEY, JSON.stringify(rows))
+  return rows
+}
+
+export function getLlmMetrics(desde) {
+  const from =
+    desde ??
+    new Date(Date.now() - 30 * 24 * 60 * 60 * 1000).toISOString().slice(0, 10)
+  const rows = seedLlmMetrics().filter((row) => row.fecha >= from)
+  const grouped = new Map()
+
+  for (const row of rows) {
+    const current = grouped.get(row.operacion) ?? {
+      llamadas: 0,
+      tokens: 0,
+      costo: 0,
+      latenciaTotal: 0,
+      registros: 0,
+    }
+    current.llamadas += row.llamadas
+    current.tokens += row.tokens
+    current.costo += row.costo
+    current.latenciaTotal += row.latencia
+    current.registros += 1
+    grouped.set(row.operacion, current)
+  }
+
+  const operations = [
+    { key: 'desglose', label: 'Desglose' },
+    { key: 'fechas', label: 'Sugerencia de fechas' },
+    { key: 'recomendacion', label: 'Recomendación' },
+    { key: 'evaluacion', label: 'Evaluación' },
+  ]
+
+  const resultRows = operations
+    .filter((operation) => grouped.has(operation.key))
+    .map((operation) => {
+      const data = grouped.get(operation.key)
+      return {
+        operacion: operation.label,
+        llamadas: data.llamadas,
+        tokens: data.tokens,
+        costo: data.costo,
+        latencia: data.latenciaTotal / data.registros,
+      }
+    })
+
+  return {
+    rows: resultRows,
+    totals: resultRows.reduce(
+      (totals, row) => {
+        totals.llamadas += row.llamadas
+        totals.tokens += row.tokens
+        totals.costo += row.costo
+        return totals
+      },
+      { llamadas: 0, tokens: 0, costo: 0 },
+    ),
+  }
+}
+
+function seedPersistentErrors() {
+  const stored = localStorage.getItem(PERSISTENT_ERRORS_KEY)
+  if (stored) {
+    try {
+      return JSON.parse(stored)
+    } catch {
+      localStorage.removeItem(PERSISTENT_ERRORS_KEY)
+    }
+  }
+
+  const hoursAgo = (hours) =>
+    new Date(Date.now() - hours * 60 * 60 * 1000).toISOString()
+  const dayAgo = (days) => {
+    const date = new Date()
+    date.setDate(date.getDate() - days)
+    return date.toISOString().slice(0, 10)
+  }
+
+  const records = [
+    {
+      id: 1,
+      accountId: 3,
+      usuario: 'Marta Ríos',
+      correo: 'marta.rios@correo.com',
+      meta: 'Leer 2 libros',
+      submeta: 'Leer capítulo 2',
+      fecha_programada: dayAgo(2),
+      horario_inicio: '14:00',
+      horario_fin: '15:00',
+      error_desde: hoursAgo(91),
+      puntaje_provisional: 50,
+      evidencias: [
+        {
+          envio: 1,
+          archivo: 'capitulo2.pdf',
+          dictamen: 'Incoherente',
+          puntos: 50,
+          estado: 'Evaluada',
+        },
+        {
+          envio: 2,
+          archivo: 'capitulo2-v2.pdf',
+          dictamen: null,
+          puntos: null,
+          estado: 'Error persistente',
+        },
+      ],
+    },
+    {
+      id: 2,
+      accountId: 2,
+      usuario: 'Luis Prada',
+      correo: 'luis.prada@correo.com',
+      meta: 'Aprender cálculo',
+      submeta: 'Resolver guía 2',
+      fecha_programada: dayAgo(1),
+      horario_inicio: '16:00',
+      horario_fin: '18:00',
+      error_desde: hoursAgo(66),
+      puntaje_provisional: 50,
+      evidencias: [
+        {
+          envio: 1,
+          archivo: 'guia2.docx',
+          dictamen: 'Incoherente',
+          puntos: 50,
+          estado: 'Evaluada',
+        },
+        {
+          envio: 2,
+          archivo: 'guia2-v2.pdf',
+          dictamen: null,
+          puntos: null,
+          estado: 'Error persistente',
+        },
+      ],
+    },
+  ]
+
+  localStorage.setItem(PERSISTENT_ERRORS_KEY, JSON.stringify(records))
+  return records
+}
+
+export function listPersistentErrors() {
+  return seedPersistentErrors()
+    .map((record) => ({
+      ...record,
+      horas: Math.max(
+        0,
+        Math.floor(
+          (Date.now() - new Date(record.error_desde).getTime()) /
+            (60 * 60 * 1000),
+        ),
+      ),
+    }))
+    .filter((record) => record.horas >= 48)
+    .sort(
+      (first, second) =>
+        new Date(first.error_desde) - new Date(second.error_desde),
+    )
+}
+
+export function getPersistentError(id) {
+  return listPersistentErrors().find(
+    (record) => String(record.id) === String(id),
+  )
+}
+
+export function closePersistentError(id, confirmar = false) {
+  if (!confirmar) return { code: 'CONFIRMACION_REQUERIDA' }
+
+  const records = seedPersistentErrors()
+  const index = records.findIndex((record) => String(record.id) === String(id))
+  if (index === -1) return { code: 'CIERRE_ADMIN_NO_PROCEDE' }
+
+  const record = records[index]
+  records.splice(index, 1)
+  localStorage.setItem(PERSISTENT_ERRORS_KEY, JSON.stringify(records))
+
+  const accounts = seedAccounts()
+  const account = accounts.find(
+    (item) => String(item.id) === String(record.accountId),
+  )
+  if (account) {
+    account.puntaje = (account.puntaje ?? 0) + (record.puntaje_provisional ?? 0)
+    localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(accounts))
+  }
+
+  return { record }
 }

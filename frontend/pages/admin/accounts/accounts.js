@@ -24,6 +24,7 @@ const filters = {
   estado: '',
 }
 let page = 1
+const deleted = new URLSearchParams(location.search).get('deleted') === '1'
 
 const levelNotes = {
   soporte: 'Con nivel soporte solo puedes consultar las cuentas.',
@@ -40,6 +41,7 @@ const createButton =
   : ''
 
 main.innerHTML = `
+  ${deleted ? '<p class="admin-toast" role="status">Cuenta eliminada.</p>' : ''}
   <div class="admin-heading">
     <div>
       <h1>Cuentas</h1>
@@ -144,7 +146,7 @@ function editAction(account) {
 
 function blockAction(account) {
   const label = account.estado === 'bloqueada' ? 'Desbloquear' : 'Bloquear'
-  return `<button class="admin-action" type="button" disabled title="Disponible próximamente">${label}</button>`
+  return `<a class="admin-action" href="${base}accounts/detail/?id=${account.id}&action=block">${label}</a>`
 }
 
 function actionsFor(account) {

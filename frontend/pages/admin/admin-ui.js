@@ -58,6 +58,27 @@ export function formatTime(value) {
   }).format(new Date(value))
 }
 
+let toastTimer
+
+export function showToast(message) {
+  const main = document.querySelector('#admin-main')
+  if (!main) return
+  let toast = main.querySelector('#admin-toast')
+  if (!toast) {
+    toast = document.createElement('p')
+    toast.id = 'admin-toast'
+    toast.className = 'admin-toast'
+    toast.setAttribute('role', 'status')
+    main.prepend(toast)
+  }
+  toast.textContent = message
+  toast.hidden = false
+  clearTimeout(toastTimer)
+  toastTimer = setTimeout(() => {
+    toast.hidden = true
+  }, 8000)
+}
+
 const stateConfig = {
   activa: {
     label: 'Activa',
