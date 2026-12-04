@@ -33,6 +33,9 @@ export default defineConfig({
         adminAccounts: fileURLToPath(
           new URL('admin/accounts/index.html', pages),
         ),
+        adminEvidences: fileURLToPath(
+          new URL('admin/evidence-list/index.html', pages),
+        ),
         adminRanking: fileURLToPath(new URL('admin/ranking/index.html', pages)),
         adminMetrics: fileURLToPath(new URL('admin/metrics/index.html', pages)),
       },

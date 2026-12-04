@@ -1,0 +1,45 @@
+.evidence-filters,
+.evidence-dates {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.evidence-filters .admin-filters {
+  grid-template-columns: minmax(10rem, 1fr) repeat(2, minmax(8rem, 1fr)) auto;
+  align-items: end;
+}
+
+.evidence-dates {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.evidence-dates legend {
+  padding: 0;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.evidence-dates input {
+  min-width: 0;
+}
+
+#evidence-table td {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 1150px) {
+  .evidence-filters .admin-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .evidence-filters .admin-filters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -1,5 +1,6 @@
 import {
   adminRoutes,
+  canViewEvidences,
   canViewLlm,
   canViewMetrics,
   canViewPersistentErrors,
@@ -33,8 +34,6 @@ function shortcut({ title, text, href, action }) {
     </a>`
 }
 
-const evidenceRoute =
-  adminRoutes.evidences ? `${base}${adminRoutes.evidences}` : null
 const errorRoute =
   adminRoutes.persistentErrors ? `${base}${adminRoutes.persistentErrors}` : null
 const llmRoute =
@@ -92,12 +91,16 @@ main.innerHTML = `
       href: `${base}accounts/`,
       action: 'Abrir cuentas',
     })}
-    ${shortcut({
-      title: 'Evidencias',
-      text: 'Revisión de envíos.',
-      href: evidenceRoute,
-      action: 'Abrir evidencias',
-    })}
+    ${
+      canViewEvidences(level) ?
+        shortcut({
+          title: 'Evidencias',
+          text: 'Consulta de envíos.',
+          href: `${base}${adminRoutes.evidences}`,
+          action: 'Abrir evidencias',
+        })
+      : ''
+    }
     ${shortcut({
       title: 'Ranking',
       text: 'Todas las cuentas cliente.',
