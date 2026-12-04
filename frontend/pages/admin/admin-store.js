@@ -11,8 +11,8 @@ export const levels = {
 export const levelOrder = ['soporte', 'moderador', 'super']
 
 export const adminRoutes = {
-  accountDetail: null,
-  accountCreate: null,
+  accountDetail: 'accounts/detail/',
+  accountCreate: 'accounts/new/',
   accountEdit: null,
   evidences: null,
   persistentErrors: null,
@@ -287,18 +287,22 @@ function seedAccounts() {
 }
 
 function normalizeAccount(account) {
+  const normalized = {
+    ...account,
+    zona_horaria: account.zona_horaria ?? 'America/Bogota',
+  }
   if (
     account.estado === 'temporal' &&
     account.bloqueo_temporal_hasta &&
     new Date(account.bloqueo_temporal_hasta) <= new Date()
   ) {
     return {
-      ...account,
+      ...normalized,
       estado: 'activa',
       bloqueo_temporal_hasta: null,
     }
   }
-  return account
+  return normalized
 }
 
 export function listAccounts() {
@@ -376,4 +380,99 @@ export function canManageAccount(level, account) {
   if (level === 'soporte') return false
   if (level === 'super') return true
   return account.rol === 'cliente'
+}
+
+export function isLastSuper(account) {
+  if (
+    account.rol !== 'administrador' ||
+    account.nivel !== 'super' ||
+    account.estado === 'bloqueada'
+  ) {
+    return false
+  }
+  const activeSupers = listAccounts().filter(
+    (item) =>
+      item.rol === 'administrador' &&
+      item.nivel === 'super' &&
+      item.estado !== 'bloqueada',
+  )
+  return (
+    activeSupers.length === 1 &&
+    String(activeSupers[0].id) === String(account.id)
+  )
+}
+
+export function createAccount(data, actorLevel = 'super') {
+  const accounts = seedAccounts()
+  const fieldErrors = {}
+  const nombre = String(data.nombre ?? '').trim()
+  const correo = String(data.correo ?? '')
+    .trim()
+    .toLowerCase()
+  const contrasena = String(data.contrasena ?? '')
+  const rol = data.rol
+  const nivel = rol === 'administrador' ? data.nivel : null
+  let duplicateEmail = false
+
+  if (!nombre || Array.from(nombre).length > 150) {
+    fieldErrors.nombre = 'Escribe un nombre de hasta 150 caracteres.'
+  }
+
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(correo)) {
+    fieldErrors.correo = 'Escribe un correo como nombre@dominio.com.'
+  } else {
+    duplicateEmail = accounts.some(
+      (account) => account.correo.toLowerCase() === correo,
+    )
+    if (duplicateEmail) {
+      fieldErrors.correo = 'Ese correo ya está registrado.'
+    }
+  }
+
+  if (
+    contrasena.length < 8 ||
+    !/[A-Za-z]/.test(contrasena) ||
+    !/\d/.test(contrasena)
+  ) {
+    fieldErrors.contrasena =
+      'Usa al menos 8 caracteres, con una letra y un número.'
+  }
+
+  if (rol !== 'cliente' && rol !== 'administrador') {
+    fieldErrors.rol = 'Elige un rol.'
+  } else if (rol === 'administrador') {
+    if (actorLevel !== 'super') {
+      fieldErrors.rol = 'Solo un super puede crear administradores.'
+    }
+    if (!Object.hasOwn(levels, data.nivel)) {
+      fieldErrors.nivel = 'Elige un nivel de acceso.'
+    }
+  }
+
+  if (Object.keys(fieldErrors).length) {
+    return {
+      fieldErrors,
+      code: duplicateEmail ? 'CORREO_DUPLICADO' : 'VALIDACION_FALLIDA',
+    }
+  }
+
+  const id =
+    Math.max(0, ...accounts.map((account) => Number(account.id) || 0)) + 1
+  const account = {
+    id,
+    nombre,
+    correo,
+    rol,
+    nivel,
+    estado: 'activa',
+    bloqueo_temporal_hasta: null,
+    puntaje: null,
+    zona_horaria: 'America/Bogota',
+    fecha_registro: new Date().toISOString().slice(0, 10),
+    tiene_datos: false,
+  }
+
+  accounts.push(account)
+  localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(accounts))
+  return { account }
 }
