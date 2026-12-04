@@ -434,6 +434,22 @@ export function setAccountState(id, estado) {
   return { account: updated }
 }
 
+export function deleteAccount(id) {
+  const accounts = seedAccounts()
+  const index = accounts.findIndex(
+    (account) => String(account.id) === String(id),
+  )
+  if (index === -1) return { code: 'RECURSO_NO_ENCONTRADO' }
+
+  const account = accounts[index]
+  if (isCurrentAdmin(account)) return { code: 'AUTOELIMINACION' }
+  if (isLastSuper(account)) return { code: 'ULTIMO_SUPER' }
+
+  accounts.splice(index, 1)
+  localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(accounts))
+  return { account }
+}
+
 export function changeAccountLevel(id, nivel) {
   const accounts = seedAccounts()
   const index = accounts.findIndex(

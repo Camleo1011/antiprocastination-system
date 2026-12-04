@@ -3,6 +3,7 @@ import {
   canManageAccount,
   changeAccountLevel,
   changeAccountRole,
+  deleteAccount,
   getAccount,
   isCurrentAdmin,
   isLastSuper,
@@ -115,6 +116,13 @@ function levelAction(account) {
     </div>`
 }
 
+function deleteAction() {
+  return `
+    <div class="admin-action-row">
+      <button class="admin-button" type="button" data-action="delete">Eliminar</button>
+    </div>`
+}
+
 function actionsMarkup(account) {
   if (level === 'soporte') {
     return '<p class="admin-readonly-note">Solo lectura. Tu nivel no permite modificar cuentas.</p>'
@@ -151,11 +159,15 @@ function actionsMarkup(account) {
         rows.push(levelAction(account))
       }
     }
-    const deleteReason =
-      isLastSuper(account) ?
-        'No puedes eliminar al único super activo.'
-      : 'Disponible próximamente.'
-    rows.push(actionRow('Eliminar', deleteReason))
+    if (isCurrentAdmin(account)) {
+      rows.push(actionRow('Eliminar', 'No puedes eliminar tu propia cuenta.'))
+    } else if (isLastSuper(account)) {
+      rows.push(
+        actionRow('Eliminar', 'No puedes eliminar al único super activo.'),
+      )
+    } else {
+      rows.push(deleteAction(account))
+    }
   }
 
   return `<div class="admin-actions-stack">${rows.join('')}</div>`
@@ -273,6 +285,42 @@ function openLevelDialog(account) {
   })
 }
 
+function openDeleteDialog(account) {
+  openDialog({
+    title: `¿Eliminar la cuenta de ${escapeHtml(account.nombre)}?`,
+    body: `
+      <p class="admin-dialog-text">
+        Se borra en cascada: metas, submetas, evidencias y sus archivos; logros, días activos y puntaje. No se puede deshacer. Si la cuenta es de administrador, las submetas que cerró permanecen finalizadas.
+      </p>
+      <div class="admin-field">
+        <label for="delete-email">Escribe el correo de la cuenta para confirmar</label>
+        <input id="delete-email" name="correo" type="email" autocomplete="off" />
+        <p class="admin-inline-help">${escapeHtml(account.correo)}</p>
+      </div>
+      <label class="admin-check">
+        <input type="checkbox" name="confirmar" value="1" />
+        Entiendo que no se puede deshacer
+      </label>`,
+    confirmLabel: 'Eliminar cuenta',
+    danger: true,
+    onConfirm: async (data) => {
+      if (
+        String(data.correo ?? '')
+          .trim()
+          .toLowerCase() !== account.correo.toLowerCase()
+      ) {
+        return { error: 'El correo no coincide.' }
+      }
+      if (data.confirmar !== '1') {
+        return { error: 'Marca la casilla para continuar.' }
+      }
+      const result = deleteAccount(account.id)
+      if (result.code) return { error: codeMessage(result.code) }
+      location.href = `${base}accounts/?deleted=1`
+    },
+  })
+}
+
 function renderNotFound() {
   main.innerHTML = `
     <a class="admin-back" href="${base}accounts/">‹ Volver a cuentas</a>
@@ -365,6 +413,9 @@ function render() {
   main
     .querySelector('[data-action="level"]')
     ?.addEventListener('click', () => openLevelDialog(account))
+  main
+    .querySelector('[data-action="delete"]')
+    ?.addEventListener('click', () => openDeleteDialog(account))
 
   if (pendingAction === 'block') {
     pendingAction = null
