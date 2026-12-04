@@ -434,6 +434,45 @@ export function setAccountState(id, estado) {
   return { account: updated }
 }
 
+export function changeAccountRole(id, rol, nivel) {
+  if (!['cliente', 'administrador'].includes(rol)) {
+    return {
+      code: 'VALIDACION_FALLIDA',
+      fieldErrors: { rol: 'Elige un rol.' },
+    }
+  }
+  const accounts = seedAccounts()
+  const index = accounts.findIndex(
+    (account) => String(account.id) === String(id),
+  )
+  if (index === -1) return { code: 'RECURSO_NO_ENCONTRADO' }
+
+  const account = accounts[index]
+  if (account.tiene_datos) return { code: 'CUENTA_CON_DATOS' }
+  if (isCurrentAdmin(account)) return { code: 'AUTO_MODIFICACION' }
+  if (rol === 'administrador' && !Object.hasOwn(levels, nivel)) {
+    return {
+      code: 'VALIDACION_FALLIDA',
+      fieldErrors: { nivel: 'Elige un nivel de acceso.' },
+    }
+  }
+  if (isLastSuper(account) && (rol !== 'administrador' || nivel !== 'super')) {
+    return { code: 'ULTIMO_SUPER' }
+  }
+
+  const updated = {
+    ...account,
+    rol,
+    nivel: rol === 'administrador' ? nivel : null,
+    puntaje: rol === 'cliente' ? 0 : null,
+    zona_horaria: account.zona_horaria ?? 'America/Bogota',
+    tiene_datos: false,
+  }
+  accounts[index] = updated
+  localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(accounts))
+  return { account: updated }
+}
+
 export function createAccount(data, actorLevel = 'super') {
   const accounts = seedAccounts()
   const fieldErrors = {}

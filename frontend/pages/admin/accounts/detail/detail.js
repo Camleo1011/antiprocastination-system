@@ -1,9 +1,11 @@
 import {
   adminRoutes,
   canManageAccount,
+  changeAccountRole,
   getAccount,
   isCurrentAdmin,
   isLastSuper,
+  levelOrder,
   levels,
   setAccountState,
 } from '../../admin-store.js'
@@ -32,6 +34,8 @@ function codeMessage(code) {
   const messages = {
     ULTIMO_SUPER: 'No puedes dejar el sistema sin administrador super activo.',
     AUTO_BLOQUEO: 'No puedes bloquear tu propia cuenta desde la demo.',
+    AUTO_MODIFICACION:
+      'No puedes cambiar el rol o el nivel de tu propia cuenta desde la demo.',
     AUTOELIMINACION: 'No puedes eliminar tu propia cuenta.',
     CUENTA_CON_DATOS: 'La cuenta tiene datos: el rol no se puede cambiar.',
     CONFIRMACION_REQUERIDA: 'Confirma la acción para continuar.',
@@ -96,6 +100,13 @@ function blockAction(account) {
     </div>`
 }
 
+function roleAction(account) {
+  return `
+    <div class="admin-action-row">
+      <button class="admin-button" type="button" data-action="role">Cambiar rol</button>
+    </div>`
+}
+
 function actionsMarkup(account) {
   if (level === 'soporte') {
     return '<p class="admin-readonly-note">Solo lectura. Tu nivel no permite modificar cuentas.</p>'
@@ -109,7 +120,16 @@ function actionsMarkup(account) {
 
   if (level === 'super') {
     if (!account.tiene_datos) {
-      rows.push(actionRow('Cambiar rol', 'Disponible próximamente.'))
+      if (isCurrentAdmin(account)) {
+        rows.push(
+          actionRow(
+            'Cambiar rol',
+            'No puedes cambiar el rol de tu propia cuenta desde la demo.',
+          ),
+        )
+      } else {
+        rows.push(roleAction(account))
+      }
     }
     if (account.rol === 'administrador') {
       rows.push(actionRow('Cambiar nivel', 'Disponible próximamente.'))
@@ -150,6 +170,54 @@ function openBlockDialog(account) {
       render()
       showToast(blocking ? 'Cuenta bloqueada.' : 'Cuenta desbloqueada.')
     },
+  })
+}
+
+function openRoleDialog(account) {
+  const levelOptions = levelOrder
+    .map(
+      (key) =>
+        `<option value="${key}"${key === account.nivel ? ' selected' : ''}>${levels[key].label}</option>`,
+    )
+    .join('')
+
+  const dialog = openDialog({
+    title: `Cambiar el rol de ${escapeHtml(account.nombre)}`,
+    description: `Rol actual: ${roleLabel(account)}.`,
+    body: `
+      <div class="admin-field">
+        <label for="role-target">Rol destino</label>
+        <select id="role-target" name="rol">
+          <option value="cliente"${account.rol === 'cliente' ? ' selected' : ''}>Cliente</option>
+          <option value="administrador"${account.rol === 'administrador' ? ' selected' : ''}>Administrador</option>
+        </select>
+      </div>
+      <div class="admin-field" id="role-level-field">
+        <label for="role-level">Nivel de acceso</label>
+        <select id="role-level" name="nivel">
+          <option value="">Elige un nivel</option>
+          ${levelOptions}
+        </select>
+      </div>
+      <p class="admin-dialog-text">Se eliminarán los datos propios del rol anterior y se crearán los del nuevo con valores por defecto.</p>`,
+    confirmLabel: 'Cambiar rol',
+    focusCancel: false,
+    onConfirm: async (data) => {
+      if (data.rol === 'administrador' && !data.nivel) {
+        return { error: 'Elige un nivel de acceso.' }
+      }
+      const result = changeAccountRole(account.id, data.rol, data.nivel)
+      if (result.code) return { error: codeMessage(result.code) }
+      render()
+      showToast('Rol actualizado.')
+    },
+  })
+
+  const role = dialog.querySelector('#role-target')
+  const levelField = dialog.querySelector('#role-level-field')
+  levelField.hidden = role.value !== 'administrador'
+  role.addEventListener('change', () => {
+    levelField.hidden = role.value !== 'administrador'
   })
 }
 
@@ -239,6 +307,9 @@ function render() {
   main
     .querySelector('[data-action="block"]')
     ?.addEventListener('click', () => openBlockDialog(account))
+  main
+    .querySelector('[data-action="role"]')
+    ?.addEventListener('click', () => openRoleDialog(account))
 
   if (pendingAction === 'block') {
     pendingAction = null
