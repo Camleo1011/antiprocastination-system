@@ -733,6 +733,65 @@
   font-size: 0.875rem;
 }
 
+.admin-evidence-list {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.admin-evidence-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--page);
+}
+
+.admin-evidence-item strong {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.admin-evidence-item p {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+
+.admin-provisional {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 0 0 10px;
+}
+
+.admin-provisional strong {
+  font-size: 2.25rem;
+  line-height: 1;
+}
+
+.admin-provisional span {
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.admin-closure-actions {
+  display: grid;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.admin-closure-actions .admin-button {
+  width: 100%;
+}
+
 .admin-form {
   max-width: 900px;
 }

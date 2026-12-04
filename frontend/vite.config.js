@@ -47,6 +47,9 @@ export default defineConfig({
         adminPersistentErrors: fileURLToPath(
           new URL('admin/persistent-errors/index.html', pages),
         ),
+        adminPersistentErrorDetail: fileURLToPath(
+          new URL('admin/persistent-errors/detail/index.html', pages),
+        ),
       },
     },
   },
