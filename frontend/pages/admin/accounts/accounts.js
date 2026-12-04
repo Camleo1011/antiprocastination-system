@@ -144,7 +144,7 @@ function editAction(account) {
 
 function blockAction(account) {
   const label = account.estado === 'bloqueada' ? 'Desbloquear' : 'Bloquear'
-  return `<button class="admin-action" type="button" disabled title="Disponible próximamente">${label}</button>`
+  return `<a class="admin-action" href="${base}accounts/detail/?id=${account.id}&action=block">${label}</a>`
 }
 
 function actionsFor(account) {

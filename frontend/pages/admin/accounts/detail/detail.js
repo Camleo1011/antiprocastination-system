@@ -2,26 +2,45 @@ import {
   adminRoutes,
   canManageAccount,
   getAccount,
+  isCurrentAdmin,
   isLastSuper,
   levels,
+  setAccountState,
 } from '../../admin-store.js'
+import { openDialog } from '../../admin-dialog.js'
 import {
   escapeHtml,
   formatDate,
   formatNumber,
   formatTime,
   mountAdminLayout,
+  showToast,
   statusBadge,
 } from '../../admin-ui.js'
 
-const id = new URLSearchParams(location.search).get('id')
-const created = new URLSearchParams(location.search).get('created') === '1'
-const updated = new URLSearchParams(location.search).get('updated') === '1'
+const params = new URLSearchParams(location.search)
+const id = params.get('id')
+const created = params.get('created') === '1'
+const updated = params.get('updated') === '1'
+let pendingAction = params.get('action')
 const { main, level, base } = mountAdminLayout({
   active: 'accounts',
   base: '../../',
 })
-const account = getAccount(id)
+
+function codeMessage(code) {
+  const messages = {
+    ULTIMO_SUPER: 'No puedes dejar el sistema sin administrador super activo.',
+    AUTO_BLOQUEO: 'No puedes bloquear tu propia cuenta desde la demo.',
+    AUTOELIMINACION: 'No puedes eliminar tu propia cuenta.',
+    CUENTA_CON_DATOS: 'La cuenta tiene datos: el rol no se puede cambiar.',
+    CONFIRMACION_REQUERIDA: 'Confirma la acción para continuar.',
+    CIERRE_ADMIN_NO_PROCEDE:
+      'La evaluación ya se resolvió o la submeta ya está cerrada.',
+    RECURSO_NO_ENCONTRADO: 'No encontramos la cuenta.',
+  }
+  return messages[code] ?? 'No se pudo completar la acción.'
+}
 
 function roleLabel(value) {
   return value.rol === 'administrador' ? 'Administrador' : 'Cliente'
@@ -47,9 +66,9 @@ function actionRow(label, reason) {
     </div>`
 }
 
-function editAction() {
+function editAction(account) {
   if (!adminRoutes.accountEdit) {
-    return actionRow('Editar', 'Disponible próximamente (P3).')
+    return actionRow('Editar', 'Disponible próximamente.')
   }
   return `
     <div class="admin-action-row">
@@ -57,7 +76,27 @@ function editAction() {
     </div>`
 }
 
-function actionsMarkup() {
+function blockAction(account) {
+  const blocking = account.estado !== 'bloqueada'
+  const label = blocking ? 'Bloquear' : 'Desbloquear'
+
+  if (blocking && isLastSuper(account)) {
+    return actionRow(label, 'No puedes bloquear al único super activo.')
+  }
+  if (blocking && isCurrentAdmin(account)) {
+    return actionRow(
+      label,
+      'No puedes bloquear tu propia cuenta desde la demo.',
+    )
+  }
+
+  return `
+    <div class="admin-action-row">
+      <button class="admin-button" type="button" data-action="block">${label}</button>
+    </div>`
+}
+
+function actionsMarkup(account) {
   if (level === 'soporte') {
     return '<p class="admin-readonly-note">Solo lectura. Tu nivel no permite modificar cuentas.</p>'
   }
@@ -66,29 +105,52 @@ function actionsMarkup() {
     return '<p class="admin-readonly-note">Solo lectura. Las cuentas administrador las gestiona un administrador super.</p>'
   }
 
-  const rows = [editAction()]
-  const blockLabel = account.estado === 'bloqueada' ? 'Desbloquear' : 'Bloquear'
-  const blockReason =
-    isLastSuper(account) ?
-      'No puedes bloquear al único super activo.'
-    : 'Disponible próximamente (P3).'
-  rows.push(actionRow(blockLabel, blockReason))
+  const rows = [editAction(account), blockAction(account)]
 
   if (level === 'super') {
     if (!account.tiene_datos) {
-      rows.push(actionRow('Cambiar rol', 'Disponible próximamente (P3).'))
+      rows.push(actionRow('Cambiar rol', 'Disponible próximamente.'))
     }
     if (account.rol === 'administrador') {
-      rows.push(actionRow('Cambiar nivel', 'Disponible próximamente (P3).'))
+      rows.push(actionRow('Cambiar nivel', 'Disponible próximamente.'))
     }
     const deleteReason =
       isLastSuper(account) ?
         'No puedes eliminar al único super activo.'
-      : 'Disponible próximamente (P3).'
+      : 'Disponible próximamente.'
     rows.push(actionRow('Eliminar', deleteReason))
   }
 
   return `<div class="admin-actions-stack">${rows.join('')}</div>`
+}
+
+function openBlockDialog(account) {
+  const blocking = account.estado !== 'bloqueada'
+  const name = escapeHtml(account.nombre)
+  const email = escapeHtml(account.correo)
+
+  openDialog({
+    title:
+      blocking ?
+        `¿Bloquear la cuenta de ${name}?`
+      : `¿Desbloquear la cuenta de ${name}?`,
+    description: `Cuenta: ${name} · ${email}`,
+    body:
+      blocking ?
+        '<p class="admin-dialog-text">BLOQUEAR: se revocan sus sesiones activas y deja de aparecer en el ranking de clientes. Es un bloqueo administrativo, indefinido, independiente del bloqueo temporal automático por intentos fallidos. Solo un administrador puede desbloquearla.</p>'
+      : '<p class="admin-dialog-text">DESBLOQUEAR: la cuenta podrá iniciar sesión y volverá a aparecer en el ranking de clientes.</p>',
+    confirmLabel: blocking ? 'Bloquear cuenta' : 'Desbloquear cuenta',
+    danger: blocking,
+    onConfirm: async () => {
+      const result = setAccountState(
+        account.id,
+        blocking ? 'bloqueada' : 'activa',
+      )
+      if (result.code) return { error: codeMessage(result.code) }
+      render()
+      showToast(blocking ? 'Cuenta bloqueada.' : 'Cuenta desbloqueada.')
+    },
+  })
 }
 
 function renderNotFound() {
@@ -101,9 +163,13 @@ function renderNotFound() {
     </div>`
 }
 
-if (!account) {
-  renderNotFound()
-} else {
+function render() {
+  const account = getAccount(id)
+  if (!account) {
+    renderNotFound()
+    return
+  }
+
   const score = account.puntaje == null ? '—' : formatNumber(account.puntaje)
   const temporal =
     account.estado === 'temporal' && account.bloqueo_temporal_hasta ?
@@ -165,8 +231,22 @@ if (!account) {
       <aside class="admin-detail-side">
         <section class="admin-card" aria-labelledby="account-actions-title">
           <h2 id="account-actions-title">Acciones</h2>
-          ${actionsMarkup()}
+          ${actionsMarkup(account)}
         </section>
       </aside>
     </div>`
+
+  main
+    .querySelector('[data-action="block"]')
+    ?.addEventListener('click', () => openBlockDialog(account))
+
+  if (pendingAction === 'block') {
+    pendingAction = null
+    const blocking = account.estado !== 'bloqueada'
+    const guarded =
+      blocking && (isLastSuper(account) || isCurrentAdmin(account))
+    if (!guarded) openBlockDialog(account)
+  }
 }
+
+render()

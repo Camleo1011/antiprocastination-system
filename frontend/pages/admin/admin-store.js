@@ -10,6 +10,8 @@ export const levels = {
 
 export const levelOrder = ['soporte', 'moderador', 'super']
 
+export const CURRENT_ADMIN_ID = 20
+
 export const adminRoutes = {
   accountDetail: 'accounts/detail/',
   accountCreate: 'accounts/new/',
@@ -400,6 +402,36 @@ export function isLastSuper(account) {
     activeSupers.length === 1 &&
     String(activeSupers[0].id) === String(account.id)
   )
+}
+
+export function isCurrentAdmin(account) {
+  return String(account.id) === String(CURRENT_ADMIN_ID)
+}
+
+export function setAccountState(id, estado) {
+  if (!['activa', 'bloqueada'].includes(estado)) {
+    return { code: 'VALIDACION_FALLIDA' }
+  }
+  const accounts = seedAccounts()
+  const index = accounts.findIndex(
+    (account) => String(account.id) === String(id),
+  )
+  if (index === -1) return { code: 'RECURSO_NO_ENCONTRADO' }
+
+  const account = accounts[index]
+  if (estado === 'bloqueada') {
+    if (isCurrentAdmin(account)) return { code: 'AUTO_BLOQUEO' }
+    if (isLastSuper(account)) return { code: 'ULTIMO_SUPER' }
+  }
+
+  const updated = {
+    ...account,
+    estado,
+    bloqueo_temporal_hasta: null,
+  }
+  accounts[index] = updated
+  localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(accounts))
+  return { account: updated }
 }
 
 export function createAccount(data, actorLevel = 'super') {
