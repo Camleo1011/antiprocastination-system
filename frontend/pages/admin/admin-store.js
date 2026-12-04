@@ -18,7 +18,7 @@ export const adminRoutes = {
   accountDetail: 'accounts/detail/',
   accountCreate: 'accounts/new/',
   accountEdit: 'accounts/edit/',
-  evidences: null,
+  evidences: 'evidence-list/',
   persistentErrors: 'persistent-errors/',
   llmMetrics: 'metrics/llm/',
 }
@@ -362,6 +362,10 @@ export function getAdminRanking() {
     previousPosition = position
     return { ...account, posicion: position }
   })
+}
+
+export function canViewEvidences(level) {
+  return Object.hasOwn(levels, level)
 }
 
 export function canViewMetrics(level) {
