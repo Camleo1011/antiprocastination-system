@@ -725,6 +725,147 @@
   font-size: 0.875rem;
 }
 
+.admin-form {
+  max-width: 900px;
+}
+
+.admin-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.admin-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.admin-field--wide {
+  grid-column: 1 / -1;
+}
+
+.admin-field label {
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.admin-field input,
+.admin-field select {
+  min-height: 44px;
+  padding: 8px 11px;
+  border: 1px solid var(--field-border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+
+.admin-field input[aria-invalid='true'],
+.admin-field select[aria-invalid='true'] {
+  border-color: var(--error-border);
+  box-shadow: inset 0 0 0 1px var(--error-border);
+}
+
+.admin-field-help {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+
+.admin-field-error {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin: 0;
+  color: var(--error);
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+.admin-field-error:empty {
+  display: none;
+}
+
+.admin-field-error:not(:empty)::before {
+  content: '⚠';
+  flex: none;
+}
+
+.admin-form-error-summary,
+.admin-form-alert {
+  margin-bottom: 18px;
+  padding: 14px 16px;
+  border: 1px solid var(--error-border);
+  border-inline-start: 4px solid var(--error-border);
+  border-radius: 8px;
+  background: var(--alert-bg);
+  color: var(--error);
+  font-size: 0.875rem;
+}
+
+.admin-form-error-summary h2 {
+  margin: 0 0 4px;
+  font-size: 1rem;
+}
+
+.admin-form-error-summary p {
+  margin: 0 0 8px;
+}
+
+.admin-form-error-summary ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.admin-form-error-summary a {
+  color: var(--error);
+  font-weight: 600;
+}
+
+.admin-notice {
+  margin: 0;
+  padding: 12px 14px;
+  border-inline-start: 4px solid var(--info-text);
+  border-radius: 8px;
+  background: var(--info-bg);
+  color: var(--info-text);
+  font-size: 0.875rem;
+}
+
+.admin-password {
+  position: relative;
+}
+
+.admin-password input {
+  width: 100%;
+  padding-right: 120px;
+}
+
+.admin-password-toggle {
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 44px;
+  padding: 0 12px;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 4px;
+}
+
 .admin-scrim {
   position: fixed;
   inset: 0;
@@ -884,6 +1025,10 @@
   }
 
   .admin-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-form-grid {
     grid-template-columns: 1fr;
   }
 
