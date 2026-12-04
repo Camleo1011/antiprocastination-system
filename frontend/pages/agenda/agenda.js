@@ -1,7 +1,19 @@
 import { listGoals, localToday, statuses } from '../metas/goal-store.js'
 
+import { mountAgendaHeader } from './agenda-header.js'
+import {
+  readTasks,
+  sortedTasks,
+  taskCard,
+  taskName,
+  timeRange,
+} from './agenda-tasks.js'
+import { enableOfflineContingency } from '../shared/offline-navigation.js'
+
+mountAgendaHeader()
+enableOfflineContingency('../', 'agenda')
+
 const STORE_PREFIX = 'focusstrike:goals:v1:'
-const GOAL_COLORS = 6
 const month = document.querySelector('#month')
 const state = document.querySelector('#state')
 const goal = document.querySelector('#goal')
@@ -15,12 +27,6 @@ const statusClass = {
   pendiente: 'state-pending',
   en_curso: 'state-active',
   finalizada: 'state-done',
-}
-
-const badgeClass = {
-  pendiente: 'badge--pending',
-  en_curso: 'badge--active',
-  finalizada: 'badge--done',
 }
 
 const dateLabel = new Intl.DateTimeFormat('es-CO', {
@@ -139,49 +145,15 @@ function seedDemo() {
     }
     localStorage.setItem(
       `${STORE_PREFIX}${entry.id}`,
-      JSON.stringify({ meta, submetas: [submeta] }),
+      JSON.stringify({ meta, submetas: [submeta], demo: true }),
     )
   }
 }
 
 if (params.get('demo') === '1') seedDemo()
 
-function goalColor(meta) {
-  const key = String(meta.id_meta ?? meta.nombre)
-  let hash = 0
-  for (const character of key) {
-    hash = (hash * 31 + character.charCodeAt(0)) >>> 0
-  }
-  return `var(--goal-${(hash % GOAL_COLORS) + 1})`
-}
-
-function readTasks() {
-  return listGoals().flatMap(({ meta, submetas = [] }) =>
-    submetas.map((subgoal) => ({
-      ...subgoal,
-      meta,
-      color: goalColor(meta),
-    })),
-  )
-}
-
-function taskName(task) {
-  return task.nombre || task.meta.nombre
-}
-
-function timeRange(task) {
-  return `${task.horario_inicio.slice(0, 5)}–${task.horario_fin.slice(0, 5)}`
-}
-
 function taskDate(task) {
   return new Date(`${task.fecha_programada}T00:00:00Z`)
-}
-
-function sortedTasks(tasks) {
-  return [...tasks].sort((a, b) => {
-    const byDate = a.fecha_programada.localeCompare(b.fecha_programada)
-    return byDate || a.horario_inicio.localeCompare(b.horario_inicio)
-  })
 }
 
 function fillGoals(tasks) {
@@ -192,17 +164,6 @@ function fillGoals(tasks) {
   goal.replaceChildren(new Option('Todas', ''))
   for (const name of names) goal.add(new Option(name, name))
   goal.value = names.includes(selected) ? selected : ''
-}
-
-function statusBadge(task) {
-  const status = statuses[task.estado]
-  const badge = document.createElement('span')
-  badge.className = `badge ${badgeClass[task.estado]}`
-  const icon = document.createElement('span')
-  icon.textContent = status.icon
-  icon.setAttribute('aria-hidden', 'true')
-  badge.append(icon, status.label)
-  return badge
 }
 
 function taskLink(task) {
@@ -229,24 +190,6 @@ function taskLink(task) {
   icon.setAttribute('aria-hidden', 'true')
 
   link.append(time, title, icon)
-  return link
-}
-
-function taskCard(task) {
-  const link = document.createElement('a')
-  link.className = 'task-card'
-  link.href = `../subgoal/index.html?id=${encodeURIComponent(task.id_submeta)}`
-  link.style.setProperty('--goal-color', task.color)
-
-  const main = document.createElement('span')
-  main.className = 'task-card-main'
-  const title = document.createElement('strong')
-  title.textContent = taskName(task)
-  const detail = document.createElement('span')
-  detail.textContent = `${task.meta.nombre} · ${timeRange(task)}`
-  main.append(title, detail)
-
-  link.append(main, statusBadge(task))
   return link
 }
 
