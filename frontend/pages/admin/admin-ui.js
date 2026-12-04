@@ -169,9 +169,9 @@ function navItem({ key, label, iconName, path, active }) {
     </a>`
 }
 
-export function mountAdminLayout({ active }) {
+export function mountAdminLayout({ active, base: explicitBase }) {
   const level = getAdminLevel()
-  const base = active === 'panel' ? './' : '../'
+  const base = explicitBase ?? (active === 'panel' ? './' : '../')
   const app = document.querySelector('#admin-app')
   const items = [
     {

@@ -11,7 +11,7 @@ export const levels = {
 export const levelOrder = ['soporte', 'moderador', 'super']
 
 export const adminRoutes = {
-  accountDetail: null,
+  accountDetail: 'accounts/detail/',
   accountCreate: null,
   accountEdit: null,
   evidences: null,
@@ -287,18 +287,22 @@ function seedAccounts() {
 }
 
 function normalizeAccount(account) {
+  const normalized = {
+    ...account,
+    zona_horaria: account.zona_horaria ?? 'America/Bogota',
+  }
   if (
     account.estado === 'temporal' &&
     account.bloqueo_temporal_hasta &&
     new Date(account.bloqueo_temporal_hasta) <= new Date()
   ) {
     return {
-      ...account,
+      ...normalized,
       estado: 'activa',
       bloqueo_temporal_hasta: null,
     }
   }
-  return account
+  return normalized
 }
 
 export function listAccounts() {
@@ -376,4 +380,24 @@ export function canManageAccount(level, account) {
   if (level === 'soporte') return false
   if (level === 'super') return true
   return account.rol === 'cliente'
+}
+
+export function isLastSuper(account) {
+  if (
+    account.rol !== 'administrador' ||
+    account.nivel !== 'super' ||
+    account.estado === 'bloqueada'
+  ) {
+    return false
+  }
+  const activeSupers = listAccounts().filter(
+    (item) =>
+      item.rol === 'administrador' &&
+      item.nivel === 'super' &&
+      item.estado !== 'bloqueada',
+  )
+  return (
+    activeSupers.length === 1 &&
+    String(activeSupers[0].id) === String(account.id)
+  )
 }
