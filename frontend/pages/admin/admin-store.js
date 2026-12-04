@@ -13,7 +13,7 @@ export const levelOrder = ['soporte', 'moderador', 'super']
 export const adminRoutes = {
   accountDetail: 'accounts/detail/',
   accountCreate: 'accounts/new/',
-  accountEdit: null,
+  accountEdit: 'accounts/edit/',
   evidences: null,
   persistentErrors: null,
   llmMetrics: null,
@@ -473,6 +473,51 @@ export function createAccount(data, actorLevel = 'super') {
   }
 
   accounts.push(account)
+  localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(accounts))
+  return { account }
+}
+
+export function updateAccount(id, data) {
+  const accounts = seedAccounts()
+  const index = accounts.findIndex(
+    (account) => String(account.id) === String(id),
+  )
+  if (index === -1) return { code: 'RECURSO_NO_ENCONTRADO' }
+
+  const current = accounts[index]
+  const fieldErrors = {}
+  const nombre = String(data.nombre ?? '').trim()
+  const correo = String(data.correo ?? '')
+    .trim()
+    .toLowerCase()
+  let duplicateEmail = false
+
+  if (!nombre || Array.from(nombre).length > 150) {
+    fieldErrors.nombre = 'Escribe un nombre de hasta 150 caracteres.'
+  }
+
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(correo)) {
+    fieldErrors.correo = 'Escribe un correo como nombre@dominio.com.'
+  } else {
+    duplicateEmail = accounts.some(
+      (account) =>
+        String(account.id) !== String(id) &&
+        account.correo.toLowerCase() === correo,
+    )
+    if (duplicateEmail) {
+      fieldErrors.correo = 'Ese correo ya está registrado.'
+    }
+  }
+
+  if (Object.keys(fieldErrors).length) {
+    return {
+      fieldErrors,
+      code: duplicateEmail ? 'CORREO_DUPLICADO' : 'VALIDACION_FALLIDA',
+    }
+  }
+
+  const account = { ...current, nombre, correo }
+  accounts[index] = account
   localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(accounts))
   return { account }
 }

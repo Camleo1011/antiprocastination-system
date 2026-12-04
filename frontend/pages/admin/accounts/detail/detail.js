@@ -1,4 +1,5 @@
 import {
+  adminRoutes,
   canManageAccount,
   getAccount,
   isLastSuper,
@@ -15,6 +16,7 @@ import {
 
 const id = new URLSearchParams(location.search).get('id')
 const created = new URLSearchParams(location.search).get('created') === '1'
+const updated = new URLSearchParams(location.search).get('updated') === '1'
 const { main, level, base } = mountAdminLayout({
   active: 'accounts',
   base: '../../',
@@ -45,6 +47,16 @@ function actionRow(label, reason) {
     </div>`
 }
 
+function editAction() {
+  if (!adminRoutes.accountEdit) {
+    return actionRow('Editar', 'Disponible próximamente (P3).')
+  }
+  return `
+    <div class="admin-action-row">
+      <a class="admin-button" href="${base}${adminRoutes.accountEdit}?id=${account.id}">Editar</a>
+    </div>`
+}
+
 function actionsMarkup() {
   if (level === 'soporte') {
     return '<p class="admin-readonly-note">Solo lectura. Tu nivel no permite modificar cuentas.</p>'
@@ -54,7 +66,7 @@ function actionsMarkup() {
     return '<p class="admin-readonly-note">Solo lectura. Las cuentas administrador las gestiona un administrador super.</p>'
   }
 
-  const rows = [actionRow('Editar', 'Disponible próximamente (P3).')]
+  const rows = [editAction()]
   const blockLabel = account.estado === 'bloqueada' ? 'Desbloquear' : 'Bloquear'
   const blockReason =
     isLastSuper(account) ?
@@ -97,10 +109,18 @@ if (!account) {
     account.estado === 'temporal' && account.bloqueo_temporal_hasta ?
       `Hasta las ${formatTime(account.bloqueo_temporal_hasta)}`
     : '—'
+  const toastMessage =
+    created ? 'Cuenta creada.'
+    : updated ? 'Cuenta actualizada.'
+    : ''
 
   main.innerHTML = `
     <a class="admin-back" href="${base}accounts/">‹ Volver a cuentas</a>
-    ${created ? '<p class="admin-toast" role="status">Cuenta creada.</p>' : ''}
+    ${
+      toastMessage ?
+        `<p class="admin-toast" role="status">${toastMessage}</p>`
+      : ''
+    }
     <div class="admin-account-header">
       <h1>${escapeHtml(account.nombre)}</h1>
       <span class="admin-badge admin-badge--neutral">${roleLabel(account)}</span>
