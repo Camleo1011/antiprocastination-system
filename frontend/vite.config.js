@@ -16,6 +16,9 @@ export default defineConfig({
         recover: fileURLToPath(new URL('recover/index.html', pages)),
         login: fileURLToPath(new URL('login/index.html', pages)),
         register: fileURLToPath(new URL('register/index.html', pages)),
+        ageConfirmation: fileURLToPath(
+          new URL('age-confirmation/index.html', pages),
+        ),
         goals: fileURLToPath(new URL('metas/index.html', pages)),
         newGoal: fileURLToPath(new URL('metas/nueva/index.html', pages)),
         validation: fileURLToPath(new URL('validation/index.html', pages)),
