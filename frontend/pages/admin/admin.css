@@ -368,6 +368,10 @@
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
+.admin-metrics--two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .admin-metric-card {
   padding: 18px;
   border: 1px solid var(--border);
@@ -468,6 +472,10 @@
   grid-template-columns: minmax(220px, 1.6fr) repeat(3, minmax(0, 1fr));
   gap: 12px;
   margin-bottom: 16px;
+}
+
+.admin-filters--single {
+  grid-template-columns: minmax(200px, 260px);
 }
 
 .admin-filters label {
@@ -958,6 +966,10 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .admin-metrics--two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .admin-shortcuts {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -1095,7 +1107,8 @@
   }
 
   .admin-metrics,
-  .admin-metrics--three {
+  .admin-metrics--three,
+  .admin-metrics--two {
     grid-template-columns: 1fr;
   }
 

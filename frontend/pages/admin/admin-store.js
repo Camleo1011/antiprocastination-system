@@ -1,6 +1,7 @@
 const LEVEL_KEY = 'focusstrike:admin:level:v1'
 const ACCOUNTS_KEY = 'focusstrike:admin:accounts:v1'
 const METRICS_KEY = 'focusstrike:admin:metrics:v1'
+const LLM_METRICS_KEY = 'focusstrike:admin:llm-metrics:v1'
 
 export const levels = {
   soporte: { label: 'Soporte' },
@@ -18,7 +19,7 @@ export const adminRoutes = {
   accountEdit: 'accounts/edit/',
   evidences: null,
   persistentErrors: null,
-  llmMetrics: null,
+  llmMetrics: 'metrics/llm/',
 }
 
 export function getAdminLevel() {
@@ -635,4 +636,116 @@ export function updateAccount(id, data) {
   accounts[index] = account
   localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(accounts))
   return { account }
+}
+
+function seedLlmMetrics() {
+  const stored = localStorage.getItem(LLM_METRICS_KEY)
+  if (stored) {
+    try {
+      return JSON.parse(stored)
+    } catch {
+      localStorage.removeItem(LLM_METRICS_KEY)
+    }
+  }
+
+  const day = (offset) => {
+    const date = new Date()
+    date.setDate(date.getDate() - offset)
+    return date.toISOString().slice(0, 10)
+  }
+
+  const rows = [
+    {
+      operacion: 'desglose',
+      fecha: day(2),
+      llamadas: 120,
+      tokens: 310000,
+      costo: 4.2,
+      latencia: 38000,
+    },
+    {
+      operacion: 'fechas',
+      fecha: day(3),
+      llamadas: 45,
+      tokens: 40000,
+      costo: 0.6,
+      latencia: 6000,
+    },
+    {
+      operacion: 'recomendacion',
+      fecha: day(5),
+      llamadas: 60,
+      tokens: 52000,
+      costo: 0.75,
+      latencia: 8000,
+    },
+    {
+      operacion: 'evaluacion',
+      fecha: day(7),
+      llamadas: 1020,
+      tokens: 1900000,
+      costo: 28.1,
+      latencia: 22000,
+    },
+  ]
+
+  localStorage.setItem(LLM_METRICS_KEY, JSON.stringify(rows))
+  return rows
+}
+
+export function getLlmMetrics(desde) {
+  const from =
+    desde ??
+    new Date(Date.now() - 30 * 24 * 60 * 60 * 1000).toISOString().slice(0, 10)
+  const rows = seedLlmMetrics().filter((row) => row.fecha >= from)
+  const grouped = new Map()
+
+  for (const row of rows) {
+    const current = grouped.get(row.operacion) ?? {
+      llamadas: 0,
+      tokens: 0,
+      costo: 0,
+      latenciaTotal: 0,
+      registros: 0,
+    }
+    current.llamadas += row.llamadas
+    current.tokens += row.tokens
+    current.costo += row.costo
+    current.latenciaTotal += row.latencia
+    current.registros += 1
+    grouped.set(row.operacion, current)
+  }
+
+  const operations = [
+    { key: 'desglose', label: 'Desglose' },
+    { key: 'fechas', label: 'Sugerencia de fechas' },
+    { key: 'recomendacion', label: 'Recomendación' },
+    { key: 'evaluacion', label: 'Evaluación' },
+  ]
+
+  const resultRows = operations
+    .filter((operation) => grouped.has(operation.key))
+    .map((operation) => {
+      const data = grouped.get(operation.key)
+      return {
+        operacion: operation.label,
+        llamadas: data.llamadas,
+        tokens: data.tokens,
+        costo: data.costo,
+        latencia: data.latenciaTotal / data.registros,
+      }
+    })
+
+  return {
+    rows: resultRows,
+    totals: resultRows.reduce(
+      (totals, row) => {
+        totals.llamadas += row.llamadas
+        totals.tokens += row.tokens
+        totals.costo += row.costo
+        return totals
+      },
+      { llamadas: 0, tokens: 0, costo: 0 },
+    ),
+  }
 }
