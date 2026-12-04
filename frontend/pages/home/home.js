@@ -5,6 +5,10 @@ import {
   statuses,
 } from '../metas/goal-store.js'
 
+import { enableOfflineContingency } from '../shared/offline-navigation.js'
+
+enableOfflineContingency('../')
+
 const sampleTasks = [
   {
     nombre: 'Repasar vocabulario',

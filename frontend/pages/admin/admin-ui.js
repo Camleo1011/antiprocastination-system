@@ -1,5 +1,6 @@
 import {
   adminRoutes,
+  canViewEvidences,
   canViewMetrics,
   canViewPersistentErrors,
   getAdminLevel,
@@ -187,18 +188,21 @@ export function mountAdminLayout({ active, base: explicitBase }) {
       path: `${base}accounts/`,
     },
     {
-      key: 'evidences',
-      label: 'Evidencias',
-      iconName: 'evidences',
-      path: adminRoutes.evidences ? `${base}${adminRoutes.evidences}` : null,
-    },
-    {
       key: 'ranking',
       label: 'Ranking',
       iconName: 'ranking',
       path: `${base}ranking/`,
     },
   ]
+
+  if (canViewEvidences(level)) {
+    items.splice(2, 0, {
+      key: 'evidences',
+      label: 'Evidencias',
+      iconName: 'evidences',
+      path: `${base}${adminRoutes.evidences}`,
+    })
+  }
 
   if (canViewMetrics(level)) {
     items.push({

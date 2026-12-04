@@ -1,0 +1,109 @@
+.offline-screen .app-nav [aria-current='page'] {
+  background: var(--selected);
+  color: var(--selected-text);
+  font-weight: 700;
+  opacity: 1;
+}
+
+.offline-screen h2 {
+  margin: 0 0 8px;
+  font-size: 1.125rem;
+  line-height: 1.3;
+}
+
+.offline-banner {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  padding: 14px 16px;
+  border-inline-start: 4px solid var(--pending-text);
+  border-radius: 8px;
+  background: var(--pending-bg);
+  color: var(--pending-text);
+}
+
+.offline-banner h2,
+.offline-banner p,
+.offline-note {
+  margin: 0;
+}
+
+.offline-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  align-items: start;
+  gap: 16px;
+}
+
+.offline-note {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.offline-tasks,
+.offline-restrictions {
+  margin: 12px 0 0;
+}
+
+.offline-tasks {
+  display: grid;
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.offline-tasks .task-card {
+  overflow-wrap: anywhere;
+}
+
+.offline-tasks .task-card:hover {
+  border-color: var(--border);
+  border-inline-start-color: var(--goal-color);
+}
+
+.offline-restrictions {
+  margin-bottom: 12px;
+  padding-inline-start: 20px;
+}
+
+.offline-retry {
+  margin-block: 16px 8px;
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.offline-retry:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+@media (max-width: 730px) {
+  .offline-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .offline-screen .app-nav {
+    position: fixed;
+    z-index: 1;
+    inset: auto 0 0;
+    justify-content: space-around;
+    padding: 4px 8px env(safe-area-inset-bottom);
+    border-top: 1px solid var(--border);
+    background: var(--surface);
+  }
+
+  .offline-screen .page {
+    padding-bottom: calc(72px + env(safe-area-inset-bottom));
+  }
+
+  .offline-tasks .task-card {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .offline-retry {
+    width: 100%;
+  }
+}

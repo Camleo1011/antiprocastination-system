@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sin conexión | FocusStrike</title>
+    <link rel="stylesheet" href="../shared/base.css" />
+    <link rel="stylesheet" href="../agenda/agenda.css" />
+    <link rel="stylesheet" href="./offline.css" />
+    <script type="module" src="./offline.js"></script>
+  </head>
+  <body class="offline-screen">
+    <a class="skip-link" href="#main">Saltar al contenido principal</a>
+    <div id="agenda-header"></div>
+
+    <main id="main" class="page" tabindex="-1">
+      <h1>Inicio</h1>
+      <section class="offline-banner" aria-labelledby="offline-title">
+        <span aria-hidden="true">⚠</span>
+        <div>
+          <h2 id="offline-title">Estás sin conexión</h2>
+          <p>
+            Algunos datos pueden estar desactualizados. Reintentaremos al volver
+            la conexión.
+          </p>
+        </div>
+      </section>
+
+      <div class="offline-grid">
+        <section class="card" aria-labelledby="agenda-title">
+          <h2 id="agenda-title">Agenda de hoy</h2>
+          <p class="offline-note" id="agenda-message">
+            Consultando la agenda de este dispositivo…
+          </p>
+          <ul class="offline-tasks" id="offline-tasks" hidden></ul>
+        </section>
+
+        <section class="card" aria-labelledby="limitations-title">
+          <h2 id="limitations-title">Sin conexión no puedes</h2>
+          <ul class="offline-restrictions">
+            <li>Cargar evidencia</li>
+            <li>Iniciar una submeta</li>
+            <li>Guardar una sesión de Pomodoro</li>
+          </ul>
+          <p class="offline-note">
+            Si ya hay un temporizador de Pomodoro abierto, sigue funcionando en
+            ese dispositivo. Las acciones requieren conexión.
+          </p>
+        </section>
+      </div>
+
+      <button class="btn offline-retry" id="retry" type="button" disabled>
+        Reintentar
+      </button>
+      <p class="offline-note" id="retry-status" role="status"></p>
+    </main>
+  </body>
+</html>
