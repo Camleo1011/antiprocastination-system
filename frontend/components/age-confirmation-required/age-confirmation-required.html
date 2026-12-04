@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Declaración de mayoría de edad requerida | FocusStrike</title>
+    <link rel="icon" type="image/svg+xml" href="../../public/favicon.svg" />
+    <link rel="stylesheet" href="../../pages/shared/base.css" />
+    <link rel="stylesheet" href="./age-confirmation-required.css" />
+  </head>
+  <body class="age-required-page">
+    <a class="age-required__skip" href="#main">Saltar al contenido principal</a>
+
+    <header class="age-required__header">
+      <span class="age-required__brand">
+        <span class="age-required__brand-mark" aria-hidden="true"></span>
+        FocusStrike
+      </span>
+      <a class="age-required__sign-out" href="../../pages/login/index.html">
+        Cerrar sesión
+      </a>
+    </header>
+
+    <main id="main" class="age-required" tabindex="-1">
+      <span class="age-required__icon" aria-hidden="true">
+        <svg width="28" height="28" viewBox="0 0 24 24" focusable="false">
+          <path d="M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3" />
+        </svg>
+      </span>
+      <h1>Falta un paso para usar esta función</h1>
+      <p class="age-required__message">
+        Tu cuenta aún no tiene la declaración de que eres mayor de 18 años, así
+        que no puedes usar esta función todavía. Decláralo y podrás continuar.
+      </p>
+      <p class="age-required__code">
+        <svg
+          width="16"
+          height="16"
+          viewBox="0 0 24 24"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <path d="M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3" />
+        </svg>
+        <span>403 MAYORIA_EDAD_REQUERIDA</span>
+      </p>
+      <a
+        class="primary-button age-required__continue"
+        href="../../pages/age-confirmation/index.html"
+      >
+        Declarar mayoría de edad
+      </a>
+      <a class="age-required__sign-out" href="../../pages/login/index.html">
+        Cerrar sesión
+      </a>
+    </main>
+  </body>
+</html>
