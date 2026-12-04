@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vista previa · Tu sesión expiró</title>
+    <link rel="stylesheet" href="../../pages/shared/base.css" />
+    <link rel="stylesheet" href="./session-expired.css" />
+  </head>
+  <body>
+    <main class="landing">
+      <h1>Hola, Ana</h1>
+      <label for="demo-draft">Borrador de meta</label>
+      <input id="demo-draft" value="Estudiar capítulo 3" />
+      <p>
+        Usa <strong>ana.gomez@correo.com</strong> y <strong>Prueba123</strong>
+        para probar el ingreso. Pulsa Escape para cerrar la vista previa.
+      </p>
+      <button
+        id="demo-open"
+        class="primary-button"
+        type="button"
+        aria-haspopup="dialog"
+        disabled
+      >
+        Mostrar diálogo
+      </button>
+      <p id="demo-result" role="status"></p>
+    </main>
+
+    <dialog
+      class="session-expired"
+      role="alertdialog"
+      aria-labelledby="session-expired-title"
+      aria-describedby="session-expired-description"
+    >
+      <h2 id="session-expired-title">Tu sesión expiró</h2>
+      <div class="session-expired__warning">
+        <svg
+          aria-hidden="true"
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M12 3.5 2.8 19.5h18.4zM12 10v4.5m0 2.5v.1" />
+        </svg>
+        <p id="session-expired-description">
+          La sesión dura 60 minutos. Vuelve a ingresar para continuar; lo que
+          escribiste se conserva.
+        </p>
+      </div>
+      <form method="dialog">
+        <div>
+          <label for="session-expired-email">Correo electrónico</label>
+          <input
+            id="session-expired-email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            required
+          />
+        </div>
+        <div>
+          <label for="session-expired-password">Contraseña</label>
+          <div class="session-expired__password">
+            <input
+              id="session-expired-password"
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              required
+            />
+            <button type="button" data-toggle-password>Mostrar</button>
+          </div>
+        </div>
+        <p class="session-expired__error" role="alert"></p>
+        <div class="session-expired__actions">
+          <button type="button" data-sign-out autofocus>Cerrar sesión</button>
+          <button class="primary-button" type="submit">Ingresar</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script type="module">
+      import { bindSessionExpiredDialog } from './session-expired.js'
+
+      const demoEmail = 'ana.gomez@correo.com'
+      const demoPassword = 'Prueba123'
+      const dialog = document.querySelector('.session-expired')
+      const openButton = document.querySelector('#demo-open')
+      const result = document.querySelector('#demo-result')
+      const { open, close } = bindSessionExpiredDialog(dialog, {
+        onSignIn({ email, password }) {
+          const accepted = email === demoEmail && password === demoPassword
+          if (accepted) result.textContent = 'Ingreso simulado correctamente.'
+          return accepted
+        },
+        onSignOut() {
+          result.textContent = 'Cierre de sesión simulado.'
+        },
+      })
+
+      openButton.addEventListener('click', () => {
+        result.textContent = ''
+        open(demoEmail)
+      })
+      dialog.addEventListener('cancel', close)
+      openButton.disabled = false
+    </script>
+  </body>
+</html>
