@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Pomodoro · FocusStrike</title>
+    <link rel="stylesheet" href="../shared/base.css" />
+    <link rel="stylesheet" href="./pomodoro.css" />
+    <script type="module" src="./pomodoro.js"></script>
+  </head>
+  <body>
+    <svg hidden aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="goal-icon" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <circle cx="12" cy="12" r="4" />
+        <path d="M12 12v.1" />
+      </symbol>
+      <symbol id="home-icon" viewBox="0 0 24 24">
+        <path d="m4 11 8-7 8 7M6 10v10h12V10" />
+      </symbol>
+      <symbol id="calendar-icon" viewBox="0 0 24 24">
+        <path d="M4 6h16v14H4zM4 10h16M8 3v4m8-4v4" />
+      </symbol>
+      <symbol id="ranking-icon" viewBox="0 0 24 24">
+        <path
+          d="M8 4h8v6a4 4 0 0 1-8 0zM8 6H4v2a3 3 0 0 0 3 3m9-5h4v2a3 3 0 0 1-3 3m-5 3v4m-4 2h8"
+        />
+      </symbol>
+      <symbol id="profile-icon" viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="4" />
+        <path d="M4.5 20a7.5 7.5 0 0 1 15 0" />
+      </symbol>
+      <symbol id="play-icon" viewBox="0 0 24 24">
+        <path d="m8 5 11 7-11 7z" />
+      </symbol>
+      <symbol id="pause-icon" viewBox="0 0 24 24">
+        <path d="M8 5v14m8-14v14" />
+      </symbol>
+      <symbol id="completed-icon" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="m8 12.5 3 3 5-6" />
+      </symbol>
+    </svg>
+    <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+    <header class="pomodoro-header">
+      <div class="header-inner">
+        <a class="brand" href="../">
+          <span class="brand-mark"
+            ><svg class="icon" aria-hidden="true"><use href="#goal-icon" /></svg
+          ></span>
+          FocusStrike
+        </a>
+        <nav class="client-nav" aria-label="Principal">
+          <a href="../"
+            ><svg class="icon" aria-hidden="true"><use href="#home-icon" /></svg
+            >Inicio</a
+          >
+          <span class="nav-active" aria-current="location"
+            ><svg class="icon" aria-hidden="true">
+              <use href="#calendar-icon" /></svg
+            >Agenda</span
+          >
+          <a href="../metas/"
+            ><svg class="icon" aria-hidden="true"><use href="#goal-icon" /></svg
+            >Metas</a
+          >
+          <span aria-disabled="true"
+            ><svg class="icon" aria-hidden="true">
+              <use href="#ranking-icon" /></svg
+            >Ranking</span
+          >
+          <span aria-disabled="true"
+            ><svg class="icon" aria-hidden="true">
+              <use href="#profile-icon" /></svg
+            >Perfil</span
+          >
+        </nav>
+        <span class="account-mark" aria-hidden="true"
+          ><svg class="icon"><use href="#profile-icon" /></svg
+        ></span>
+      </div>
+    </header>
+    <main id="contenido" class="pomodoro-main" tabindex="-1">
+      <h1>Pomodoro</h1>
+      <div class="pomodoro-grid">
+        <section class="card timer-card" aria-label="Temporizador Pomodoro">
+          <div class="clock">
+            <svg class="clock-ring" viewBox="0 0 236 236" aria-hidden="true">
+              <circle class="clock-track" cx="118" cy="118" r="112" />
+              <circle
+                id="clock-progress"
+                class="clock-progress"
+                cx="118"
+                cy="118"
+                r="112"
+                pathLength="100"
+                stroke-dasharray="0 100"
+                transform="rotate(-90 118 118)"
+              />
+            </svg>
+            <div class="clock-face">
+              <div
+                id="timer"
+                role="timer"
+                aria-live="off"
+                aria-label="Tiempo restante"
+              >
+                25:00
+              </div>
+              <p id="phase">Foco</p>
+            </div>
+          </div>
+          <p id="durations" class="durations">Foco 25 min · descanso 5 min</p>
+          <div class="timer-actions">
+            <button
+              id="toggle-timer"
+              class="primary-button"
+              type="button"
+              disabled
+            >
+              <svg class="icon" aria-hidden="true">
+                <use id="timer-icon" href="#play-icon" />
+              </svg>
+              <span id="timer-action">Iniciar</span>
+            </button>
+            <button
+              id="reset-timer"
+              class="secondary-button"
+              type="button"
+              disabled
+            >
+              Reiniciar
+            </button>
+            <button
+              id="finish-timer"
+              class="secondary-button"
+              type="button"
+              disabled
+            >
+              Finalizar
+            </button>
+          </div>
+          <div class="subgoal-field">
+            <label for="subgoal">Submeta vinculada (opcional)</label>
+            <select id="subgoal" disabled>
+              <option value="">Sin submeta vinculada</option>
+            </select>
+            <p id="subgoal-notice" class="muted" role="status"></p>
+          </div>
+          <button
+            id="edit-times"
+            class="edit-times"
+            type="button"
+            aria-haspopup="dialog"
+            disabled
+          >
+            Editar tiempos de foco y descanso
+          </button>
+          <p id="timer-notice" class="muted" role="status"></p>
+        </section>
+        <section class="card history-card" aria-labelledby="history-title">
+          <h2 id="history-title">Historial de sesiones</h2>
+          <p id="history-error" class="error" role="status"></p>
+          <p id="history-empty" class="muted">
+            Aún no hay sesiones en este navegador.
+          </p>
+          <ul id="history" class="history-list" hidden></ul>
+          <p class="history-note">
+            Abandonar una sesión no penaliza ni cambia el reloj de la submeta.
+          </p>
+        </section>
+      </div>
+    </main>
+    <dialog id="times-dialog" aria-labelledby="times-title">
+      <form id="times-form">
+        <h2 id="times-title">Editar tiempos de foco y descanso</h2>
+        <div class="duration-fields">
+          <div>
+            <label for="focus-minutes">Foco (minutos)</label>
+            <input
+              id="focus-minutes"
+              type="number"
+              min="1"
+              max="999"
+              step="1"
+              required
+              autofocus
+            />
+          </div>
+          <div>
+            <label for="break-minutes">Descanso (minutos)</label>
+            <input
+              id="break-minutes"
+              type="number"
+              min="1"
+              max="999"
+              step="1"
+              required
+            />
+          </div>
+        </div>
+        <div class="dialog-actions">
+          <button id="cancel-times" class="secondary-button" type="button">
+            Cancelar
+          </button>
+          <button class="primary-button" type="submit">Guardar</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog
+      id="reset-dialog"
+      aria-labelledby="reset-title"
+      aria-describedby="reset-description"
+    >
+      <form method="dialog">
+        <h2 id="reset-title">¿Reiniciar el temporizador?</h2>
+        <p id="reset-description">
+          La sesión de foco actual se marcará como abandonada si alcanzó un
+          minuto efectivo. Tu submeta conservará su reloj y su puntaje.
+        </p>
+        <div class="dialog-actions">
+          <button class="secondary-button" value="cancel" autofocus>
+            Cancelar
+          </button>
+          <button class="primary-button" value="reset">
+            Abandonar y reiniciar
+          </button>
+        </div>
+      </form>
+    </dialog>
+    <template id="session-row">
+      <li class="session-row">
+        <div>
+          <p class="session-summary">
+            <time></time><span class="session-minutes"></span>
+          </p>
+          <p class="session-subgoal"></p>
+        </div>
+        <span class="session-badge">
+          <svg class="icon" aria-hidden="true">
+            <use href="#completed-icon" />
+          </svg>
+          <span class="session-state"></span>
+        </span>
+      </li>
+    </template>
+  </body>
+</html>

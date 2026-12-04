@@ -20,6 +20,7 @@ export default defineConfig({
           new URL('age-confirmation/index.html', pages),
         ),
         goals: fileURLToPath(new URL('metas/index.html', pages)),
+        pomodoro: fileURLToPath(new URL('pomodoro/index.html', pages)),
         newGoal: fileURLToPath(new URL('metas/nueva/index.html', pages)),
       },
     },
