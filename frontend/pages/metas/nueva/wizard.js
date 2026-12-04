@@ -47,6 +47,19 @@ const monthLabel = new Intl.DateTimeFormat('es', {
 })
 const saveError = document.querySelector('#save-error')
 const saveButton = summaryForm.querySelector('[type="submit"]')
+const dataErrorSummary = document.querySelector('#data-error-summary')
+const dataErrorSummaryText = document.querySelector('#data-error-summary-text')
+const dataErrorSummaryList = document.querySelector('#data-error-summary-list')
+
+const fieldLabels = {
+  nombre: 'Nombre de la meta',
+  categoria: 'Categoría',
+  descripcion: 'Descripción',
+  tiempo_total: 'Tiempo total',
+  horario_inicio: 'Hora de inicio',
+  horario_fin: 'Hora de fin',
+  modo_inicio: 'Modo de inicio',
+}
 
 const draft = loadDraft()
 const dates = new Set(draft.dates ?? (draft.date ? [draft.date] : []))
@@ -112,11 +125,51 @@ function fieldError(field, message = '') {
   else field.removeAttribute('aria-describedby')
 }
 
+function renderDataErrorSummary(errors) {
+  const names = Object.keys(errors)
+  dataErrorSummaryList.replaceChildren()
+
+  if (!names.length) {
+    dataErrorSummaryText.textContent = ''
+    dataErrorSummary.hidden = true
+    return
+  }
+
+  const labels = names.map((name) => fieldLabels[name] ?? name)
+  const list =
+    labels.length > 1 ?
+      `${labels.slice(0, -1).join(', ')} y ${labels.at(-1)}`
+    : labels[0]
+
+  dataErrorSummaryText.textContent = `Revisa ${names.length} ${names.length === 1 ? 'campo' : 'campos'}: ${list}.`
+  dataErrorSummaryList.replaceChildren(
+    ...names.map((name) => {
+      const item = document.createElement('li')
+      const link = document.createElement('a')
+      link.href = `#${name}`
+      link.textContent = `${fieldLabels[name] ?? name}: ${errors[name]}`
+      item.append(link)
+      return item
+    }),
+  )
+  dataErrorSummary.hidden = false
+}
+
 function showDataErrors(errors) {
   for (const field of dataForm.querySelectorAll('[name]'))
     fieldError(field, errors[field.name])
-  dataForm.querySelector('[aria-invalid="true"]')?.focus()
+  renderDataErrorSummary(errors)
+  if (Object.keys(errors).length) dataErrorSummary.focus()
 }
+
+dataErrorSummaryList.addEventListener('click', (event) => {
+  const link = event.target.closest('a[href^="#"]')
+  if (!link) return
+  const field = document.getElementById(link.hash.slice(1))
+  if (!field) return
+  event.preventDefault()
+  field.focus()
+})
 
 function calendarDate(value) {
   return new Date(`${value}T00:00:00Z`)
@@ -275,8 +328,8 @@ function renderSummary(data, slots) {
 function navigate(requested, historyMode = 'pushState', focus = true) {
   const data = dataValues()
   let target = requested
-  if (target !== 'datos' && Object.keys(validateGoalData(data)).length)
-    target = 'datos'
+  const dataErrors = target !== 'datos' ? validateGoalData(data) : null
+  if (dataErrors && Object.keys(dataErrors).length) target = 'datos'
   let plan
   if (target === 'resumen') {
     plan = planWorkDates(data, dates)
@@ -309,7 +362,9 @@ function navigate(requested, historyMode = 'pushState', focus = true) {
     history[historyMode](null, '', url)
   }
   step = target
-  if (focus) document.getElementById(`${step}-title`).focus()
+  if (!focus) return
+  if (dataErrors && Object.keys(dataErrors).length) showDataErrors(dataErrors)
+  else document.getElementById(`${step}-title`).focus()
 }
 
 function routeStep() {
@@ -320,6 +375,7 @@ function routeStep() {
 dataForm.addEventListener('input', (event) => {
   if (event.target === endOfDay) endField.disabled = endOfDay.checked
   fieldError(event.target === endOfDay ? endField : event.target)
+  renderDataErrorSummary({})
   draft.data = dataValues()
   persistDraft()
 })
