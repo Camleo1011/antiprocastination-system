@@ -27,6 +27,9 @@ export default defineConfig({
         agenda: fileURLToPath(new URL('agenda/index.html', pages)),
         subgoal: fileURLToPath(new URL('subgoal/index.html', pages)),
         adminPanel: fileURLToPath(new URL('admin/index.html', pages)),
+        adminAccounts: fileURLToPath(
+          new URL('admin/accounts/index.html', pages),
+        ),
       },
     },
   },
