@@ -119,6 +119,7 @@ if (!canViewPersistentErrors(level)) {
                 <div>
                   <strong>Envío ${evidence.envio} · ${escapeHtml(evidence.archivo)}</strong>
                   <p>${escapeHtml(evidenceText(evidence))}</p>
+                  <a href="../../evidence-list/detail/?demo=1&amp;id=${encodeURIComponent(`${record.id}-${evidence.envio}`)}">Ver evidencia</a>
                 </div>
                 ${evidenceBadge(evidence)}
               </li>`,
