@@ -5,6 +5,7 @@ import {
   listGoals,
   statuses,
 } from './goal-store.js'
+import { confirmGoalDeletion } from './goal-delete.js'
 import {
   badge,
   detailRow,
@@ -29,6 +30,7 @@ function showList() {
       <h1>Mis metas</h1>
       <a class="primary-button button-link" href="./nueva/">+ Nueva meta</a>
     </div>
+    <p class="goal-callout goal-callout--success" role="status" id="list-feedback" hidden></p>
     <div class="goals-filters">
       <label>Estado <select name="estado"><option value="">Todos</option></select></label>
       <label>Categoría <select name="categoria"><option value="">Todas</option></select></label>
@@ -48,6 +50,11 @@ function showList() {
       <button type="button" class="secondary-button">Siguiente</button>
     </nav>`
 
+  if (params.get('resultado') === 'eliminada') {
+    const message = main.querySelector('#list-feedback')
+    message.hidden = false
+    message.textContent = 'Meta eliminada.'
+  }
   const items = listGoals()
   const statusField = main.querySelector('[name="estado"]')
   const categoryField = main.querySelector('[name="categoria"]')
@@ -142,8 +149,30 @@ function goalRow({ meta, submetas }) {
       meta.requiere_evidencia ? 'Requiere evidencia' : 'Sin evidencia',
     ),
   )
-  item.append(link)
+  item.append(link, deleteButton(meta))
   return item
+}
+
+function deleteButton(meta) {
+  const button = element(
+    'button',
+    'Eliminar',
+    'secondary-button goal-danger-button',
+  )
+  button.type = 'button'
+  button.setAttribute('aria-label', `Eliminar la meta ${meta.nombre}`)
+  button.setAttribute('aria-haspopup', 'dialog')
+  button.addEventListener('click', () => {
+    button.focus()
+    const problem = confirmGoalDeletion(meta.id_meta)
+    if (!problem) return
+    const message = element('p', problem, 'goal-callout goal-callout--error')
+    message.setAttribute('role', 'alert')
+    button.after(message)
+    message.tabIndex = -1
+    message.focus()
+  })
+  return button
 }
 
 function showDetail() {
@@ -172,7 +201,7 @@ function showDetail() {
   const actions = element('div', null, 'goal-detail-actions')
   const edit = element('a', 'Editar meta', 'secondary-button button-link')
   edit.href = `./nueva/?id=${meta.id_meta}`
-  actions.append(edit)
+  actions.append(edit, deleteButton(meta))
   heading.append(element('h1', meta.nombre), actions)
   main.append(heading, chips)
 

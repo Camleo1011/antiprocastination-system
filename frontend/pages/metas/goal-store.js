@@ -378,6 +378,14 @@ export function updateGoal(
   return saveRecord(id, next)
 }
 
+export function deleteGoal(id, { confirmar } = {}) {
+  if (confirmar !== true)
+    return { error: 'Confirma la eliminación de la meta.' }
+  if (!getGoal(id)) return { error: 'La meta ya no existe.' }
+  localStorage.removeItem(`${prefix}${id}`)
+  return { deleted: true }
+}
+
 export function validateBreakdown(data, dates, rows) {
   const expectedDates = [...new Set(dates)].sort()
   const rowDates = rows.map((row) => row.fecha_programada).sort()
