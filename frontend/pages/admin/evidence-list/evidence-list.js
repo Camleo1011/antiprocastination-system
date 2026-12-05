@@ -31,35 +31,38 @@ function badge(labels, value) {
   return `<span class="admin-badge admin-badge--${tone}">${label}</span>`
 }
 
-function evidenceRow({
-  usuario,
-  submeta,
-  intento,
-  fechaEnvio,
-  dictamen,
-  estado,
-}) {
+export const verdictBadge = (value) => badge(verdicts, value ?? 'sin_dictamen')
+export const stateBadge = (value) => badge(states, value)
+
+function evidenceRow(
+  { id, usuario, submeta, intento, fechaEnvio, dictamen, estado },
+  detailUrl,
+) {
   const open = actionButton(
     'Abrir',
-    null,
-    'Detalle disponible en una próxima etapa',
+    id == null ? null : detailUrl?.(id),
+    'Detalle no disponible para este envío',
   )
   return `
     <tr>
       <td data-label="Usuario"><strong>${escapeHtml(usuario)}</strong></td>
       <td data-label="Submeta">${escapeHtml(submeta)}</td>
-      <td data-label="Envío y fecha">${escapeHtml(intento)}.º · ${escapeHtml(formatDate(fechaEnvio))}</td>
-      <td data-label="Dictamen">${badge(verdicts, dictamen ?? 'sin_dictamen')}</td>
-      <td data-label="Estado">${badge(states, estado)}</td>
+      <td data-label="Envío y fecha">${escapeHtml(intento)}.º · ${escapeHtml(fechaEnvio ? formatDate(fechaEnvio) : 'Sin fecha')}</td>
+      <td data-label="Dictamen">${verdictBadge(dictamen)}</td>
+      <td data-label="Estado">${stateBadge(estado)}</td>
       <td data-label="Acciones">${open.outerHTML}</td>
     </tr>`
 }
 
 // loadPage is a UI adapter for authorized metadata. No HTTP route or payload is defined here.
 // It receives { filters, page, pageSize, signal } and returns { items, total }.
-export function mountEvidenceList(main, { loadPage } = {}) {
+export function mountEvidenceList(
+  main,
+  { loadPage, detailUrl, demo = false } = {},
+) {
   main.innerHTML = `
     <h1>Evidencias</h1>
+    ${demo ? '<p class="admin-note">Datos de ejemplo del cierre administrativo. No incluyen los archivos originales.</p>' : ''}
     <form aria-label="Filtros de evidencias">
       <fieldset class="evidence-filters" disabled>
         <legend class="admin-sr-only">Filtrar evidencias</legend>
@@ -92,6 +95,7 @@ export function mountEvidenceList(main, { loadPage } = {}) {
     <section class="admin-empty" id="evidence-message">
       <h2>Listado no disponible</h2>
       <p>Los envíos estarán disponibles cuando se conecte el servicio de evidencias.</p>
+      ${loadPage ? '' : '<a href="?demo=1">Ver datos de ejemplo</a>'}
       <button class="admin-button" type="button" id="evidence-retry" hidden>Reintentar</button>
     </section>
     <div id="evidence-status" class="admin-sr-only" role="status"></div>
@@ -171,7 +175,7 @@ export function mountEvidenceList(main, { loadPage } = {}) {
               <th scope="col">Acciones</th>
             </tr>
           </thead>
-          <tbody>${items.map(evidenceRow).join('')}</tbody>
+          <tbody>${items.map((item) => evidenceRow(item, detailUrl)).join('')}</tbody>
         </table>`
       renderPagination(pagination, {
         page,

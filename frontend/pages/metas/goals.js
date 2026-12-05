@@ -1,6 +1,14 @@
-import { categories, getGoal, listGoals, statuses } from './goal-store.js'
+import {
+  categories,
+  getGoal,
+  isBreakdownPending,
+  listGoals,
+  statuses,
+} from './goal-store.js'
+import { confirmGoalDeletion } from './goal-delete.js'
 import {
   badge,
+  detailRow,
   element,
   formatDate,
   mountHeader,
@@ -12,7 +20,8 @@ import {
 mountHeader('../', './')
 
 const main = document.querySelector('main')
-const id = new URLSearchParams(location.search).get('id')
+const params = new URLSearchParams(location.search)
+const id = params.get('id')
 const pageSize = 5
 
 function showList() {
@@ -21,6 +30,7 @@ function showList() {
       <h1>Mis metas</h1>
       <a class="primary-button button-link" href="./nueva/">+ Nueva meta</a>
     </div>
+    <p class="goal-callout goal-callout--success" role="status" id="list-feedback" hidden></p>
     <div class="goals-filters">
       <label>Estado <select name="estado"><option value="">Todos</option></select></label>
       <label>Categoría <select name="categoria"><option value="">Todas</option></select></label>
@@ -40,12 +50,17 @@ function showList() {
       <button type="button" class="secondary-button">Siguiente</button>
     </nav>`
 
+  if (params.get('resultado') === 'eliminada') {
+    const message = main.querySelector('#list-feedback')
+    message.hidden = false
+    message.textContent = 'Meta eliminada.'
+  }
   const items = listGoals()
   const statusField = main.querySelector('[name="estado"]')
   const categoryField = main.querySelector('[name="categoria"]')
   const order = main.querySelector('[name="orden"]')
   const list = main.querySelector('ul')
-  const message = main.querySelector('[role="status"]')
+  const message = main.querySelector('#goal-list-status')
   const pagination = main.querySelector('.pagination')
   const [previous, next] = pagination.querySelectorAll('button')
   let page = 1
@@ -134,14 +149,30 @@ function goalRow({ meta, submetas }) {
       meta.requiere_evidencia ? 'Requiere evidencia' : 'Sin evidencia',
     ),
   )
-  item.append(link)
+  item.append(link, deleteButton(meta))
   return item
 }
 
-function detailRow(list, label, value) {
-  const row = element('div')
-  row.append(element('dt', label), element('dd', value))
-  list.append(row)
+function deleteButton(meta) {
+  const button = element(
+    'button',
+    'Eliminar',
+    'secondary-button goal-danger-button',
+  )
+  button.type = 'button'
+  button.setAttribute('aria-label', `Eliminar la meta ${meta.nombre}`)
+  button.setAttribute('aria-haspopup', 'dialog')
+  button.addEventListener('click', () => {
+    button.focus()
+    const problem = confirmGoalDeletion(meta.id_meta)
+    if (!problem) return
+    const message = element('p', problem, 'goal-callout goal-callout--error')
+    message.setAttribute('role', 'alert')
+    button.after(message)
+    message.tabIndex = -1
+    message.focus()
+  })
+  return button
 }
 
 function showDetail() {
@@ -166,7 +197,45 @@ function showDetail() {
       'goal-chip',
     ),
   )
-  main.append(element('h1', meta.nombre), chips)
+  const heading = element('div', null, 'goals-heading')
+  const actions = element('div', null, 'goal-detail-actions')
+  const edit = element('a', 'Editar meta', 'secondary-button button-link')
+  edit.href = `./nueva/?id=${meta.id_meta}`
+  actions.append(edit, deleteButton(meta))
+  heading.append(element('h1', meta.nombre), actions)
+  main.append(heading, chips)
+
+  if (params.get('resultado') === 'actualizada') {
+    const message = element(
+      'p',
+      'Cambios guardados.',
+      'goal-callout goal-callout--success',
+    )
+    message.setAttribute('role', 'status')
+    main.append(message)
+  }
+  if (isBreakdownPending(record)) {
+    const notice = element('section', null, 'goal-callout')
+    const retry = element(
+      'a',
+      'Reintentar desglose',
+      'secondary-button button-link',
+    )
+    retry.href = `./nueva/?id=${meta.id_meta}&paso=espera`
+    const manual = element('a', 'Desglose manual', 'primary-button button-link')
+    manual.href = `./nueva/?id=${meta.id_meta}&paso=submetas`
+    const links = element('div', null, 'goal-detail-actions')
+    links.append(retry, manual)
+    notice.append(
+      element('h2', 'Desglose pendiente'),
+      element(
+        'p',
+        'Tu meta está guardada. Las submetas aparecerán en Agenda al completar el desglose.',
+      ),
+      links,
+    )
+    main.append(notice)
+  }
 
   const grid = element('div', null, 'goal-detail-grid')
   const data = element('section', null, 'goals-card')
@@ -201,12 +270,26 @@ function showDetail() {
     if (submeta.estado === 'finalizada') {
       suffix = score == null ? ' · Sin calificación' : ` · ${score} puntos`
     }
+    if (submeta.descripcion) text.append(element('p', submeta.descripcion))
     item.append(text, badge(submeta.estado, suffix))
     list.append(item)
   }
   plan.append(element('h2', `Submetas (${submetas.length})`), list)
   grid.append(data, plan)
   main.append(grid)
+  const advice = (record.recomendaciones ?? []).filter(
+    ({ decision }) => decision !== 'rechazada',
+  )
+  if (advice.length) {
+    const recommendations = element('section', null, 'goals-card goal-advice')
+    const tips = element('ul')
+    for (const recommendation of advice) {
+      for (const suggestion of recommendation.sugerencias)
+        tips.append(element('li', suggestion))
+    }
+    recommendations.append(element('h2', 'Consejos para tu meta'), tips)
+    main.append(recommendations)
+  }
 }
 
 function renderPage() {

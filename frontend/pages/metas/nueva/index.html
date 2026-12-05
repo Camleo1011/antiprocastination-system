@@ -13,10 +13,21 @@
     <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
     <header class="goals-header"></header>
     <main id="contenido" class="goals-main" tabindex="-1">
-      <h1>Nueva meta</h1>
+      <a id="edit-back" class="back-link" href="../" hidden></a>
+      <h1 id="wizard-title">Nueva meta</h1>
+      <p id="mobile-progress" class="mobile-progress" hidden></p>
+      <p
+        id="wizard-error"
+        class="goal-callout goal-callout--error"
+        role="alert"
+        hidden
+      ></p>
       <ol class="wizard-progress" aria-label="Pasos de creación">
         <li data-step="datos">Datos</li>
         <li data-step="fechas">Fechas</li>
+        <li data-step="recomendacion">Recomendación</li>
+        <li data-step="desglose">Desglose</li>
+        <li data-step="submetas">Submetas</li>
         <li data-step="resumen">Resumen</li>
       </ol>
       <section id="datos" aria-labelledby="datos-title" hidden>
@@ -33,111 +44,150 @@
             <p id="data-error-summary-text"></p>
             <ul id="data-error-summary-list"></ul>
           </div>
-          <div class="goals-card goal-form-grid">
-            <div class="field">
-              <label for="nombre">Nombre de la meta</label>
-              <input
-                id="nombre"
-                name="nombre"
-                required
-                maxlength="150"
-                aria-describedby="nombre-help"
-              />
-              <span class="field-help" id="nombre-help"
-                >Hasta 150 caracteres</span
-              >
-              <span class="field-error" id="nombre-error" hidden></span>
-            </div>
-            <div class="field">
-              <label for="categoria">Categoría</label>
-              <select id="categoria" name="categoria" required>
-                <option value="">Elige una categoría</option>
-              </select>
-              <span class="field-error" id="categoria-error" hidden></span>
-            </div>
-            <div class="field field-wide">
-              <label for="descripcion">Descripción (opcional)</label>
-              <textarea
-                id="descripcion"
-                name="descripcion"
-                rows="3"
-                maxlength="1000"
-                aria-describedby="descripcion-help"
-              ></textarea>
-              <span class="field-help" id="descripcion-help"
-                >Hasta 1000 caracteres</span
-              >
-              <span class="field-error" id="descripcion-error" hidden></span>
-            </div>
-            <div class="field">
-              <label for="tiempo_total">Tiempo total (horas)</label>
-              <input
-                id="tiempo_total"
-                name="tiempo_total"
-                type="number"
-                required
-                min="1"
-                step="1"
-                aria-describedby="tiempo_total-help"
-              />
-              <span class="field-help" id="tiempo_total-help"
-                >Horas enteras para toda la meta, mínimo 1.</span
-              >
-              <span class="field-error" id="tiempo_total-error" hidden></span>
-            </div>
-            <div class="field">
-              <label for="horario_inicio">Hora de inicio diaria</label>
-              <input
-                id="horario_inicio"
-                name="horario_inicio"
-                type="time"
-                required
-              />
-              <span class="field-error" id="horario_inicio-error" hidden></span>
-            </div>
-            <div class="field">
-              <label for="horario_fin">Hora de fin diaria</label>
-              <input
-                id="horario_fin"
-                name="horario_fin"
-                type="time"
-                required
-                aria-describedby="horario_fin-help"
-              />
-              <label class="end-of-day">
+          <p id="edit-notice" class="goal-callout" hidden></p>
+          <div class="goal-detail-grid edit-grid">
+            <div class="goals-card goal-form-grid">
+              <h3 id="editable-heading" class="field-wide" hidden>
+                Datos que puedes editar
+              </h3>
+              <div class="field">
+                <label for="nombre">Nombre de la meta</label>
                 <input
-                  id="end-of-day"
-                  type="checkbox"
-                  aria-describedby="horario_fin-help horario_fin-error"
+                  id="nombre"
+                  name="nombre"
+                  required
+                  maxlength="150"
+                  aria-describedby="nombre-help"
                 />
-                Fin del día (24:00)
-              </label>
-              <span class="field-help" id="horario_fin-help"
-                >Marca esta opción para terminar a medianoche del día
-                elegido.</span
-              >
-              <span class="field-error" id="horario_fin-error" hidden></span>
+                <span class="field-help" id="nombre-help"
+                  >Hasta 150 caracteres</span
+                >
+                <span class="field-error" id="nombre-error" hidden></span>
+              </div>
+              <div class="field">
+                <label for="categoria">Categoría</label>
+                <select id="categoria" name="categoria" required>
+                  <option value="">Elige una categoría</option>
+                </select>
+                <span class="field-error" id="categoria-error" hidden></span>
+              </div>
+              <div class="field field-wide">
+                <label for="descripcion">Descripción (opcional)</label>
+                <textarea
+                  id="descripcion"
+                  name="descripcion"
+                  rows="3"
+                  maxlength="1000"
+                  aria-describedby="descripcion-help"
+                ></textarea>
+                <span class="field-help" id="descripcion-help"
+                  >Hasta 1000 caracteres</span
+                >
+                <span class="field-error" id="descripcion-error" hidden></span>
+              </div>
             </div>
-            <div class="field">
-              <label for="modo_inicio">Modo de inicio</label>
-              <select
-                id="modo_inicio"
-                name="modo_inicio"
-                aria-describedby="modo_inicio-help"
-              >
-                <option value="manual">Manual</option>
-                <option value="automatico">Automático</option>
-              </select>
-              <span class="field-help" id="modo_inicio-help"
-                >El inicio automático requiere el servicio de submetas.</span
-              >
-              <span class="field-error" id="modo_inicio-error" hidden></span>
+            <div id="planning-fields" class="goals-card goal-form-grid">
+              <h3 class="field-wide">Planificación</h3>
+              <div class="field">
+                <label for="tiempo_total">Tiempo total (horas)</label>
+                <input
+                  id="tiempo_total"
+                  name="tiempo_total"
+                  type="number"
+                  required
+                  min="1"
+                  step="1"
+                  aria-describedby="tiempo_total-help"
+                />
+                <span class="field-help" id="tiempo_total-help"
+                  >Horas enteras para toda la meta, mínimo 1.</span
+                >
+                <span class="field-error" id="tiempo_total-error" hidden></span>
+              </div>
+              <div class="field">
+                <label for="horario_inicio">Hora de inicio diaria</label>
+                <input
+                  id="horario_inicio"
+                  name="horario_inicio"
+                  type="time"
+                  required
+                />
+                <span
+                  class="field-error"
+                  id="horario_inicio-error"
+                  hidden
+                ></span>
+              </div>
+              <div class="field">
+                <label for="horario_fin">Hora de fin diaria</label>
+                <input
+                  id="horario_fin"
+                  name="horario_fin"
+                  type="time"
+                  required
+                  aria-describedby="horario_fin-help"
+                />
+                <label class="end-of-day">
+                  <input
+                    id="end-of-day"
+                    type="checkbox"
+                    aria-describedby="horario_fin-help horario_fin-error"
+                  />
+                  Fin del día (24:00)
+                </label>
+                <span class="field-help" id="horario_fin-help"
+                  >Marca esta opción para terminar a medianoche del día
+                  elegido.</span
+                >
+                <span class="field-error" id="horario_fin-error" hidden></span>
+              </div>
+              <div class="field">
+                <label for="modo_inicio">Modo de inicio</label>
+                <select
+                  id="modo_inicio"
+                  name="modo_inicio"
+                  aria-describedby="modo_inicio-help"
+                >
+                  <option value="manual">Manual</option>
+                  <option value="automatico">Automático</option>
+                </select>
+                <span class="field-help" id="modo_inicio-help"
+                  >El inicio automático requiere el servicio de submetas.</span
+                >
+                <span class="field-error" id="modo_inicio-error" hidden></span>
+              </div>
+              <div id="evidence-field" class="field field-wide" hidden>
+                <label class="end-of-day">
+                  <input
+                    id="requiere_evidencia"
+                    name="requiere_evidencia"
+                    type="checkbox"
+                    aria-describedby="evidence-help"
+                  />
+                  Requiere evidencia
+                </label>
+                <p id="evidence-help" class="field-help"></p>
+              </div>
             </div>
+            <section id="locked-fields" class="goals-card" hidden>
+              <h3>Datos bloqueados</h3>
+              <dl class="goal-facts" id="locked-facts"></dl>
+            </section>
           </div>
+          <p id="edit-error" class="field-error" role="alert" tabindex="-1"></p>
           <div class="wizard-actions">
             <a class="secondary-button button-link" id="cancel" href="../"
               >Cancelar</a
             >
+            <button
+              class="secondary-button"
+              id="edit-dates"
+              type="submit"
+              value="fechas"
+              hidden
+            >
+              Editar fechas
+            </button>
             <button class="primary-button" type="submit">Continuar</button>
           </div>
         </form>
@@ -237,6 +287,146 @@
           </div>
         </form>
       </section>
+      <section id="recomendacion" aria-labelledby="recomendacion-title" hidden>
+        <div class="goal-callout">
+          <h2 id="recomendacion-title" tabindex="-1">Cuida tu descanso</h2>
+          <p id="recommendation-average"></p>
+        </div>
+        <div class="goal-detail-grid">
+          <section class="goals-card recommendation-plan">
+            <h3>Tu plan</h3>
+            <dl id="recommendation-plan" class="goal-facts"></dl>
+          </section>
+          <section class="goals-card">
+            <h3>Sugerencias de la IA</h3>
+            <p id="recommendation-status" role="status"></p>
+            <ul id="recommendation-items" hidden></ul>
+          </section>
+        </div>
+        <div class="wizard-actions">
+          <button class="secondary-button" type="button" id="change-plan">
+            Modificar mi plan
+          </button>
+          <button
+            class="secondary-button"
+            type="button"
+            id="skip-recommendation"
+          >
+            Continuar sin recomendaciones
+          </button>
+          <button
+            class="primary-button"
+            type="button"
+            id="accept-recommendation"
+            hidden
+          >
+            Aceptar y continuar
+          </button>
+        </div>
+      </section>
+      <section id="desglose" aria-labelledby="desglose-title" hidden>
+        <h2 id="desglose-title" class="sr-only" tabindex="-1">
+          Tipo de desglose
+        </h2>
+        <p id="breakdown-overview" class="plan-overview"></p>
+        <div class="goal-detail-grid">
+          <section class="goals-card breakdown-option">
+            <h3>Desglose por IA</h3>
+            <p class="field-help">Usa un servicio externo</p>
+            <p>
+              La IA distribuye el tiempo entre las fechas de trabajo. Puede
+              tardar hasta 2 minutos.
+            </p>
+            <button class="primary-button" type="button" id="choose-ai">
+              Elegir desglose por IA
+            </button>
+          </section>
+          <section class="goals-card breakdown-option">
+            <h3>Desglose manual</h3>
+            <p class="field-help">Sin IA</p>
+            <p>Tú defines el nombre, la hora y la duración de cada submeta.</p>
+            <button class="secondary-button" type="button" data-go="submetas">
+              Elegir desglose manual
+            </button>
+          </section>
+        </div>
+        <div class="wizard-actions">
+          <button
+            class="secondary-button"
+            id="back-from-breakdown"
+            type="button"
+          >
+            Atrás
+          </button>
+        </div>
+      </section>
+      <section id="submetas" aria-labelledby="submetas-title" hidden>
+        <h2 id="submetas-title" class="sr-only" tabindex="-1">
+          Desglose manual
+        </h2>
+        <form id="manual-breakdown" novalidate>
+          <p
+            id="manual-error"
+            class="goal-callout goal-callout--error"
+            role="alert"
+            tabindex="-1"
+            hidden
+          ></p>
+          <section class="goals-card">
+            <h3>Resumen del tiempo</h3>
+            <dl class="goal-facts">
+              <div>
+                <dt>Meta</dt>
+                <dd id="manual-goal"></dd>
+              </div>
+              <div>
+                <dt>Tiempo total</dt>
+                <dd id="manual-total"></dd>
+              </div>
+              <div>
+                <dt>Asignado</dt>
+                <dd id="manual-assigned"></dd>
+              </div>
+              <div>
+                <dt>Diferencia</dt>
+                <dd id="manual-difference"></dd>
+              </div>
+            </dl>
+          </section>
+          <div id="manual-rows" class="manual-rows"></div>
+          <button class="secondary-button" id="balance-hours" type="button">
+            Repartir en partes iguales
+          </button>
+          <div class="wizard-actions">
+            <button class="secondary-button" type="button" data-go="desglose">
+              Atrás
+            </button>
+            <button class="primary-button" type="submit">Continuar</button>
+          </div>
+        </form>
+      </section>
+      <section id="espera" aria-labelledby="espera-title" hidden>
+        <div class="goals-card ai-wait">
+          <p id="ai-goal" class="plan-overview"></p>
+          <h2 id="espera-title" tabindex="-1">Desglose con IA</h2>
+          <p id="ai-status" role="status"></p>
+          <p id="ai-elapsed" hidden></p>
+          <p id="ai-delayed" class="goal-callout" hidden>
+            Está tardando más de lo normal.
+          </p>
+          <div class="wizard-actions">
+            <button class="secondary-button" id="cancel-ai" type="button">
+              Cancelar espera
+            </button>
+            <button class="secondary-button" id="retry-ai" type="button" hidden>
+              Reintentar desglose
+            </button>
+            <button class="primary-button" id="fallback-manual" type="button">
+              Armar manualmente
+            </button>
+          </div>
+        </div>
+      </section>
       <section id="resumen" aria-labelledby="resumen-title" hidden>
         <h2 id="resumen-title" class="sr-only" tabindex="-1">
           Resumen de la meta
@@ -277,7 +467,11 @@
           </div>
           <p class="field-error" id="save-error" role="alert" hidden></p>
           <div class="wizard-actions">
-            <button class="secondary-button" type="button" data-go="fechas">
+            <button
+              class="secondary-button"
+              type="button"
+              id="back-from-summary"
+            >
               Atrás
             </button>
             <button class="primary-button" type="submit">Guardar meta</button>

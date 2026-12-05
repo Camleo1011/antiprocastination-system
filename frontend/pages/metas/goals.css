@@ -585,3 +585,113 @@
     flex: 1 0 125px;
   }
 }
+
+.goal-callout {
+  margin-block: 12px 16px;
+  padding: 12px 16px;
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  background: var(--goals-selected);
+}
+
+.goal-callout--error {
+  border-color: var(--error-border);
+  background: var(--alert-bg);
+  color: var(--error);
+}
+
+.goal-callout--success {
+  border-color: var(--notice-border);
+  background: var(--notice-bg);
+  color: var(--notice-icon);
+}
+
+.goal-detail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.goal-row {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+
+.goal-row-link {
+  flex: 1 1 230px;
+  min-width: 0;
+}
+
+.goal-danger-button {
+  border-color: var(--error-border);
+  color: var(--error);
+}
+
+.goal-advice {
+  margin-top: 16px;
+}
+
+.goal-delete-dialog {
+  width: min(calc(100% - 32px), 32rem);
+  max-height: calc(100% - 32px);
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--surface);
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.goal-delete-dialog::backdrop {
+  background: rgb(15 17 20 / 62%);
+}
+
+.goal-delete-dialog h2 {
+  margin: 0 0 12px;
+  font-size: 1.25rem;
+}
+
+.goal-delete-dialog p {
+  margin-block: 8px;
+}
+
+.goal-delete-contents {
+  margin-block: 8px;
+  padding-inline-start: 24px;
+}
+
+.goal-delete-check {
+  min-height: 44px;
+}
+
+.goal-delete-dialog .admin-dialog-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.goal-delete-dialog .admin-button {
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid var(--field-border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.goal-delete-dialog .admin-button--danger {
+  border-color: #b3261e;
+  background: #b3261e;
+  color: #fff;
+}
+
+.goal-delete-dialog .admin-form-alert {
+  color: var(--error);
+}
