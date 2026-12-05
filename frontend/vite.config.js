@@ -36,6 +36,9 @@ export default defineConfig({
         adminEvidences: fileURLToPath(
           new URL('admin/evidence-list/index.html', pages),
         ),
+        adminEvidenceDetail: fileURLToPath(
+          new URL('admin/evidence-list/detail/index.html', pages),
+        ),
         adminAccountDetail: fileURLToPath(
           new URL('admin/accounts/detail/index.html', pages),
         ),
