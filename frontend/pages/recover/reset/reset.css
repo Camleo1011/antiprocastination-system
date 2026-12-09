@@ -1,0 +1,57 @@
+.skip-link {
+  position: absolute;
+  inset: 8px auto auto 8px;
+  padding: 8px 12px;
+  background: var(--surface);
+  transform: translateY(calc(-100% - 12px));
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+.reset .reset-error {
+  margin: 0;
+  border-color: var(--error-border);
+  background: var(--alert-bg);
+  color: var(--error);
+}
+
+.reset:has(.reset-error:not([hidden])) form {
+  margin-top: 16px;
+}
+
+.reset .reset-field + .reset-field {
+  margin-top: 16px;
+}
+
+.reset-field .description {
+  margin-top: 4px;
+}
+
+.reset-password {
+  position: relative;
+}
+
+.reset-password input {
+  padding-inline-end: 86px;
+}
+
+.reset-toggle {
+  position: absolute;
+  inset: 0 4px 0 auto;
+  min-width: 72px;
+  padding: 0 8px;
+  border: 0;
+  background: transparent;
+  color: var(--accent);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .reset form {
+    margin-top: 12px;
+  }
+}
