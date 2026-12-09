@@ -52,9 +52,11 @@
 .fs-nav {
   min-height: 76px;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 24px;
+  padding-block: 10px;
 }
 .fs-brand {
   min-height: 44px;
@@ -488,8 +490,6 @@
   .fs-nav {
     min-height: 70px;
     gap: 10px;
-    flex-wrap: wrap;
-    padding-block: 10px;
   }
   .fs-brand {
     font-size: 17px;
