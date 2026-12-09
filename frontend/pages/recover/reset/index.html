@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restablecer contraseña | FocusStrike</title>
+    <link rel="stylesheet" href="../../shared/base.css" />
+    <link rel="stylesheet" href="../recover.css" />
+    <link rel="stylesheet" href="./reset.css" />
+    <script type="module" src="./reset.js"></script>
+  </head>
+
+  <body class="recovery-page">
+    <a class="skip-link" href="#main">Saltar al contenido principal</a>
+    <header class="site-header">
+      <div class="brand">
+        <span class="brand-mark">
+          <span class="icon icon-target" aria-hidden="true"></span>
+        </span>
+        FocusStrike
+      </div>
+    </header>
+
+    <main class="recovery reset" id="main" tabindex="-1">
+      <h1>Restablecer contraseña</h1>
+      <div role="alert">
+        <div class="notice reset-error" hidden>
+          <span class="icon icon-error" aria-hidden="true"></span>
+          <p>
+            <strong>No se pudo restablecer</strong><br /><span
+              id="reset-error"
+            ></span>
+          </p>
+        </div>
+      </div>
+      <div role="status">
+        <div class="notice" id="reset-success" hidden>
+          <span class="icon icon-success" aria-hidden="true"></span>
+          <p>
+            <strong>Vista previa completada.</strong> No se cambió ninguna
+            contraseña.
+          </p>
+        </div>
+      </div>
+
+      <form method="post">
+        <div class="reset-field">
+          <label for="code">Código de 6 dígitos</label>
+          <input
+            id="code"
+            inputmode="numeric"
+            autocomplete="one-time-code"
+            pattern="[0-9]{6}"
+            maxlength="6"
+            aria-describedby="code-hint code-error"
+            required
+          />
+          <p class="description" id="code-hint">
+            Código de prueba: <span id="demo-code"></span>. Vigencia real: 10
+            minutos.
+          </p>
+          <p class="field-error" id="code-error" hidden></p>
+        </div>
+
+        <div class="reset-field">
+          <label for="password">Nueva contraseña</label>
+          <div class="reset-password">
+            <input
+              id="password"
+              type="password"
+              autocomplete="new-password"
+              pattern="(?=.*\p{L})(?=.*[0-9]).{8,}"
+              aria-describedby="password-hint password-error"
+              required
+            />
+            <button
+              type="button"
+              class="reset-toggle"
+              aria-controls="password"
+              aria-label="Mostrar nueva contraseña"
+              disabled
+            >
+              Mostrar
+            </button>
+          </div>
+          <p class="description" id="password-hint">
+            Mínimo 8 caracteres con una letra y un número
+          </p>
+          <p class="field-error" id="password-error" hidden></p>
+        </div>
+
+        <div class="reset-field">
+          <label for="confirmation">Confirma la contraseña</label>
+          <div class="reset-password">
+            <input
+              id="confirmation"
+              type="password"
+              autocomplete="new-password"
+              aria-describedby="confirmation-error"
+              required
+            />
+            <button
+              type="button"
+              class="reset-toggle"
+              aria-controls="confirmation"
+              aria-label="Mostrar confirmación de contraseña"
+              disabled
+            >
+              Mostrar
+            </button>
+          </div>
+          <p class="field-error" id="confirmation-error" hidden></p>
+        </div>
+
+        <button class="primary-button" type="submit" disabled>
+          Restablecer contraseña
+        </button>
+      </form>
+
+      <noscript><p>Activa JavaScript para probar el formulario.</p></noscript>
+      <nav class="recovery-links" aria-label="Opciones de recuperación">
+        <a href="../">Pedir un código nuevo</a>
+        <a id="reset-login" href="../../login/" hidden
+          >Volver a iniciar sesión</a
+        >
+      </nav>
+    </main>
+  </body>
+</html>

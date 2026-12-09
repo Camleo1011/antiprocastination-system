@@ -16,6 +16,7 @@ export default defineConfig({
       input: {
         home: fileURLToPath(new URL('index.html', pages)),
         recover: fileURLToPath(new URL('recover/index.html', pages)),
+        recoverReset: fileURLToPath(new URL('recover/reset/index.html', pages)),
         login: fileURLToPath(new URL('login/index.html', pages)),
         register: fileURLToPath(new URL('register/index.html', pages)),
         ageConfirmation: fileURLToPath(
