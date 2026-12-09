@@ -30,6 +30,13 @@ Ejemplo: `PAN-001_register_desktop_light.svg`.
 
 **Enlace de Figma:** _pendiente — agrega aquí el enlace del archivo_
 
+## Portada pública
+
+| Dispositivo | Tema claro | Tema oscuro |
+|---|---|---|
+| Escritorio | [Escritorio claro](landing-page_desktop_light.svg) | [Escritorio oscuro](landing-page_desktop_dark.svg) |
+| Móvil | [Móvil claro](landing-page_mobile_light.svg) | [Móvil oscuro](landing-page_mobile_dark.svg) |
+
 ## Índice de pantallas (54)
 
 Cada fila corresponde a cuatro archivos (`desktop`/`mobile` × `light`/`dark`).

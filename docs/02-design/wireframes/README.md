@@ -33,6 +33,10 @@ El archivo [index.json](index.json) agrupa las variantes por identificador PAN.
 - **Estados (`_states.svg`):** Cargando (esqueleto), Vacío, Error recuperable, Éxito, Validación 422, Conflicto 409, Límite 429, Sin permiso, Sin consentimiento de IA, 18+ pendiente, Espera larga de IA (con cancelar y salida manual) y Sin conexión, según la columna *Estados* de `pantallas.md`; más paneles propios (p. ej. los 8 estados de la submeta en PAN-018, rechazos de archivo en PAN-019, casos de puntaje en PAN-021). Los de confirmación son los modales PAN-029, 035 a 038 y 046.
 - Las pantallas son baja fidelidad: sin color de marca, sin iconos finales ni ilustraciones («Ilus.»).
 
+## Portada pública
+
+Wireframes de la portada `/`. [Escritorio](landing-page_desktop.svg) · [Móvil](landing-page_mobile.svg)
+
 ## Índice
 
 | PAN | Pantalla | Archivos | Estado |
