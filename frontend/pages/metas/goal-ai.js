@@ -1,11 +1,15 @@
-// Punto de integración con PAN-028 y las operaciones de IA. La rama no
-// dispone de consentimiento registrado ni de un contrato HTTP publicado.
+import {
+  getAiConsent,
+  showAiConsent,
+} from '../../components/ai-consent/ai-consent.js'
+
+// El consentimiento se puede probar en el navegador. Las peticiones de IA requieren un contrato HTTP.
 export const goalAi = {
   hasConsent() {
-    return false
+    return Boolean(getAiConsent())
   },
   async requestConsent() {
-    return this.hasConsent()
+    return this.hasConsent() || showAiConsent()
   },
   async recommend() {
     throw new Error('Las recomendaciones de IA no están disponibles.')

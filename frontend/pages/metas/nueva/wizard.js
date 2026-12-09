@@ -1,3 +1,4 @@
+import { showAiConsent } from '../../../components/ai-consent/ai-consent.js'
 import {
   categories,
   clockMinutes,
@@ -40,7 +41,7 @@ const pageTitle = query('#wizard-title')
 const evidence = query('#requiere_evidencia')
 const editError = query('#edit-error')
 const unavailableConsent =
-  'Para usar esta función se requiere aceptar el aviso de IA. El aviso no está disponible en esta versión.'
+  'Para usar esta función se requiere aceptar el aviso de IA.'
 let record
 let locked = false
 let pending = false
@@ -1028,4 +1029,13 @@ if (startupError) {
   navigate(routeStep(), 'replaceState', false)
   if (pending && step === 'espera' && params.get('iniciar') === '1')
     startAiBreakdown()
+}
+
+if (new URLSearchParams(location.search).get('consent') === 'preview') {
+  const review = document.createElement('button')
+  review.className = 'secondary-button'
+  review.type = 'button'
+  review.textContent = 'Revisar y aceptar el uso de IA'
+  review.addEventListener('click', showAiConsent)
+  query('#wizard-title').after(review)
 }
