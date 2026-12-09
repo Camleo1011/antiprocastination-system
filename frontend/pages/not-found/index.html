@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>No encontramos lo que buscas | FocusStrike</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="../shared/base.css" />
+    <link rel="stylesheet" href="../home/home.css" />
+    <link rel="stylesheet" href="../shared/client-pages.css" />
+    <link rel="stylesheet" href="./not-found.css" />
+    <script type="module" src="./not-found.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Saltar al contenido principal</a>
+    <div id="client-header"></div>
+    <main id="main" class="shell client-page" tabindex="-1">
+      <section class="client-card not-found" aria-labelledby="not-found-title">
+        <span class="not-found-icon" aria-hidden="true">?</span>
+        <h1 id="not-found-title">No encontramos lo que buscas</h1>
+        <p class="client-muted">
+          La página no existe o no está disponible para ti.
+        </p>
+        <p class="not-found-code">404 RECURSO_NO_ENCONTRADO</p>
+        <div class="client-actions not-found-actions">
+          <a id="destination" class="primary-button" href="../metas/"
+            >Ir a Metas</a
+          >
+          <button class="client-secondary" id="back" type="button" disabled>
+            Volver atrás
+          </button>
+          <a id="agenda" href="../agenda/">Ir a Agenda</a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
