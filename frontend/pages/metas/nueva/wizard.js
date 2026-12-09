@@ -1,4 +1,3 @@
-import { showAiConsent } from '../../../components/ai-consent/ai-consent.js'
 import {
   categories,
   clockMinutes,
@@ -184,6 +183,15 @@ evidence.checked =
   Boolean(draft.data?.requiere_evidencia) &&
   (Boolean(record?.meta.requiere_evidencia) || goalAi.hasConsent())
 dateField.value = draft.pendingDate ?? ''
+
+if (new URLSearchParams(location.search).get('consent') === 'preview') {
+  const review = document.createElement('button')
+  review.className = 'secondary-button'
+  review.type = 'button'
+  review.textContent = 'Revisar y aceptar el uso de IA'
+  review.addEventListener('click', goalAi.reviewConsent)
+  query('#wizard-title').after(review)
+}
 
 if (record) {
   const { meta } = record
@@ -1029,13 +1037,4 @@ if (startupError) {
   navigate(routeStep(), 'replaceState', false)
   if (pending && step === 'espera' && params.get('iniciar') === '1')
     startAiBreakdown()
-}
-
-if (new URLSearchParams(location.search).get('consent') === 'preview') {
-  const review = document.createElement('button')
-  review.className = 'secondary-button'
-  review.type = 'button'
-  review.textContent = 'Revisar y aceptar el uso de IA'
-  review.addEventListener('click', showAiConsent)
-  query('#wizard-title').after(review)
 }
