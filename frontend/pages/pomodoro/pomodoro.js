@@ -1,4 +1,5 @@
 import { listGoals } from '../metas/goal-store.js'
+import { mountDemoLinks } from '../shared/demo-mode.js'
 
 const minute = 60_000
 const historyPrefix = 'focusstrike:pomodoro:v1:'
@@ -13,6 +14,8 @@ const dateFormat = new Intl.DateTimeFormat('es', {
   month: 'short',
   year: 'numeric',
 })
+
+mountDemoLinks(document.querySelector('.client-nav'), '../')
 
 const timer = document.querySelector('#timer')
 const progress = document.querySelector('#clock-progress')

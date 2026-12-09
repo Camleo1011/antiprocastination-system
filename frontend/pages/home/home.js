@@ -7,6 +7,7 @@ import {
 } from '../metas/goal-store.js'
 
 import { enableOfflineContingency } from '../shared/offline-navigation.js'
+import { isDemo, mountDemoLinks } from '../shared/demo-mode.js'
 
 enableOfflineContingency('../')
 
@@ -51,6 +52,22 @@ const rowTemplate = document.querySelector('#subgoal-row')
 const agenda = document.querySelector('#agenda-items')
 const empty = document.querySelector('#agenda-empty')
 const current = document.querySelector('.current')
+const params = new URLSearchParams(location.search)
+const preview = params.get('preview') === '1'
+const nav = document.querySelector('.main-nav')
+
+if (isDemo()) {
+  const agendaLink = nav.querySelector('a[href="../agenda/"]')
+  if (agendaLink) agendaLink.href = '../agenda/?demo=1'
+  mountDemoLinks(nav, '../')
+}
+
+if (preview) {
+  const rankingLink = nav.querySelector('a[href="../ranking/"]')
+  if (rankingLink) rankingLink.href = '../ranking/?preview=1'
+  const profileLink = nav.querySelector('a[href="../profile/"]')
+  if (profileLink) profileLink.href = '../profile/?preview=1'
+}
 
 function todayTasks(day) {
   return listGoals()
@@ -118,7 +135,6 @@ function renderTasks(tasks, minute) {
 }
 
 function renderHome() {
-  const preview = new URLSearchParams(location.search).get('preview') === '1'
   const now = new Date()
   const day = preview ? '2026-11-02' : localToday()
   const dayLabel = date.format(new Date(`${day}T12:00:00`))

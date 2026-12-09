@@ -1,4 +1,5 @@
 import { clockMinutes, statuses } from './goal-store.js'
+import { mountDemoLinks } from '../shared/demo-mode.js'
 
 const navigationIcons = {
   home: '<path d="m4 11 8-7 8 7M6 10v10h12V10"/>',
@@ -19,15 +20,16 @@ export function mountHeader(home, goals) {
   const header = document.querySelector('.goals-header')
   header.innerHTML = `
     <div class="goals-header-inner">
-      <a class="goals-brand" href="${home}"><span class="goals-brand-mark">${navigationIcon('goals')}</span> FocusStrike</a>
+      <a class="goals-brand" href="${home}home/"><span class="goals-brand-mark">${navigationIcon('goals')}</span> FocusStrike</a>
       <nav aria-label="Principal">
-        <a href="${home}">${navigationIcon('home')}Inicio</a>
+        <a href="${home}home/">${navigationIcon('home')}Inicio</a>
         <a href="${home}agenda/">${navigationIcon('agenda')}Agenda</a>
         <a href="${goals}" aria-current="page">${navigationIcon('goals')}Metas</a>
-        <span aria-disabled="true">${navigationIcon('ranking')}Ranking</span>
-        <span aria-disabled="true">${navigationIcon('profile')}Perfil</span>
+        <a href="${home}ranking/">${navigationIcon('ranking')}Ranking</a>
+        <a href="${home}profile/">${navigationIcon('profile')}Perfil</a>
       </nav>
     </div>`
+  mountDemoLinks(header.querySelector('nav'), home)
 }
 
 export function element(tag, value, className) {
