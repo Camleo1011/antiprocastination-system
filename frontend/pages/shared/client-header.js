@@ -1,4 +1,5 @@
 import markup from './client-header.html?raw'
+import { mountDemoLinks } from './demo-mode.js'
 
 export function mountClientHeader({ root, current, preview = false }) {
   const header = document.querySelector('#client-header')
@@ -13,6 +14,7 @@ export function mountClientHeader({ root, current, preview = false }) {
   }
 
   header.querySelector('[data-preferences]').href = `${root}preferences/`
+  mountDemoLinks(header.querySelector('.main-nav'), root)
 
   if (preview) {
     header.querySelector('.account-name').textContent = 'Ana Gómez'
