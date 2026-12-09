@@ -1,0 +1,30 @@
+.activity-tabs {
+  display: flex;
+  gap: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.activity-tabs button {
+  min-height: 44px;
+  padding: 0 12px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: transparent;
+  cursor: pointer;
+}
+
+.activity-tabs [aria-selected='true'] {
+  border-bottom-color: var(--accent);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.activity-explanation,
+.activity-pagination {
+  margin-block: 12px;
+}
+
+#activity-rows th {
+  white-space: nowrap;
+  color: var(--text);
+}
