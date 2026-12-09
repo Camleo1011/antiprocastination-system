@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ranking global | FocusStrike</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="../shared/base.css" />
+    <link rel="stylesheet" href="../home/home.css" />
+    <link rel="stylesheet" href="../shared/client-pages.css" />
+    <link rel="stylesheet" href="./ranking.css" />
+    <script type="module" src="./ranking.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Saltar al contenido principal</a>
+    <div id="client-header"></div>
+    <main id="main" class="shell client-page" tabindex="-1">
+      <h1>Ranking global</h1>
+      <p class="client-muted" id="ranking-mode">
+        <a href="?preview=1">Ver datos de ejemplo</a>
+      </p>
+      <div class="ranking-layout">
+        <section class="client-card" aria-label="Clasificación">
+          <div
+            class="client-table-scroll"
+            tabindex="0"
+            role="region"
+            aria-label="Tabla de posiciones"
+          >
+            <table class="client-table ranking-table">
+              <thead>
+                <tr>
+                  <th scope="col">Posición</th>
+                  <th scope="col">Nombre</th>
+                  <th scope="col">Puntaje</th>
+                </tr>
+              </thead>
+              <tbody id="ranking-rows">
+                <tr>
+                  <td colspan="3">El ranking todavía no está disponible.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="client-muted ranking-note">
+            Los empates comparten posición (1, 2, 2, 4).
+          </p>
+          <nav
+            class="client-actions ranking-note"
+            aria-label="Paginación del ranking"
+            hidden
+          >
+            <button class="client-secondary" id="previous" type="button">
+              Anterior
+            </button>
+            <span id="ranking-pagination" role="status"></span>
+            <button class="client-secondary" id="next" type="button">
+              Siguiente
+            </button>
+          </nav>
+        </section>
+        <aside
+          class="client-card ranking-own"
+          aria-labelledby="ranking-own-title"
+        >
+          <h2 id="ranking-own-title">Tu posición</h2>
+          <dl>
+            <div>
+              <dt>Posición</dt>
+              <dd id="own-place">—</dd>
+            </div>
+            <div>
+              <dt>Puntaje</dt>
+              <dd id="own-score">—</dd>
+            </div>
+          </dl>
+          <div class="client-actions">
+            <button class="client-secondary" id="jump" type="button" disabled>
+              Ir a mi posición
+            </button>
+          </div>
+          <p class="client-muted ranking-note">
+            El ranking solo muestra el nombre y puntaje. Las cuentas bloqueadas
+            no aparecen.
+          </p>
+        </aside>
+      </div>
+    </main>
+  </body>
+</html>
