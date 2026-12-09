@@ -2,30 +2,212 @@
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>FocusStrike</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>FocusStrike — Menos ruido. Más propósito.</title>
+    <meta
+      name="description"
+      content="Organiza tus metas, recupera tu concentración y convierte tus acciones en progreso."
+    />
+    <link rel="stylesheet" href="./shared/base.css" />
+    <link rel="stylesheet" href="./landing.css" />
+    <script type="module" src="./landing.js"></script>
     <script type="module">
       import { enableOfflineContingency } from './shared/offline-navigation.js'
       enableOfflineContingency('./')
     </script>
-    <link rel="stylesheet" href="./shared/base.css" />
   </head>
-  <body>
-    <main class="landing">
-      <h1>FocusStrike</h1>
-      <ul>
-        <li><a href="./metas/">Mis metas</a></li>
-        <li><a href="./pomodoro/">Pomodoro</a></li>
-        <li><a href="./login/">Iniciar sesión</a></li>
-        <li><a href="./recover/">Recuperar contraseña</a></li>
-        <li><a href="./register/">Registrar usuario</a></li>
-        <li><a href="./validation/">Validación de formularios</a></li>
-        <li><a href="./agenda/">Agenda</a></li>
-        <li><a href="./subgoal/">Detalle de submeta</a></li>
-        <li><a href="./admin/">Panel de administración</a></li>
-        <li><a href="./age-confirmation/">Declarar mayoría de edad</a></li>
-      </ul>
+  <body class="fs-home">
+    <a class="fs-skip" href="#main">Saltar al contenido principal</a>
+    <header class="fs-header">
+      <div class="fs-shell fs-nav">
+        <a class="fs-brand" href="./" aria-label="FocusStrike, inicio">
+          <span class="fs-mark" aria-hidden="true"
+            ><svg
+              viewBox="0 0 24 24"
+              width="22"
+              height="22"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+            >
+              <circle cx="12" cy="12" r="9" />
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 12v.1" /></svg
+          ></span>
+          FocusStrike
+        </a>
+        <nav class="fs-nav-links" aria-label="Navegación principal">
+          <a class="fs-nav-feature" href="#funciones">Funciones</a>
+          <a href="./login/">Iniciar sesión</a>
+        </nav>
+        <div class="fs-nav-actions">
+          <button
+            class="fs-theme"
+            type="button"
+            aria-label="Cambiar tema"
+            title="Cambiar tema"
+            hidden
+          >
+            <svg
+              class="fs-sun"
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"
+              />
+            </svg>
+            <svg
+              class="fs-moon"
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              aria-hidden="true"
+            >
+              <path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z" />
+            </svg>
+          </button>
+          <a class="fs-button fs-nav-cta" href="./register/"
+            >Comenzar <span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="fs-hero" aria-labelledby="hero-title">
+        <div class="fs-shell">
+          <h1 id="hero-title">Menos ruido.<br /><span>Más propósito.</span></h1>
+          <p class="fs-lead">
+            Recupera el control de tu tiempo. Transforma tus objetivos en
+            acciones y convierte la concentración en progreso.
+          </p>
+          <div class="fs-actions">
+            <a class="fs-button" href="./register/"
+              >Comienza ahora <span aria-hidden="true">↗</span></a
+            >
+            <a class="fs-button fs-outline" href="#funciones"
+              >Explorar funciones</a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="fs-field" aria-label="Ejemplo de sesión Pomodoro">
+        <div class="fs-glow" aria-hidden="true"></div>
+        <div class="fs-cell" aria-hidden="true"></div>
+        <div class="fs-preview">
+          <div class="fs-windowbar">
+            <span>FOCUSSTRIKE / SESIÓN</span
+            ><span class="fs-dots" aria-hidden="true"
+              ><i></i><i></i><i></i
+            ></span>
+          </div>
+          <div class="fs-session">
+            <p class="fs-kicker">MODO CONCENTRACIÓN</p>
+            <p class="fs-clock">25:00</p>
+            <div class="fs-progress" aria-hidden="true"><i></i></div>
+            <p class="fs-session-copy">
+              Una tarea. Un objetivo. Sin distracciones.
+            </p>
+          </div>
+        </div>
+        <span class="fs-field-hint" aria-hidden="true"
+          >[ MUEVE EL CURSOR ]</span
+        >
+        <span class="fs-coordinates" aria-hidden="true">X: 02 / Y: 02</span>
+      </section>
+      <section
+        class="fs-shell fs-features"
+        id="funciones"
+        tabindex="-1"
+        aria-labelledby="features-title"
+      >
+        <h2 id="features-title">Todo lo que necesitas para avanzar.</h2>
+        <p class="fs-sub">Organiza, concéntrate y construye mejores hábitos.</p>
+        <div class="fs-bento">
+          <article class="fs-tile fs-wide">
+            <p class="fs-kicker">OBJETIVOS</p>
+            <h3>Divide. Ejecuta. Completa.</h3>
+            <p>Convierte tus metas en acciones concretas.</p>
+            <ul class="fs-goals" aria-label="Ejemplo de submetas">
+              <li>
+                <span class="fs-check" aria-hidden="true">✓</span>Definir el
+                objetivo
+              </li>
+              <li>
+                <span class="fs-check" aria-hidden="true">✓</span>Organizar las
+                submetas
+              </li>
+              <li>
+                <span class="fs-check" aria-hidden="true"></span>Ejecutar el
+                plan
+              </li>
+            </ul>
+          </article>
+          <article class="fs-tile fs-narrow">
+            <p class="fs-kicker">ENFOQUE</p>
+            <h3>Concentración profunda.</h3>
+            <p>Dedica tiempo a lo importante.</p>
+            <div class="fs-ring" aria-hidden="true"><span>25:00</span></div>
+          </article>
+          <article class="fs-tile fs-narrow">
+            <p class="fs-kicker">AGENDA</p>
+            <h3>Controla tu tiempo.</h3>
+            <p>Planifica tus próximos pasos.</p>
+            <div class="fs-calendar" aria-hidden="true">
+              <span>L</span><span>M</span><span>X</span><span>J</span
+              ><span>V</span><span>S</span><span>D</span> <i></i><i></i><i></i
+              ><i></i><i></i><i></i><i></i> <i></i><i></i><i></i><i></i><i></i
+              ><i></i><i></i> <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+          </article>
+          <article class="fs-tile fs-wide">
+            <p class="fs-kicker">EVOLUCIÓN</p>
+            <h3>Haz visible tu progreso.</h3>
+            <p>Reconoce cada pequeño avance.</p>
+            <div class="fs-bars" aria-hidden="true">
+              <i style="--h: 24%"></i><i style="--h: 39%"></i
+              ><i style="--h: 29%"></i><i style="--h: 58%"></i
+              ><i style="--h: 47%"></i><i style="--h: 75%"></i
+              ><i style="--h: 69%"></i><i style="--h: 92%"></i>
+            </div>
+          </article>
+        </div>
+        <p class="fs-demo-note">
+          Vista ilustrativa del producto; no representa datos de usuarios.
+        </p>
+      </section>
+      <section class="fs-closing" aria-labelledby="closing-title">
+        <div class="fs-shell">
+          <h2 id="closing-title">El progreso empieza contigo.</h2>
+          <p class="fs-sub">
+            No esperes el momento perfecto. Construye el momento.
+          </p>
+          <a class="fs-button" href="./register/"
+            >Crear una cuenta <span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </section>
     </main>
+    <footer class="fs-footer">
+      <div class="fs-shell">
+        <span>© FocusStrike</span
+        ><a href="https://github.com/Camleo1011/antiprocastination-system"
+          >GitHub ↗</a
+        >
+      </div>
+    </footer>
   </body>
 </html>
