@@ -11,6 +11,7 @@ export const goalAi = {
   async requestConsent() {
     return this.hasConsent() || showAiConsent()
   },
+  reviewConsent: showAiConsent,
   async recommend() {
     throw new Error('Las recomendaciones de IA no están disponibles.')
   },
