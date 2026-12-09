@@ -23,6 +23,8 @@ if (first) {
   ).format(first)
 }
 if (preview) {
+  document.querySelector('#activity-link').href =
+    './activity/?view=table&preview=1'
   for (const [id, value] of Object.entries({
     name: 'Ana Gómez',
     zone: 'America/Bogota',
