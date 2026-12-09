@@ -1,3 +1,4 @@
+import { showRateLimit } from '../../components/rate-limit/rate-limit.js'
 const form = document.querySelector('.login form')
 const submitButton = form.querySelector("button[type='submit']")
 const notice = document.querySelector('.notice')
@@ -34,6 +35,7 @@ function clearError({ input, error, description }) {
 
 form.addEventListener('submit', (event) => {
   event.preventDefault()
+  if (submitButton.disabled) return
   let firstInvalid
 
   for (const field of fields) {
@@ -76,3 +78,14 @@ toggle.addEventListener('click', () => {
 
 form.noValidate = true
 submitButton.disabled = false
+
+const retry = new URLSearchParams(location.search).get('retry-after')
+const seconds = Number(retry)
+if (Number.isInteger(seconds) && seconds > 0 && seconds <= 900) {
+  showRateLimit(document.querySelector('#login-rate-limit'), {
+    retryAfter: seconds,
+    submit: submitButton,
+    focusField: document.querySelector('#email'),
+    recoveryUrl: '../recover/',
+  })
+}
