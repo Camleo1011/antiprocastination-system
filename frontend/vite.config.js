@@ -29,6 +29,7 @@ export default defineConfig({
         dashboard: fileURLToPath(new URL('home/index.html', pages)),
         validation: fileURLToPath(new URL('validation/index.html', pages)),
         agenda: fileURLToPath(new URL('agenda/index.html', pages)),
+        notFound: fileURLToPath(new URL('not-found/index.html', pages)),
         offline: fileURLToPath(new URL('offline/index.html', pages)),
         subgoal: fileURLToPath(new URL('subgoal/index.html', pages)),
         adminPanel: fileURLToPath(new URL('admin/index.html', pages)),
