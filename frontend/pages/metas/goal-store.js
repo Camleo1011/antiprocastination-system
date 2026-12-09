@@ -327,12 +327,14 @@ export function updateGoal(
     return {
       error:
         'La planificación está bloqueada porque hay submetas iniciadas o finalizadas.',
+      conflict: 'META_CON_SUBMETAS_INICIADAS',
     }
   }
   if (expected && JSON.stringify(record) !== JSON.stringify(expected)) {
     return {
       error:
         'La meta cambió en otra pantalla. Vuelve al detalle y abre la edición de nuevo.',
+      conflict: 'META_ACTUALIZADA',
     }
   }
   if (
