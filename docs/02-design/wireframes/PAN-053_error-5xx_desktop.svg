@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1124" viewBox="0 0 1280 1124" role="img" aria-labelledby="t d" data-pan="PAN-053" data-viewport="desktop" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-053 Error 5xx: fallo del servidor o servicio no disponible — wireframe desktop</title>
+<desc id="d">Wireframe de baja fidelidad de PAN-053 (Error 5xx: fallo del servidor o servicio no disponible), escritorio 1280 px. Ruta (estado en la página), rol todos. CU CU-006, CU-013, CU-014. Estructura, orden de foco numerado (3 elementos), regiones ARIA (banner, main), componentes COMP-12, COMP-16 y navegación hacia otras pantallas. Estados: ERR OFF.</desc>
+<rect width="1280" height="1124" fill="#FFFFFF"/>
+<g id="pantalla" data-name="Pantalla PAN-053 desktop">
+<rect x="0" y="0" width="1280" height="800" fill="#F5F7FA" stroke="#8D97A8" stroke-width="1" />
+<rect x="0" y="0" width="1280" height="24" fill="#E0E4FF" />
+<text x="10" y="14.02" font-size="11" font-weight="600" fill="#1A1D21" >Saltar al contenido principal (visible al recibir el foco)</text>
+<g class="foco" data-name="foco 1"><circle cx="1264" cy="12" r="9" fill="#4338CA"/><text x="1264" y="16" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text></g>
+<g id="header" data-name="Cabecera (banner)">
+<rect x="0" y="24" width="1280" height="56" fill="#FFFFFF" stroke="#D7DDE8" stroke-width="1" />
+<text x="24" y="55.76" font-size="18" font-weight="700" fill="#4338CA" >FocusStrike</text>
+<text x="640" y="36.2" font-size="10" font-weight="600" fill="#4338CA" text-anchor="middle" >‹banner›</text>
+</g>
+<g id="main" data-name="Contenido principal">
+<text x="360" y="136.6" font-size="30" font-weight="700" fill="#1A1D21" >Error 5xx: fallo del servidor o</text>
+<text x="360" y="174.1" font-size="30" font-weight="700" fill="#1A1D21" >servicio no disponible</text>
+<rect x="360" y="203" width="560" height="85" fill="#EBEEF3" rx="8" stroke="#1A1D21" stroke-width="2" />
+<rect x="360" y="203" width="6" height="85" fill="#1A1D21" />
+<rect x="374" y="211" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="381" y="223.02" font-size="11" font-weight="600" fill="#1A1D21" >ERROR</text>
+<text x="912" y="221.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=alert</text>
+<text x="374" y="248.48" font-size="14" font-weight="400" fill="#1A1D21" >Algo salió mal de nuestro lado. Código de referencia: req-7f3a9c</text>
+<text x="374" y="268.08" font-size="14" font-weight="400" fill="#1A1D21" >(500 ERROR_INTERNO).</text>
+<rect x="871" y="195" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="875" y="204.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-16</text>
+<rect x="360" y="304" width="560" height="85" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" stroke-dasharray="6 3" />
+<rect x="360" y="304" width="6" height="85" fill="#4B5563" />
+<rect x="374" y="312" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="381" y="324.02" font-size="11" font-weight="600" fill="#1A1D21" >AVISO</text>
+<text x="912" y="322.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=alert</text>
+<text x="374" y="349.48" font-size="14" font-weight="400" fill="#1A1D21" >503 SERVICIO_NO_DISPONIBLE: volvemos a intentar en 30 s</text>
+<text x="374" y="369.08" font-size="14" font-weight="400" fill="#1A1D21" >(Retry-After).</text>
+<rect x="871" y="296" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="875" y="305.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-16</text>
+<rect x="360" y="405" width="560" height="85" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<rect x="360" y="405" width="6" height="85" fill="#4B5563" />
+<rect x="374" y="413" width="42" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="381" y="425.02" font-size="11" font-weight="600" fill="#1A1D21" >INFO</text>
+<text x="374" y="450.48" font-size="14" font-weight="400" fill="#1A1D21" >El desglose automático no está disponible; arma tu desglose manual.</text>
+<text x="374" y="470.08" font-size="14" font-weight="400" fill="#1A1D21" >Las funciones que no dependen de la IA siguen disponibles.</text>
+<rect x="871" y="397" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="875" y="406.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-12</text>
+<rect x="360" y="506" width="122" height="44" fill="#4338CA" rx="8" />
+<text x="421" y="530.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Reintentar</text>
+<g class="foco" data-name="foco 2"><circle cx="362" cy="508" r="9" fill="#4338CA"/><text x="362" y="512" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text></g>
+<rect x="494" y="506" width="172" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="580" y="530.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Comprobar estado</text>
+<g class="foco" data-name="foco 3"><circle cx="496" cy="508" r="9" fill="#4338CA"/><text x="496" y="512" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text></g>
+<text x="360" y="575.84" font-size="12" font-weight="400" fill="#4B5563" >Nunca se muestran trazas ni detalles internos. No se pierde lo escrito en los</text>
+<text x="360" y="592.64" font-size="12" font-weight="400" fill="#4B5563" >formularios.</text>
+<rect x="352" y="104" width="576" height="503" fill="none" rx="6" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="356" y="98.2" font-size="10" font-weight="600" fill="#4338CA" >‹main›</text>
+</g>
+</g>
+<rect x="0" y="824" width="1280" height="300" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1" />
+<text x="24" y="845.48" font-size="14" font-weight="700" fill="#1A1D21" >Anotaciones — PAN-053 (escritorio 1280 px)</text>
+<text x="24" y="871.84" font-size="12" font-weight="700" fill="#4338CA" >Ficha</text>
+<text x="24" y="889.84" font-size="12" font-weight="400" fill="#1A1D21" >PAN-053 · Error 5xx: fallo del servidor o servicio no</text>
+<text x="24" y="905.8" font-size="12" font-weight="400" fill="#1A1D21" >disponible</text>
+<text x="24" y="922.84" font-size="12" font-weight="400" fill="#1A1D21" >Ruta: (estado en la página) · Rol: todos</text>
+<text x="24" y="939.84" font-size="12" font-weight="400" fill="#1A1D21" >CU: CU-006, CU-013, CU-014</text>
+<text x="24" y="956.84" font-size="12" font-weight="400" fill="#1A1D21" >Layout: SYS</text>
+<text x="442.667" y="871.84" font-size="12" font-weight="700" fill="#4338CA" >Orden de foco (Tab)</text>
+<text x="442.667" y="889.84" font-size="12" font-weight="400" fill="#1A1D21" >1  Saltar al contenido</text>
+<text x="442.667" y="906.84" font-size="12" font-weight="400" fill="#1A1D21" >2  Reintentar</text>
+<text x="442.667" y="923.84" font-size="12" font-weight="400" fill="#1A1D21" >3  Comprobar estado</text>
+<text x="861.333" y="871.84" font-size="12" font-weight="700" fill="#4338CA" >Regiones / landmarks ARIA</text>
+<text x="861.333" y="889.84" font-size="12" font-weight="400" fill="#1A1D21" >banner</text>
+<text x="861.333" y="906.84" font-size="12" font-weight="400" fill="#1A1D21" >main</text>
+<text x="861.333" y="941.84" font-size="12" font-weight="700" fill="#4338CA" >Componentes</text>
+<text x="861.333" y="959.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-12 Aviso de consentimiento de IA</text>
+<text x="861.333" y="976.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-16 Alerta en línea y resumen de errores</text>
+<text x="442.667" y="959.84" font-size="12" font-weight="700" fill="#4338CA" >Endpoints (OpenAPI)</text>
+<text x="442.667" y="977.84" font-size="12" font-weight="400" fill="#1A1D21" >EP-001, EP-002</text>
+<text x="24" y="993.84" font-size="12" font-weight="700" fill="#4338CA" >Navegación (acción → destino)</text>
+<text x="24" y="1011.84" font-size="12" font-weight="400" fill="#1A1D21" >(sin salidas propias)</text>
+<text x="442.667" y="1011.84" font-size="12" font-weight="700" fill="#4338CA" >Estados diseñados</text>
+<text x="442.667" y="1029.84" font-size="12" font-weight="400" fill="#1A1D21" >ERR: Error recuperable</text>
+<text x="442.667" y="1046.84" font-size="12" font-weight="400" fill="#1A1D21" >OFF: Sin conexión</text>
+<text x="442.667" y="1063.84" font-size="12" font-weight="400" fill="#1A1D21" >Ver PAN-053_error-5xx_estados.svg</text>
+<text x="24" y="1102.2" font-size="10" font-weight="400" fill="#4B5563" >Leyenda: círculo índigo = orden de foco · recuadro punteado = landmark ARIA · etiqueta gris = componente · → PAN = navegación</text>
+</svg>

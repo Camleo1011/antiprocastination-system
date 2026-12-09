@@ -10,7 +10,7 @@ Versión 0.1.
 | Análisis | Completa | `01-analysis/` |
 | Modelado | Completa | `02-design/uml/`, `02-design/database/` y `../database/schema.sql` |
 | Planificación | Parcial: diagramas de arquitectura y de clases publicados; contrato de la API y decisiones de arquitectura pendientes de publicar | `02-design/architecture/`, `02-design/uml/classes/`, `03-planning/` |
-| Diseño UI/UX | Mockups completos (54 pantallas); enlace de Figma pendiente | `02-design/mockups/` |
+| Diseño UI/UX | Wireframes y mockups de las 54 pantallas. Enlace de Figma pendiente. | [Wireframes](02-design/wireframes/README.md) y [mockups](02-design/mockups/README.md) |
 | Frontend | En curso: estructura inicial (Vite); sin pantallas implementadas | `../frontend/` |
 | Backend | Pendiente | `../backend/` |
 
@@ -45,6 +45,13 @@ Versión 0.1.
 | `diagrams/` | Diagramas de componentes (`components`) y de despliegue (`deployment`), en `.puml` y `.png` |
 | `api/` | Contrato de la API (carpeta vacía; pendiente de publicar) |
 | `decisions/` | Decisiones de arquitectura (carpeta vacía; pendiente de publicar) |
+
+### 02-design/wireframes/ — Wireframes
+
+176 SVG de baja fidelidad para las pantallas PAN-001 a PAN-054. Cada pantalla tiene una variante de escritorio, una móvil y una de estados. Catorce pantallas incluyen además una variante de reflujo a 320 px.
+
+- [Catálogo de pantallas y variantes](02-design/wireframes/README.md)
+- [Índice JSON](02-design/wireframes/index.json)
 
 ### 02-design/mockups/ — Mockups
 216 archivos SVG (54 pantallas PAN-001 a PAN-054, en escritorio y móvil, tema claro y oscuro) y un `README.md` con la

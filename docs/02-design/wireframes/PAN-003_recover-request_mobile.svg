@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="1654" viewBox="0 0 375 1654" role="img" aria-labelledby="t d" data-pan="PAN-003" data-viewport="movil" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-003 Recuperar contraseña: solicitar código — wireframe movil</title>
+<desc id="d">Wireframe de baja fidelidad de PAN-003 (Recuperar contraseña: solicitar código), móvil 375 px. Ruta /recuperar, rol visitante. CU CU-003. Estructura, orden de foco numerado (4 elementos), regiones ARIA (banner, form: Solicitar código, main), componentes COMP-02 y navegación hacia otras pantallas. Estados: CAR VAL LIM ERR OFF OK.</desc>
+<rect width="375" height="1654" fill="#FFFFFF"/>
+<g id="pantalla" data-name="Pantalla PAN-003 movil">
+<rect x="0" y="0" width="375" height="812" fill="#F5F7FA" stroke="#8D97A8" stroke-width="1" />
+<rect x="0" y="0" width="375" height="24" fill="#E0E4FF" />
+<text x="10" y="14.02" font-size="11" font-weight="600" fill="#1A1D21" >Saltar al contenido principal (visible al recibir el foco)</text>
+<g class="foco" data-name="foco 1"><circle cx="359" cy="12" r="9" fill="#4338CA"/><text x="359" y="16" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text></g>
+<g id="header" data-name="Cabecera (banner)">
+<rect x="0" y="24" width="375" height="56" fill="#FFFFFF" stroke="#D7DDE8" stroke-width="1" />
+<text x="16" y="55.76" font-size="18" font-weight="700" fill="#4338CA" >FocusStrike</text>
+<text x="187" y="36.2" font-size="10" font-weight="600" fill="#4338CA" text-anchor="middle" >‹banner›</text>
+</g>
+<g id="main" data-name="Contenido principal">
+<rect x="16" y="112" width="343" height="452" fill="#FFFFFF" rx="16" stroke="#8D97A8" stroke-width="1.5" />
+<text x="36" y="155.68" font-size="24" font-weight="700" fill="#1A1D21" >Recuperar contraseña:</text>
+<text x="36" y="185.68" font-size="24" font-weight="700" fill="#1A1D21" >solicitar código</text>
+<text x="36" y="223.48" font-size="14" font-weight="400" fill="#4B5563" >Te enviaremos un código de 6 dígitos,</text>
+<text x="36" y="243.08" font-size="14" font-weight="400" fill="#4B5563" >válido 10 minutos, si el correo está</text>
+<text x="36" y="262.68" font-size="14" font-weight="400" fill="#4B5563" >registrado.</text>
+<text x="46" y="315.48" font-size="14" font-weight="600" fill="#1A1D21" >Correo electrónico *</text>
+<text x="272" y="315.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">correo</text>
+<rect x="46" y="326" width="283" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="58" y="350.48" font-size="14" font-weight="400" fill="#4B5563" >tu@correo.com</text>
+<g class="foco" data-name="foco 2"><circle cx="48" cy="328" r="9" fill="#4338CA"/><text x="48" y="332" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text></g>
+<rect x="280" y="304" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="284" y="313.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-02</text>
+<rect x="46" y="386" width="283" height="44" fill="#4338CA" rx="8" />
+<text x="187.5" y="410.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Enviar código</text>
+<g class="foco" data-name="foco 3"><circle cx="48" cy="388" r="9" fill="#4338CA"/><text x="48" y="392" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text></g>
+<text x="46" y="442.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-004</text>
+<text x="64" y="483.48" font-size="14" font-weight="600" fill="#4338CA" >Volver a iniciar sesión</text>
+<line x1="64" y1="490" x2="259" y2="490" stroke="#4338CA"/>
+<g class="foco" data-name="foco 4"><circle cx="54" cy="481" r="9" fill="#4338CA"/><text x="54" y="485" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text></g>
+<text x="64" y="503.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-002</text>
+<rect x="36" y="292" width="303" height="248" fill="none" rx="6" stroke="#4338CA" stroke-width="1.2" stroke-dasharray="5 3" />
+<rect x="44" y="282" width="142" height="14" fill="#FFFFFF" rx="3" />
+<text x="48" y="291.2" font-size="10" font-weight="600" fill="#4338CA" >form: Solicitar código</text>
+<rect x="10" y="106" width="355" height="464" fill="none" rx="6" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="16" y="100.2" font-size="10" font-weight="600" fill="#4338CA" >‹main›</text>
+</g>
+</g>
+<rect x="0" y="836" width="375" height="818" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1" />
+<text x="16" y="857.48" font-size="14" font-weight="700" fill="#1A1D21" >Anotaciones — PAN-003 (móvil 375 px)</text>
+<text x="16" y="883.84" font-size="12" font-weight="700" fill="#4338CA" >Ficha</text>
+<text x="16" y="901.84" font-size="12" font-weight="400" fill="#1A1D21" >PAN-003 · Recuperar contraseña: solicitar código</text>
+<text x="16" y="918.84" font-size="12" font-weight="400" fill="#1A1D21" >Ruta: /recuperar · Rol: visitante</text>
+<text x="16" y="935.84" font-size="12" font-weight="400" fill="#1A1D21" >CU: CU-003</text>
+<text x="16" y="952.84" font-size="12" font-weight="400" fill="#1A1D21" >Layout: PUB</text>
+<text x="16" y="989.84" font-size="12" font-weight="700" fill="#4338CA" >Orden de foco (Tab)</text>
+<text x="16" y="1007.84" font-size="12" font-weight="400" fill="#1A1D21" >1  Saltar al contenido</text>
+<text x="16" y="1024.84" font-size="12" font-weight="400" fill="#1A1D21" >2  Correo electrónico</text>
+<text x="16" y="1041.84" font-size="12" font-weight="400" fill="#1A1D21" >3  Enviar código</text>
+<text x="16" y="1058.84" font-size="12" font-weight="400" fill="#1A1D21" >4  Volver a iniciar sesión</text>
+<text x="16" y="1095.84" font-size="12" font-weight="700" fill="#4338CA" >Regiones / landmarks ARIA</text>
+<text x="16" y="1113.84" font-size="12" font-weight="400" fill="#1A1D21" >banner</text>
+<text x="16" y="1130.84" font-size="12" font-weight="400" fill="#1A1D21" >form: Solicitar código</text>
+<text x="16" y="1147.84" font-size="12" font-weight="400" fill="#1A1D21" >main</text>
+<text x="16" y="1183.84" font-size="12" font-weight="700" fill="#4338CA" >Componentes</text>
+<text x="16" y="1201.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-02 Campo de texto y de contraseña</text>
+<text x="16" y="1235.84" font-size="12" font-weight="700" fill="#4338CA" >Endpoints (OpenAPI)</text>
+<text x="16" y="1253.84" font-size="12" font-weight="400" fill="#1A1D21" >EP-007</text>
+<text x="16" y="1287.84" font-size="12" font-weight="700" fill="#4338CA" >Navegación (acción → destino)</text>
+<text x="16" y="1305.84" font-size="12" font-weight="400" fill="#1A1D21" >Enviar código → PAN-004 Recuperar contraseña:</text>
+<text x="16" y="1321.8" font-size="12" font-weight="400" fill="#1A1D21" >restablecer</text>
+<text x="16" y="1338.84" font-size="12" font-weight="400" fill="#1A1D21" >Volver a iniciar sesión → PAN-002 Inicio de sesión</text>
+<text x="16" y="1373.84" font-size="12" font-weight="700" fill="#4338CA" >Estados diseñados</text>
+<text x="16" y="1391.84" font-size="12" font-weight="400" fill="#1A1D21" >CAR: Cargando</text>
+<text x="16" y="1408.84" font-size="12" font-weight="400" fill="#1A1D21" >VAL: Validación (422)</text>
+<text x="16" y="1425.84" font-size="12" font-weight="400" fill="#1A1D21" >LIM: Límite (429)</text>
+<text x="16" y="1442.84" font-size="12" font-weight="400" fill="#1A1D21" >ERR: Error recuperable</text>
+<text x="16" y="1459.84" font-size="12" font-weight="400" fill="#1A1D21" >OFF: Sin conexión</text>
+<text x="16" y="1476.84" font-size="12" font-weight="400" fill="#1A1D21" >OK: Éxito</text>
+<text x="16" y="1493.84" font-size="12" font-weight="400" fill="#1A1D21" >Ver PAN-003_recuperar-solicitar_estados.svg</text>
+<text x="16" y="1533.84" font-size="12" font-weight="700" fill="#4338CA" >Notas de diseño</text>
+<text x="16" y="1551.84" font-size="12" font-weight="400" fill="#1A1D21" >Respuesta genérica IDÉNTICA exista o no el correo</text>
+<text x="16" y="1567.8" font-size="12" font-weight="400" fill="#1A1D21" >(anti-enumeración).</text>
+<text x="16" y="1604.2" font-size="10" font-weight="400" fill="#4B5563" >Leyenda: círculo índigo = orden de foco · recuadro punteado =</text>
+<text x="16" y="1618.2" font-size="10" font-weight="400" fill="#4B5563" >landmark ARIA · etiqueta gris = componente · → PAN =</text>
+<text x="16" y="1632.2" font-size="10" font-weight="400" fill="#4B5563" >navegación</text>
+</svg>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="1568" viewBox="0 0 375 1568" role="img" aria-labelledby="t d" data-pan="PAN-038" data-viewport="movil" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-038 Eliminar cuenta — wireframe movil</title>
+<desc id="d">Wireframe de baja fidelidad de PAN-038 (Eliminar cuenta), móvil 375 px. Ruta (modal), rol super. CU CU-019. Estructura, orden de foco numerado (4 elementos), regiones ARIA (dialog), componentes COMP-11 y navegación hacia otras pantallas. Estados: CAR VAL CONF ERR OFF OK PERM.</desc>
+<rect width="375" height="1568" fill="#FFFFFF"/>
+<g id="pantalla" data-name="Pantalla PAN-038 movil">
+<rect x="0" y="0" width="375" height="812" fill="#D7DDE8" stroke="#8D97A8" stroke-width="1" />
+<rect x="0" y="0" width="375" height="80" fill="#FFFFFF" opacity="0.5"/>
+<rect x="24" y="110" width="225" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="180" width="225" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="250" width="225" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="320" width="225" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="390" width="225" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="460" width="225" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<text x="187.5" y="37.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="middle" >(página de fondo inerte: aria-hidden / inert)</text>
+<g id="dialog" data-name="Diálogo (role=dialog, aria-modal=true)">
+<rect x="0" y="239" width="375" height="573" fill="#FFFFFF" rx="16" stroke="#1A1D21" stroke-width="2" />
+<rect x="167.5" y="247" width="40" height="4" fill="#8D97A8" rx="2" />
+<text x="20" y="277.4" font-size="20" font-weight="600" fill="#1A1D21" >Eliminar cuenta</text>
+<text x="20" y="313.48" font-size="14" font-weight="700" fill="#1A1D21" >Se borra en cascada:</text>
+<text x="20" y="335.48" font-size="14" font-weight="700" fill="#1A1D21" >•</text>
+<text x="36" y="335.48" font-size="14" font-weight="400" fill="#1A1D21" >Metas, submetas, evidencias y sus</text>
+<text x="36" y="355.08" font-size="14" font-weight="400" fill="#1A1D21" >archivos</text>
+<text x="20" y="378.48" font-size="14" font-weight="700" fill="#1A1D21" >•</text>
+<text x="36" y="378.48" font-size="14" font-weight="400" fill="#1A1D21" >Logros, días activos y puntaje</text>
+<text x="20" y="412.66" font-size="13" font-weight="400" fill="#4B5563" >No se puede deshacer. Si la cuenta es de</text>
+<text x="20" y="430.86" font-size="13" font-weight="400" fill="#4B5563" >administrador, las submetas que cerró</text>
+<text x="20" y="449.06" font-size="13" font-weight="400" fill="#4B5563" >permanecen finalizadas.</text>
+<text x="20" y="483.48" font-size="14" font-weight="600" fill="#1A1D21" >Escribe el correo de la cuenta para confirmar *</text>
+<rect x="20" y="494" width="335" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="32" y="518.48" font-size="14" font-weight="400" fill="#4B5563" >ana@correo.com</text>
+<g class="foco" data-name="foco 1"><circle cx="22" cy="496" r="9" fill="#4338CA"/><text x="22" y="500" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text></g>
+<rect x="306" y="472" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="310" y="481.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-11</text>
+<text x="20" y="551.84" font-size="12" font-weight="400" fill="#4B5563" >[SUPUESTO] guarda extra contra el borrado</text>
+<text x="20" y="568.64" font-size="12" font-weight="400" fill="#4B5563" >accidental</text>
+<rect x="20" y="605" width="24" height="24" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.5" />
+<text x="56" y="609.48" font-size="14" font-weight="400" fill="#1A1D21" >Entiendo que no se puede deshacer</text>
+<text x="56" y="629.08" font-size="14" font-weight="400" fill="#1A1D21" >(confirmar=true)</text>
+<g class="foco" data-name="foco 2"><circle cx="22" cy="607" r="9" fill="#4338CA"/><text x="22" y="611" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text></g>
+<rect x="306" y="591" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="310" y="600.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-11</text>
+<rect x="20" y="658" width="335" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="187.5" y="682.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Cancelar</text>
+<g class="foco" data-name="foco 3"><circle cx="22" cy="660" r="9" fill="#4338CA"/><text x="22" y="664" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text></g>
+<text x="20" y="714.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-032</text>
+<rect x="20" y="724" width="335" height="44" fill="#1A1D21" rx="8" />
+<text x="187.5" y="748.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Eliminar cuenta</text>
+<g class="foco" data-name="foco 4"><circle cx="22" cy="726" r="9" fill="#4338CA"/><text x="22" y="730" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text></g>
+<text x="20" y="780.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-031</text>
+<text x="8" y="231.2" font-size="10" font-weight="600" fill="#4338CA" >‹dialog aria-modal, aria-labelledby›</text>
+<text x="8" y="826.2" font-size="10" font-weight="400" fill="#4B5563" >Foco atrapado · Escape cierra · el foco vuelve al elemento que lo abrió</text>
+</g>
+</g>
+<rect x="0" y="836" width="375" height="732" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1" />
+<text x="16" y="857.48" font-size="14" font-weight="700" fill="#1A1D21" >Anotaciones — PAN-038 (móvil 375 px)</text>
+<text x="16" y="883.84" font-size="12" font-weight="700" fill="#4338CA" >Ficha</text>
+<text x="16" y="901.84" font-size="12" font-weight="400" fill="#1A1D21" >PAN-038 · Eliminar cuenta</text>
+<text x="16" y="918.84" font-size="12" font-weight="400" fill="#1A1D21" >Ruta: (modal) · Rol: super</text>
+<text x="16" y="935.84" font-size="12" font-weight="400" fill="#1A1D21" >CU: CU-019</text>
+<text x="16" y="952.84" font-size="12" font-weight="400" fill="#1A1D21" >Layout: MODAL</text>
+<text x="16" y="989.84" font-size="12" font-weight="700" fill="#4338CA" >Orden de foco (Tab)</text>
+<text x="16" y="1007.84" font-size="12" font-weight="400" fill="#1A1D21" >1  Escribe el correo de la cuenta para confirmar</text>
+<text x="16" y="1024.84" font-size="12" font-weight="400" fill="#1A1D21" >2  Entiendo que no se puede deshacer</text>
+<text x="16" y="1040.8" font-size="12" font-weight="400" fill="#1A1D21" >(confirmar=true)</text>
+<text x="16" y="1057.84" font-size="12" font-weight="400" fill="#1A1D21" >3  Cancelar</text>
+<text x="16" y="1074.84" font-size="12" font-weight="400" fill="#1A1D21" >4  Eliminar cuenta</text>
+<text x="16" y="1111.84" font-size="12" font-weight="700" fill="#4338CA" >Regiones / landmarks ARIA</text>
+<text x="16" y="1129.84" font-size="12" font-weight="400" fill="#1A1D21" >dialog</text>
+<text x="16" y="1163.84" font-size="12" font-weight="700" fill="#4338CA" >Componentes</text>
+<text x="16" y="1181.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-11 Modal de confirmación (`confirmar=true`)</text>
+<text x="16" y="1215.84" font-size="12" font-weight="700" fill="#4338CA" >Endpoints (OpenAPI)</text>
+<text x="16" y="1233.84" font-size="12" font-weight="400" fill="#1A1D21" >EP-047</text>
+<text x="16" y="1267.84" font-size="12" font-weight="700" fill="#4338CA" >Navegación (acción → destino)</text>
+<text x="16" y="1285.84" font-size="12" font-weight="400" fill="#1A1D21" >Cancelar → PAN-032 Cuenta: detalle</text>
+<text x="16" y="1302.84" font-size="12" font-weight="400" fill="#1A1D21" >Eliminar cuenta → PAN-031 Cuentas: listado</text>
+<text x="16" y="1337.84" font-size="12" font-weight="700" fill="#4338CA" >Estados diseñados</text>
+<text x="16" y="1355.84" font-size="12" font-weight="400" fill="#1A1D21" >CAR: Cargando</text>
+<text x="16" y="1372.84" font-size="12" font-weight="400" fill="#1A1D21" >VAL: Validación (422)</text>
+<text x="16" y="1389.84" font-size="12" font-weight="400" fill="#1A1D21" >CONF: Conflicto (409)</text>
+<text x="16" y="1406.84" font-size="12" font-weight="400" fill="#1A1D21" >ERR: Error recuperable</text>
+<text x="16" y="1423.84" font-size="12" font-weight="400" fill="#1A1D21" >OFF: Sin conexión</text>
+<text x="16" y="1440.84" font-size="12" font-weight="400" fill="#1A1D21" >OK: Éxito</text>
+<text x="16" y="1457.84" font-size="12" font-weight="400" fill="#1A1D21" >PERM: Sin permiso (403/404)</text>
+<text x="16" y="1474.84" font-size="12" font-weight="400" fill="#1A1D21" >Ver PAN-038_eliminar-cuenta_estados.svg</text>
+<text x="16" y="1518.2" font-size="10" font-weight="400" fill="#4B5563" >Leyenda: círculo índigo = orden de foco · recuadro punteado =</text>
+<text x="16" y="1532.2" font-size="10" font-weight="400" fill="#4B5563" >landmark ARIA · etiqueta gris = componente · → PAN =</text>
+<text x="16" y="1546.2" font-size="10" font-weight="400" fill="#4B5563" >navegación</text>
+</svg>

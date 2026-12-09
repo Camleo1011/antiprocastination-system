@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="936" viewBox="0 0 1280 936" role="img" aria-labelledby="t d" data-pan="PAN-051" data-viewport="estados" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-051 Error 422: errores de validación (patrón) — wireframe estados</title>
+<desc id="d">Wireframe de baja fidelidad de los estados de PAN-051 (Error 422: errores de validación (patrón)): Estado: validación (422) (VAL); Estado: sin conexión (OFF). Cada panel es un estado con su mensaje, acción de salida y navegación.</desc>
+<rect width="1280" height="936" fill="#FFFFFF"/>
+<text x="20" y="40" font-size="24" font-weight="700" fill="#1A1D21">PAN-051 — Error 422: errores de validación (patrón): estados</text>
+<text x="20" y="64" font-size="13" fill="#4B5563">Paneles móviles (375 px) del contenido principal; el escritorio cambia solo la disposición. Cabecera y navegación omitidas: ver los wireframes de pantalla.</text>
+<g id="PAN-051-estado-1" data-name="Estado: validación (422) (VAL)" transform="translate(20,96)">
+<rect x="0" y="0" width="375" height="738" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5" rx="12"/>
+<rect x="0" y="0" width="375" height="36" fill="#E0E4FF" rx="12"/>
+<text x="14" y="23" font-size="14" font-weight="700" fill="#1A1D21">Estado: validación (422) (VAL)</text>
+<g>
+<text x="16" y="70.76" font-size="18" font-weight="700" fill="#1A1D21" >Error 422: errores de validación (patrón)</text>
+<rect x="16" y="90" width="343" height="65" fill="#EBEEF3" rx="8" stroke="#1A1D21" stroke-width="2" />
+<rect x="16" y="90" width="6" height="65" fill="#1A1D21" />
+<rect x="30" y="98" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="110.02" font-size="11" font-weight="600" fill="#1A1D21" >ERROR</text>
+<text x="351" y="108.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=alert</text>
+<text x="30" y="135.48" font-size="14" font-weight="400" fill="#1A1D21" >Revisa 1 campos: patrón de formulario.</text>
+<rect x="310" y="82" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="91.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-16</text>
+<rect x="16" y="171" width="343" height="104" fill="#EBEEF3" rx="8" stroke="#1A1D21" stroke-width="2" />
+<rect x="16" y="171" width="6" height="104" fill="#1A1D21" />
+<rect x="30" y="179" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="191.02" font-size="11" font-weight="600" fill="#1A1D21" >ERROR</text>
+<text x="351" y="189.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=alert</text>
+<text x="30" y="216.48" font-size="14" font-weight="400" fill="#1A1D21" >Revisa 3 campos: Nombre, Horario y</text>
+<text x="30" y="236.08" font-size="14" font-weight="400" fill="#1A1D21" >Tiempo total. (role=alert; recibe el</text>
+<text x="30" y="255.68" font-size="14" font-weight="400" fill="#1A1D21" >foco)</text>
+<rect x="310" y="163" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="172.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-16</text>
+<text x="16" y="302.48" font-size="14" font-weight="700" fill="#1A1D21" >Resumen con enlaces a cada campo:</text>
+<text x="16" y="324.48" font-size="14" font-weight="700" fill="#1A1D21" >•</text>
+<text x="32" y="324.48" font-size="14" font-weight="400" fill="#1A1D21" >Nombre: Escribe un nombre (enlace al</text>
+<text x="32" y="344.08" font-size="14" font-weight="400" fill="#1A1D21" >campo)</text>
+<text x="16" y="367.48" font-size="14" font-weight="700" fill="#1A1D21" >•</text>
+<text x="32" y="367.48" font-size="14" font-weight="400" fill="#1A1D21" >Hora de fin: debe ser posterior al inicio</text>
+<text x="16" y="390.48" font-size="14" font-weight="700" fill="#1A1D21" >•</text>
+<text x="32" y="390.48" font-size="14" font-weight="400" fill="#1A1D21" >Tiempo total: faltan 1 h</text>
+<text x="16" y="425.48" font-size="14" font-weight="600" fill="#1A1D21" >Tiempo total (horas) *</text>
+<text x="302" y="425.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">tiempo_total</text>
+<rect x="16" y="436" width="343" height="44" fill="#FFFFFF" rx="8" stroke="#1A1D21" stroke-width="3" />
+<text x="28" y="460.48" font-size="14" font-weight="400" fill="#4B5563" >7</text>
+<rect x="310" y="414" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="423.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-02</text>
+<text x="16" y="493.84" font-size="12" font-weight="400" fill="#4B5563" >aria-invalid=true · aria-describedby=error del</text>
+<text x="16" y="510.64" font-size="12" font-weight="400" fill="#4B5563" >campo</text>
+<text x="16" y="535.66" font-size="13" font-weight="600" fill="#1A1D21" >Error: DESGLOSE_SUMA_INVALIDA: faltan 1 h</text>
+<text x="16" y="572.84" font-size="12" font-weight="400" fill="#4B5563" >El texto del error acompaña al borde (no solo</text>
+<text x="16" y="589.64" font-size="12" font-weight="400" fill="#4B5563" >color). Lo escrito se conserva. Códigos cubiertos:</text>
+<text x="16" y="606.44" font-size="12" font-weight="400" fill="#4B5563" >VALIDACION_FALLIDA, CONTRASENA_DEBIL,</text>
+<text x="16" y="623.24" font-size="12" font-weight="400" fill="#4B5563" >MAYORIA_EDAD_REQUERIDA, LIMITE_24H_DIA,</text>
+<text x="16" y="640.04" font-size="12" font-weight="400" fill="#4B5563" >CAPACIDAD_HORARIO_INSUFICIENTE,</text>
+<text x="16" y="656.84" font-size="12" font-weight="400" fill="#4B5563" >TIEMPO_MENOR_QUE_DIAS, DIAS_EXCEDEN_RANGO,</text>
+<text x="16" y="673.64" font-size="12" font-weight="400" fill="#4B5563" >FECHA_PASADA, DESGLOSE_SUMA_INVALIDA,</text>
+<text x="16" y="690.44" font-size="12" font-weight="400" fill="#4B5563" >DESGLOSE_SUBMETA_INVALIDA, ZONA_HORARIA_INVALIDA,</text>
+<text x="16" y="707.24" font-size="12" font-weight="400" fill="#4B5563" >NIVEL_ACCESO_REQUERIDO, ROL_INVALIDO.</text>
+</g>
+</g>
+<g id="PAN-051-estado-2" data-name="Estado: sin conexión (OFF)" transform="translate(435,96)">
+<rect x="0" y="0" width="375" height="738" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5" rx="12"/>
+<rect x="0" y="0" width="375" height="36" fill="#E0E4FF" rx="12"/>
+<text x="14" y="23" font-size="14" font-weight="700" fill="#1A1D21">Estado: sin conexión (OFF)</text>
+<g>
+<text x="16" y="70.76" font-size="18" font-weight="700" fill="#1A1D21" >Error 422: errores de validación (patrón)</text>
+<rect x="16" y="90" width="343" height="124" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" stroke-dasharray="6 3" />
+<rect x="16" y="90" width="6" height="124" fill="#4B5563" />
+<rect x="30" y="98" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="110.02" font-size="11" font-weight="600" fill="#1A1D21" >AVISO</text>
+<text x="351" y="108.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=status</text>
+<text x="30" y="135.48" font-size="14" font-weight="400" fill="#1A1D21" >Sin conexión. Algunos datos pueden estar</text>
+<text x="30" y="155.08" font-size="14" font-weight="400" fill="#1A1D21" >desactualizados. Las acciones que</text>
+<text x="30" y="174.68" font-size="14" font-weight="400" fill="#1A1D21" >escriben datos (enviar, guardar,</text>
+<text x="30" y="194.28" font-size="14" font-weight="400" fill="#1A1D21" >iniciar) exigen conexión.</text>
+<rect x="310" y="82" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="91.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-30</text>
+<rect x="16" y="230" width="343" height="104" fill="#EBEEF3" rx="8" stroke="#1A1D21" stroke-width="2" />
+<rect x="16" y="230" width="6" height="104" fill="#1A1D21" />
+<rect x="30" y="238" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="250.02" font-size="11" font-weight="600" fill="#1A1D21" >ERROR</text>
+<text x="351" y="248.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=alert</text>
+<text x="30" y="275.48" font-size="14" font-weight="400" fill="#1A1D21" >Revisa 3 campos: Nombre, Horario y</text>
+<text x="30" y="295.08" font-size="14" font-weight="400" fill="#1A1D21" >Tiempo total. (role=alert; recibe el</text>
+<text x="30" y="314.68" font-size="14" font-weight="400" fill="#1A1D21" >foco)</text>
+<rect x="310" y="222" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="231.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-16</text>
+<text x="16" y="361.48" font-size="14" font-weight="700" fill="#1A1D21" >Resumen con enlaces a cada campo:</text>
+<text x="16" y="383.48" font-size="14" font-weight="700" fill="#1A1D21" >•</text>
+<text x="32" y="383.48" font-size="14" font-weight="400" fill="#1A1D21" >Nombre: Escribe un nombre (enlace al</text>
+<text x="32" y="403.08" font-size="14" font-weight="400" fill="#1A1D21" >campo)</text>
+<text x="16" y="426.48" font-size="14" font-weight="700" fill="#1A1D21" >•</text>
+<text x="32" y="426.48" font-size="14" font-weight="400" fill="#1A1D21" >Hora de fin: debe ser posterior al inicio</text>
+<text x="16" y="449.48" font-size="14" font-weight="700" fill="#1A1D21" >•</text>
+<text x="32" y="449.48" font-size="14" font-weight="400" fill="#1A1D21" >Tiempo total: faltan 1 h</text>
+<rect x="16" y="473" width="122" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="77" y="497.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Reintentar</text>
+<text x="16" y="529.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-054</text>
+</g>
+</g>
+<text x="20" y="900" font-size="11" fill="#4B5563">Componentes: COMP-02, COMP-16, COMP-30 · Navegación: PAN-054</text>
+<text x="20" y="918" font-size="11" fill="#4B5563">Wireframe de baja fidelidad (v0.1, 2026-11-02, disenador-ui-ux). Sin color de marca: gris con acento indigo.</text>
+</svg>

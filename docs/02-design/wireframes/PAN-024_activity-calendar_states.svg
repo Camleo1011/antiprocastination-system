@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1569" viewBox="0 0 1280 1569" role="img" aria-labelledby="t d" data-pan="PAN-024" data-viewport="estados" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-024 Calendario de actividad: detalle y tabla — wireframe estados</title>
+<desc id="d">Wireframe de baja fidelidad de los estados de PAN-024 (Calendario de actividad: detalle y tabla): Estado: cargando (CAR); Estado: vacío (VAC); Estado: error recuperable (ERR); Estado: sin permiso (403/404) (PERM); Estado: 18+ pendiente (18+); Estado: sin conexión (OFF). Cada panel es un estado con su mensaje, acción de salida y navegación.</desc>
+<rect width="1280" height="1569" fill="#FFFFFF"/>
+<text x="20" y="40" font-size="24" font-weight="700" fill="#1A1D21">PAN-024 — Calendario de actividad: detalle y tabla: estados</text>
+<text x="20" y="64" font-size="13" fill="#4B5563">Paneles móviles (375 px) del contenido principal; el escritorio cambia solo la disposición. Cabecera y navegación omitidas: ver los wireframes de pantalla.</text>
+<g id="PAN-024-estado-1" data-name="Estado: cargando (CAR)" transform="translate(20,96)">
+<rect x="0" y="0" width="375" height="803" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5" rx="12"/>
+<rect x="0" y="0" width="375" height="36" fill="#E0E4FF" rx="12"/>
+<text x="14" y="23" font-size="14" font-weight="700" fill="#1A1D21">Estado: cargando (CAR)</text>
+<g>
+<text x="16" y="70.76" font-size="18" font-weight="700" fill="#1A1D21" >Calendario de actividad: detalle y tabla</text>
+<rect x="16" y="90" width="343" height="18" fill="#EBEEF3" rx="4" />
+<rect x="16" y="116" width="274.4" height="18" fill="#EBEEF3" rx="4" />
+<rect x="16" y="150" width="343" height="18" fill="#EBEEF3" rx="4" />
+<rect x="16" y="176" width="274.4" height="18" fill="#EBEEF3" rx="4" />
+<rect x="16" y="202" width="308.7" height="96" fill="#EBEEF3" rx="8" />
+<rect x="16" y="314" width="343" height="18" fill="#EBEEF3" rx="4" />
+<rect x="16" y="340" width="274.4" height="18" fill="#EBEEF3" rx="4" />
+<text x="16" y="394.76" font-size="18" font-weight="600" fill="#1A1D21" >Días activos (últimos 12 meses)</text>
+<rect x="16" y="418" width="343" height="18" fill="#EBEEF3" rx="4" />
+<rect x="16" y="444" width="274.4" height="18" fill="#EBEEF3" rx="4" />
+<rect x="16" y="470" width="308.7" height="219" fill="#EBEEF3" rx="8" />
+<rect x="16" y="705" width="343" height="18" fill="#EBEEF3" rx="4" />
+<rect x="16" y="731" width="274.4" height="18" fill="#EBEEF3" rx="4" />
+<rect x="16" y="757" width="308.7" height="22" fill="#EBEEF3" rx="8" />
+</g>
+</g>
+<g id="PAN-024-estado-2" data-name="Estado: vacío (VAC)" transform="translate(435,96)">
+<rect x="0" y="0" width="375" height="803" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5" rx="12"/>
+<rect x="0" y="0" width="375" height="36" fill="#E0E4FF" rx="12"/>
+<text x="14" y="23" font-size="14" font-weight="700" fill="#1A1D21">Estado: vacío (VAC)</text>
+<g>
+<text x="16" y="70.76" font-size="18" font-weight="700" fill="#1A1D21" >Calendario de actividad: detalle y tabla</text>
+<rect x="155.5" y="90" width="64" height="64" fill="#EBEEF3" rx="32" stroke="#8D97A8" stroke-width="1" stroke-dasharray="4 3" />
+<text x="187.5" y="119.84" font-size="12" font-weight="400" fill="#4B5563" text-anchor="middle" >Ilus.</text>
+<text x="187.5" y="182.76" font-size="18" font-weight="700" fill="#1A1D21" text-anchor="middle" >Aún no tienes días activos</text>
+<text x="187.5" y="195.48" font-size="14" font-weight="400" fill="#4B5563" text-anchor="middle" >Un día es activo cuando inicias una</text>
+<text x="187.5" y="215.48" font-size="14" font-weight="400" fill="#4B5563" text-anchor="middle" >submeta tú o envías una evidencia. El</text>
+<text x="187.5" y="235.48" font-size="14" font-weight="400" fill="#4B5563" text-anchor="middle" >inicio automático y los cierres del</text>
+<text x="187.5" y="255.48" font-size="14" font-weight="400" fill="#4B5563" text-anchor="middle" >sistema no cuentan.</text>
+<rect x="16" y="268" width="343" height="44" fill="#4338CA" rx="8" />
+<text x="187.5" y="292.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Ver mis metas</text>
+<text x="147.5" y="325.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-008</text>
+<rect x="310" y="76" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="85.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-22</text>
+</g>
+</g>
+<g id="PAN-024-estado-3" data-name="Estado: error recuperable (ERR)" transform="translate(850,96)">
+<rect x="0" y="0" width="375" height="803" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5" rx="12"/>
+<rect x="0" y="0" width="375" height="36" fill="#E0E4FF" rx="12"/>
+<text x="14" y="23" font-size="14" font-weight="700" fill="#1A1D21">Estado: error recuperable (ERR)</text>
+<g>
+<text x="16" y="70.76" font-size="18" font-weight="700" fill="#1A1D21" >Calendario de actividad: detalle y tabla</text>
+<rect x="16" y="90" width="343" height="104" fill="#EBEEF3" rx="8" stroke="#1A1D21" stroke-width="2" />
+<rect x="16" y="90" width="6" height="104" fill="#1A1D21" />
+<rect x="30" y="98" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="110.02" font-size="11" font-weight="600" fill="#1A1D21" >ERROR</text>
+<text x="351" y="108.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=alert</text>
+<text x="30" y="135.48" font-size="14" font-weight="400" fill="#1A1D21" >No pudimos cargar esta pantalla (error</text>
+<text x="30" y="155.08" font-size="14" font-weight="400" fill="#1A1D21" >de red o del servidor). Tus datos no se</text>
+<text x="30" y="174.68" font-size="14" font-weight="400" fill="#1A1D21" >perdieron.</text>
+<rect x="310" y="82" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="91.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-16</text>
+<rect x="16" y="210" width="343" height="44" fill="#4338CA" rx="8" />
+<text x="187.5" y="234.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Reintentar</text>
+<text x="34" y="293.48" font-size="14" font-weight="600" fill="#4338CA" >Comprobar estado</text>
+<line x1="34" y1="300" x2="170" y2="300" stroke="#4338CA"/>
+<text x="34" y="313.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-053</text>
+</g>
+</g>
+<g id="PAN-024-estado-4" data-name="Estado: sin permiso (403/404) (PERM)" transform="translate(20,931)">
+<rect x="0" y="0" width="375" height="536" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5" rx="12"/>
+<rect x="0" y="0" width="375" height="36" fill="#E0E4FF" rx="12"/>
+<text x="14" y="23" font-size="14" font-weight="700" fill="#1A1D21">Estado: sin permiso (403/404) (PERM)</text>
+<g>
+<text x="16" y="70.76" font-size="18" font-weight="700" fill="#1A1D21" >Calendario de actividad: detalle y tabla</text>
+<rect x="16" y="90" width="343" height="104" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" stroke-dasharray="6 3" />
+<rect x="16" y="90" width="6" height="104" fill="#4B5563" />
+<rect x="30" y="98" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="110.02" font-size="11" font-weight="600" fill="#1A1D21" >AVISO</text>
+<text x="351" y="108.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=alert</text>
+<text x="30" y="135.48" font-size="14" font-weight="400" fill="#1A1D21" >No tienes permiso para esta sección. Un</text>
+<text x="30" y="155.08" font-size="14" font-weight="400" fill="#1A1D21" >recurso inexistente o ajeno muestra el</text>
+<text x="30" y="174.68" font-size="14" font-weight="400" fill="#1A1D21" >mismo mensaje (404).</text>
+<rect x="310" y="82" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="91.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-16</text>
+<rect x="16" y="210" width="343" height="44" fill="#4338CA" rx="8" />
+<text x="187.5" y="234.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Ir a mi inicio</text>
+<text x="16" y="266.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-048 / PAN-049</text>
+</g>
+</g>
+<g id="PAN-024-estado-5" data-name="Estado: 18+ pendiente (18+)" transform="translate(435,931)">
+<rect x="0" y="0" width="375" height="536" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5" rx="12"/>
+<rect x="0" y="0" width="375" height="36" fill="#E0E4FF" rx="12"/>
+<text x="14" y="23" font-size="14" font-weight="700" fill="#1A1D21">Estado: 18+ pendiente (18+)</text>
+<g>
+<text x="16" y="70.76" font-size="18" font-weight="700" fill="#1A1D21" >Calendario de actividad: detalle y tabla</text>
+<rect x="16" y="90" width="343" height="124" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" stroke-dasharray="6 3" />
+<rect x="16" y="90" width="6" height="124" fill="#4B5563" />
+<rect x="30" y="98" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="110.02" font-size="11" font-weight="600" fill="#1A1D21" >AVISO</text>
+<text x="351" y="108.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=alert</text>
+<text x="30" y="135.48" font-size="14" font-weight="400" fill="#1A1D21" >Antes de usar FocusStrike debes declarar</text>
+<text x="30" y="155.08" font-size="14" font-weight="400" fill="#1A1D21" >que eres mayor de 18 años (403</text>
+<text x="30" y="174.68" font-size="14" font-weight="400" fill="#1A1D21" >MAYORIA_EDAD_REQUERIDA). Se redirige a</text>
+<text x="30" y="194.28" font-size="14" font-weight="400" fill="#1A1D21" >la declaración.</text>
+<rect x="310" y="82" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="91.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-13</text>
+<rect x="16" y="230" width="343" height="44" fill="#4338CA" rx="8" />
+<text x="187.5" y="254.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Ir a declarar mayoría de edad</text>
+<text x="16" y="286.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-005</text>
+</g>
+</g>
+<g id="PAN-024-estado-6" data-name="Estado: sin conexión (OFF)" transform="translate(850,931)">
+<rect x="0" y="0" width="375" height="536" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5" rx="12"/>
+<rect x="0" y="0" width="375" height="36" fill="#E0E4FF" rx="12"/>
+<text x="14" y="23" font-size="14" font-weight="700" fill="#1A1D21">Estado: sin conexión (OFF)</text>
+<g>
+<text x="16" y="70.76" font-size="18" font-weight="700" fill="#1A1D21" >Calendario de actividad: detalle y tabla</text>
+<rect x="16" y="90" width="343" height="124" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" stroke-dasharray="6 3" />
+<rect x="16" y="90" width="6" height="124" fill="#4B5563" />
+<rect x="30" y="98" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="110.02" font-size="11" font-weight="600" fill="#1A1D21" >AVISO</text>
+<text x="351" y="108.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=status</text>
+<text x="30" y="135.48" font-size="14" font-weight="400" fill="#1A1D21" >Sin conexión. Algunos datos pueden estar</text>
+<text x="30" y="155.08" font-size="14" font-weight="400" fill="#1A1D21" >desactualizados. Las acciones que</text>
+<text x="30" y="174.68" font-size="14" font-weight="400" fill="#1A1D21" >escriben datos (enviar, guardar,</text>
+<text x="30" y="194.28" font-size="14" font-weight="400" fill="#1A1D21" >iniciar) exigen conexión.</text>
+<rect x="310" y="82" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="91.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-30</text>
+<rect x="16" y="230" width="343" height="44" fill="#EBEEF3" rx="8" stroke="#8D97A8" stroke-width="1" />
+<rect x="19" y="233" width="165.5" height="38" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="101.75" y="254.48" font-size="14" font-weight="600" fill="#1A1D21" text-anchor="middle" >Calendario</text>
+<text x="273.25" y="254.48" font-size="14" font-weight="400" fill="#1A1D21" text-anchor="middle" >Tabla</text>
+<rect x="310" y="216" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="225.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-03</text>
+<text x="16" y="299.02" font-size="11" font-weight="400" fill="#4B5563" >nov</text>
+<text x="64" y="299.02" font-size="11" font-weight="400" fill="#4B5563" >dic</text>
+<text x="112" y="299.02" font-size="11" font-weight="400" fill="#4B5563" >ene</text>
+<text x="160" y="299.02" font-size="11" font-weight="400" fill="#4B5563" >feb</text>
+<text x="208" y="299.02" font-size="11" font-weight="400" fill="#4B5563" >mar</text>
+<text x="256" y="299.02" font-size="11" font-weight="400" fill="#4B5563" >abr</text>
+<text x="304" y="299.02" font-size="11" font-weight="400" fill="#4B5563" >may</text>
+<rect x="16" y="308" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="16" y="320" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="16" y="332" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="16" y="344" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="16" y="356" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="16" y="368" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="16" y="380" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="28" y="308" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="28" y="320" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="28" y="332" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="28" y="344" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="28" y="356" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="28" y="368" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="28" y="380" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="40" y="308" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="40" y="320" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="40" y="332" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="40" y="344" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="40" y="356" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="40" y="368" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="40" y="380" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="52" y="308" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="52" y="320" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="52" y="332" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="52" y="344" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="52" y="356" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="52" y="368" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="52" y="380" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="64" y="308" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="64" y="320" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="64" y="332" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="64" y="344" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="64" y="356" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="64" y="368" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="64" y="380" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="76" y="308" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="76" y="320" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="76" y="332" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="76" y="344" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="76" y="356" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="76" y="368" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="76" y="380" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="88" y="308" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="88" y="320" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="88" y="332" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="88" y="344" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="88" y="356" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="88" y="368" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="88" y="380" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="100" y="308" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="100" y="320" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="100" y="332" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="100" y="344" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="100" y="356" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="100" y="368" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="100" y="380" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="112" y="308" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="112" y="320" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="112" y="332" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="112" y="344" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="112" y="356" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="112" y="368" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="112" y="380" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="124" y="308" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="124" y="320" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="124" y="332" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="124" y="344" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="124" y="356" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="124" y="368" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="124" y="380" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="136" y="308" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="136" y="320" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="136" y="332" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="136" y="344" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="136" y="356" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="136" y="368" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="136" y="380" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="148" y="308" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="148" y="320" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="148" y="332" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="148" y="344" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="148" y="356" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="148" y="368" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="148" y="380" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="160" y="308" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="160" y="320" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="160" y="332" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="160" y="344" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="160" y="356" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="160" y="368" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="160" y="380" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="172" y="308" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="172" y="320" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="172" y="332" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="172" y="344" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="172" y="356" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="172" y="368" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="172" y="380" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="184" y="308" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="184" y="320" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="184" y="332" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="184" y="344" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="184" y="356" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="184" y="368" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="184" y="380" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="196" y="308" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="196" y="320" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="196" y="332" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="196" y="344" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="196" y="356" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="196" y="368" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="196" y="380" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="208" y="308" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="208" y="320" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="208" y="332" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="208" y="344" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="208" y="356" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="208" y="368" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="208" y="380" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="220" y="308" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="220" y="320" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="220" y="332" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="220" y="344" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="220" y="356" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="220" y="368" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="220" y="380" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="232" y="308" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="232" y="320" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="232" y="332" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="232" y="344" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="232" y="356" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="232" y="368" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="232" y="380" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="244" y="308" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="244" y="320" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="244" y="332" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="244" y="344" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="244" y="356" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="244" y="368" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="244" y="380" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="256" y="308" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="256" y="320" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="256" y="332" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="256" y="344" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="256" y="356" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="256" y="368" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="256" y="380" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="268" y="308" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="268" y="320" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="268" y="332" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="268" y="344" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="268" y="356" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="268" y="368" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="268" y="380" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="280" y="308" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="280" y="320" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="280" y="332" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="280" y="344" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="280" y="356" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="280" y="368" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="280" y="380" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="292" y="308" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="292" y="320" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="292" y="332" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="292" y="344" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="292" y="356" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="292" y="368" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="292" y="380" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="304" y="308" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="304" y="320" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="304" y="332" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="304" y="344" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="304" y="356" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="304" y="368" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="304" y="380" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="316" y="308" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="316" y="320" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="316" y="332" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="316" y="344" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="316" y="356" width="10" height="10" fill="#4338CA" rx="2" />
+<rect x="316" y="368" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="316" y="380" width="10" height="10" fill="#EBEEF3" rx="2" />
+<rect x="16" y="400" width="12" height="12" fill="#4338CA" rx="2" />
+<text x="34" y="408.84" font-size="12" font-weight="400" fill="#1A1D21" >Activo</text>
+<rect x="96" y="400" width="12" height="12" fill="#EBEEF3" rx="2" stroke="#8D97A8" stroke-width="1" />
+<text x="114" y="408.84" font-size="12" font-weight="400" fill="#1A1D21" >Sin actividad</text>
+<text x="206" y="408.02" font-size="11" font-weight="400" fill="#4B5563" >Un solo tono + texto en cada celda (BR-031)</text>
+<rect x="310" y="272" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="281.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-08</text>
+<text x="16" y="429.84" font-size="12" font-weight="400" fill="#4B5563" >Celda enfocada: «27/10/2026, activo, 3 submetas»</text>
+<rect x="16" y="454" width="122" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="77" y="478.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Reintentar</text>
+<text x="16" y="510.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-054</text>
+</g>
+</g>
+<text x="20" y="1533" font-size="11" fill="#4B5563">Componentes: COMP-03, COMP-08, COMP-13, COMP-16, COMP-22, COMP-30 · Navegación: PAN-005, PAN-008, PAN-048, PAN-049, PAN-053, PAN-054</text>
+<text x="20" y="1551" font-size="11" fill="#4B5563">Wireframe de baja fidelidad (v0.1, 2026-11-02, disenador-ui-ux). Sin color de marca: gris con acento indigo.</text>
+</svg>

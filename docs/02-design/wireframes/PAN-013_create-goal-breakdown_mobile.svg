@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="1778" viewBox="0 0 375 1778" role="img" aria-labelledby="t d" data-pan="PAN-013" data-viewport="movil" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-013 Crear meta: tipo de desglose — wireframe movil</title>
+<desc id="d">Wireframe de baja fidelidad de PAN-013 (Crear meta: tipo de desglose), móvil 375 px. Ruta /metas/nueva/desglose, rol cliente. CU CU-005, CU-006, CU-032. Estructura, orden de foco numerado (8 elementos), regiones ARIA (banner, main, navigation), componentes COMP-03, COMP-21 y navegación hacia otras pantallas. Estados: IA-OFF VAL OFF PERM 18+.</desc>
+<rect width="375" height="1778" fill="#FFFFFF"/>
+<g id="pantalla" data-name="Pantalla PAN-013 movil">
+<rect x="0" y="0" width="375" height="812" fill="#F5F7FA" stroke="#8D97A8" stroke-width="1" />
+<rect x="0" y="0" width="375" height="24" fill="#E0E4FF" />
+<text x="10" y="14.02" font-size="11" font-weight="600" fill="#1A1D21" >Saltar al contenido principal (visible al recibir el foco)</text>
+<g class="foco" data-name="foco 1"><circle cx="359" cy="12" r="9" fill="#4338CA"/><text x="359" y="16" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text></g>
+<g id="header" data-name="Cabecera (banner)">
+<rect x="0" y="24" width="375" height="56" fill="#FFFFFF" />
+<line x1="0" y1="80" x2="375" y2="80" stroke="#D7DDE8" stroke-width="1"/>
+<text x="16" y="55.76" font-size="18" font-weight="700" fill="#4338CA" >FocusStrike</text>
+<rect x="254" y="30" width="105" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="306.5" y="54.48" font-size="14" font-weight="600" fill="#1A1D21" text-anchor="middle" >Usuario ▾</text>
+<g class="foco" data-name="foco 2"><circle cx="256" cy="32" r="9" fill="#4338CA"/><text x="256" y="36" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text></g>
+<rect x="310" y="20" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="29.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-21</text>
+<rect x="0" y="24" width="375" height="56" fill="none" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="110" y="36.2" font-size="10" font-weight="600" fill="#4338CA" text-anchor="middle" >‹banner›</text>
+</g>
+<g id="main" data-name="Contenido principal (main)">
+<text x="16" y="123.68" font-size="24" font-weight="700" fill="#1A1D21" >Crear meta: tipo de</text>
+<text x="16" y="153.68" font-size="24" font-weight="700" fill="#1A1D21" >desglose</text>
+<text x="16" y="193.12" font-size="16" font-weight="700" fill="#1A1D21" >Paso 4 de 6: Desglose</text>
+<rect x="16" y="208" width="53.8333" height="8" fill="#4338CA" rx="4" />
+<rect x="73.8333" y="208" width="53.8333" height="8" fill="#4338CA" rx="4" />
+<rect x="131.667" y="208" width="53.8333" height="8" fill="#4338CA" rx="4" />
+<rect x="189.5" y="208" width="53.8333" height="8" fill="#4338CA" rx="4" />
+<rect x="247.333" y="208" width="53.8333" height="8" fill="#EBEEF3" rx="4" />
+<rect x="305.167" y="208" width="53.8333" height="8" fill="#EBEEF3" rx="4" />
+<rect x="310" y="166" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="175.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-21</text>
+<text x="16" y="251.48" font-size="14" font-weight="400" fill="#4B5563" >4 días · 8 h</text>
+<rect x="16" y="275" width="343" height="156" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="30" y="300.12" font-size="16" font-weight="700" fill="#1A1D21" >Desglose por IA</text>
+<text x="30" y="324.48" font-size="14" font-weight="400" fill="#1A1D21" >Rápido. Usa un servicio externo.</text>
+<text x="30" y="345.48" font-size="14" font-weight="400" fill="#1A1D21" >Puede tardar hasta 2 minutos.</text>
+<rect x="30" y="361" width="120" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="90" y="385.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Elegir IA</text>
+<g class="foco" data-name="foco 3"><circle cx="32" cy="363" r="9" fill="#4338CA"/><text x="32" y="367" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text></g>
+<text x="30" y="417.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-028 / PAN-015</text>
+<rect x="302" y="269" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="306" y="278.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-03</text>
+<g class="foco" data-name="foco 4"><circle cx="18" cy="277" r="9" fill="#4338CA"/><text x="18" y="281" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text></g>
+<rect x="16" y="447" width="343" height="176" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="30" y="472.12" font-size="16" font-weight="700" fill="#1A1D21" >Desglose manual</text>
+<text x="30" y="496.48" font-size="14" font-weight="400" fill="#1A1D21" >Tú defines nombre, hora y duración de</text>
+<text x="30" y="516.08" font-size="14" font-weight="400" fill="#1A1D21" >cada submeta.</text>
+<text x="30" y="537.48" font-size="14" font-weight="400" fill="#1A1D21" >No usa IA.</text>
+<rect x="30" y="553" width="147" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="103.5" y="577.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Elegir manual</text>
+<g class="foco" data-name="foco 5"><circle cx="32" cy="555" r="9" fill="#4338CA"/><text x="32" y="559" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text></g>
+<text x="30" y="609.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-014</text>
+<rect x="302" y="441" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="306" y="450.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-03</text>
+<g class="foco" data-name="foco 6"><circle cx="18" cy="449" r="9" fill="#4338CA"/><text x="18" y="453" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text></g>
+<rect x="16" y="639" width="343" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="187.5" y="663.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Atrás</text>
+<g class="foco" data-name="foco 7"><circle cx="18" cy="641" r="9" fill="#4338CA"/><text x="18" y="645" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text></g>
+<text x="16" y="695.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-012</text>
+<rect x="8" y="92" width="359" height="623" fill="none" rx="4" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="12" y="87.2" font-size="10" font-weight="600" fill="#4338CA" >‹main›</text>
+</g>
+<g id="nav" data-name="Navegación principal">
+<rect x="0" y="748" width="375" height="64" fill="#FFFFFF" />
+<line x1="0" y1="748" x2="375" y2="748" stroke="#8D97A8" stroke-width="1"/>
+<rect x="29.5" y="758" width="16" height="16" fill="#EBEEF3" rx="3" stroke="#8D97A8" stroke-width="1" />
+<text x="37.5" y="789.02" font-size="11" font-weight="400" fill="#1A1D21" text-anchor="middle" >Inicio</text>
+<rect x="104.5" y="758" width="16" height="16" fill="#EBEEF3" rx="3" stroke="#8D97A8" stroke-width="1" />
+<text x="112.5" y="789.02" font-size="11" font-weight="400" fill="#1A1D21" text-anchor="middle" >Agenda</text>
+<rect x="154" y="752" width="67" height="56" fill="#E0E4FF" rx="8" stroke="#4338CA" stroke-width="2" />
+<rect x="179.5" y="758" width="16" height="16" fill="#EBEEF3" rx="3" stroke="#8D97A8" stroke-width="1" />
+<text x="187.5" y="789.02" font-size="11" font-weight="700" fill="#1A1D21" text-anchor="middle" >Metas</text>
+<rect x="254.5" y="758" width="16" height="16" fill="#EBEEF3" rx="3" stroke="#8D97A8" stroke-width="1" />
+<text x="262.5" y="789.02" font-size="11" font-weight="400" fill="#1A1D21" text-anchor="middle" >Ranking</text>
+<rect x="329.5" y="758" width="16" height="16" fill="#EBEEF3" rx="3" stroke="#8D97A8" stroke-width="1" />
+<text x="337.5" y="789.02" font-size="11" font-weight="400" fill="#1A1D21" text-anchor="middle" >Perfil</text>
+<g class="foco" data-name="foco 8"><circle cx="10" cy="756" r="9" fill="#4338CA"/><text x="10" y="760" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">8</text></g>
+<text x="187.5" y="744.2" font-size="10" font-weight="600" fill="#4338CA" text-anchor="middle" >‹navigation: Principal›</text>
+<rect x="320" y="744" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="324" y="753.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-21</text>
+</g>
+</g>
+<rect x="0" y="836" width="375" height="942" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1" />
+<text x="16" y="857.48" font-size="14" font-weight="700" fill="#1A1D21" >Anotaciones — PAN-013 (móvil 375 px)</text>
+<text x="16" y="883.84" font-size="12" font-weight="700" fill="#4338CA" >Ficha</text>
+<text x="16" y="901.84" font-size="12" font-weight="400" fill="#1A1D21" >PAN-013 · Crear meta: tipo de desglose</text>
+<text x="16" y="918.84" font-size="12" font-weight="400" fill="#1A1D21" >Ruta: /metas/nueva/desglose · Rol: cliente</text>
+<text x="16" y="935.84" font-size="12" font-weight="400" fill="#1A1D21" >CU: CU-005, CU-006, CU-032</text>
+<text x="16" y="952.84" font-size="12" font-weight="400" fill="#1A1D21" >Layout: APP</text>
+<text x="16" y="989.84" font-size="12" font-weight="700" fill="#4338CA" >Orden de foco (Tab)</text>
+<text x="16" y="1007.84" font-size="12" font-weight="400" fill="#1A1D21" >1  Saltar al contenido</text>
+<text x="16" y="1024.84" font-size="12" font-weight="400" fill="#1A1D21" >2  Menú de usuario (Cerrar sesión, Pomodoro,</text>
+<text x="16" y="1040.8" font-size="12" font-weight="400" fill="#1A1D21" >Preferencias)</text>
+<text x="16" y="1057.84" font-size="12" font-weight="400" fill="#1A1D21" >3  Elegir IA</text>
+<text x="16" y="1074.84" font-size="12" font-weight="400" fill="#1A1D21" >4  Desglose por IA</text>
+<text x="16" y="1091.84" font-size="12" font-weight="400" fill="#1A1D21" >5  Elegir manual</text>
+<text x="16" y="1108.84" font-size="12" font-weight="400" fill="#1A1D21" >6  Desglose manual</text>
+<text x="16" y="1125.84" font-size="12" font-weight="400" fill="#1A1D21" >7  Atrás</text>
+<text x="16" y="1142.84" font-size="12" font-weight="400" fill="#1A1D21" >8  Navegación principal (barra inferior de 5</text>
+<text x="16" y="1158.8" font-size="12" font-weight="400" fill="#1A1D21" >destinos)</text>
+<text x="16" y="1199.84" font-size="12" font-weight="700" fill="#4338CA" >Regiones / landmarks ARIA</text>
+<text x="16" y="1217.84" font-size="12" font-weight="400" fill="#1A1D21" >banner</text>
+<text x="16" y="1234.84" font-size="12" font-weight="400" fill="#1A1D21" >main</text>
+<text x="16" y="1251.84" font-size="12" font-weight="400" fill="#1A1D21" >navigation</text>
+<text x="16" y="1287.84" font-size="12" font-weight="700" fill="#4338CA" >Componentes</text>
+<text x="16" y="1305.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-03 Controles de selección</text>
+<text x="16" y="1322.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-21 Navegación</text>
+<text x="16" y="1357.84" font-size="12" font-weight="700" fill="#4338CA" >Endpoints (OpenAPI)</text>
+<text x="16" y="1375.84" font-size="12" font-weight="400" fill="#1A1D21" >EP-014</text>
+<text x="16" y="1409.84" font-size="12" font-weight="700" fill="#4338CA" >Navegación (acción → destino)</text>
+<text x="16" y="1427.84" font-size="12" font-weight="400" fill="#1A1D21" >Elegir IA → PAN-028 Aviso de consentimiento de IA</text>
+<text x="16" y="1444.84" font-size="12" font-weight="400" fill="#1A1D21" >Elegir IA → PAN-015 Crear meta: resumen y guardar</text>
+<text x="16" y="1461.84" font-size="12" font-weight="400" fill="#1A1D21" >Elegir manual → PAN-014 Desglose manual de submetas</text>
+<text x="16" y="1478.84" font-size="12" font-weight="400" fill="#1A1D21" >Atrás → PAN-012 Crear meta: recomendación de IA</text>
+<text x="16" y="1494.8" font-size="12" font-weight="400" fill="#1A1D21" >(más de 12 h p</text>
+<text x="16" y="1531.84" font-size="12" font-weight="700" fill="#4338CA" >Estados diseñados</text>
+<text x="16" y="1549.84" font-size="12" font-weight="400" fill="#1A1D21" >IA-OFF: Sin consentimiento de IA</text>
+<text x="16" y="1566.84" font-size="12" font-weight="400" fill="#1A1D21" >VAL: Validación (422)</text>
+<text x="16" y="1583.84" font-size="12" font-weight="400" fill="#1A1D21" >OFF: Sin conexión</text>
+<text x="16" y="1600.84" font-size="12" font-weight="400" fill="#1A1D21" >PERM: Sin permiso (403/404)</text>
+<text x="16" y="1617.84" font-size="12" font-weight="400" fill="#1A1D21" >18+: 18+ pendiente</text>
+<text x="16" y="1634.84" font-size="12" font-weight="400" fill="#1A1D21" >Ver PAN-013_crear-meta-desglose_estados.svg</text>
+<text x="16" y="1673.84" font-size="12" font-weight="700" fill="#4338CA" >Notas de diseño</text>
+<text x="16" y="1691.84" font-size="12" font-weight="400" fill="#1A1D21" >Una meta de 1 día salta este paso (RF-META-031).</text>
+<text x="16" y="1728.2" font-size="10" font-weight="400" fill="#4B5563" >Leyenda: círculo índigo = orden de foco · recuadro punteado =</text>
+<text x="16" y="1742.2" font-size="10" font-weight="400" fill="#4B5563" >landmark ARIA · etiqueta gris = componente · → PAN =</text>
+<text x="16" y="1756.2" font-size="10" font-weight="400" fill="#4B5563" >navegación</text>
+</svg>

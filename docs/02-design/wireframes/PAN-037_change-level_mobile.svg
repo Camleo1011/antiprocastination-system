@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="1534" viewBox="0 0 375 1534" role="img" aria-labelledby="t d" data-pan="PAN-037" data-viewport="movil" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-037 Cambiar nivel de acceso — wireframe movil</title>
+<desc id="d">Wireframe de baja fidelidad de PAN-037 (Cambiar nivel de acceso), móvil 375 px. Ruta (modal), rol super. CU CU-019. Estructura, orden de foco numerado (3 elementos), regiones ARIA (dialog), componentes COMP-03 y navegación hacia otras pantallas. Estados: CAR VAL CONF ERR OFF OK PERM.</desc>
+<rect width="375" height="1534" fill="#FFFFFF"/>
+<g id="pantalla" data-name="Pantalla PAN-037 movil">
+<rect x="0" y="0" width="375" height="812" fill="#D7DDE8" stroke="#8D97A8" stroke-width="1" />
+<rect x="0" y="0" width="375" height="80" fill="#FFFFFF" opacity="0.5"/>
+<rect x="24" y="110" width="225" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="180" width="225" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="250" width="225" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="320" width="225" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="390" width="225" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="460" width="225" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<text x="187.5" y="37.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="middle" >(página de fondo inerte: aria-hidden / inert)</text>
+<g id="dialog" data-name="Diálogo (role=dialog, aria-modal=true)">
+<rect x="0" y="350" width="375" height="462" fill="#FFFFFF" rx="16" stroke="#1A1D21" stroke-width="2" />
+<rect x="167.5" y="358" width="40" height="4" fill="#8D97A8" rx="2" />
+<text x="20" y="388.4" font-size="20" font-weight="600" fill="#1A1D21" >Cambiar nivel de acceso</text>
+<text x="20" y="424.48" font-size="14" font-weight="600" fill="#1A1D21" >Nivel de acceso *</text>
+<text x="298" y="424.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">nivel_acceso</text>
+<rect x="20" y="435" width="335" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="343" y="459.48" font-size="14" font-weight="400" fill="#1A1D21" text-anchor="end" >▾</text>
+<text x="32" y="459.48" font-size="14" font-weight="400" fill="#4B5563" >moderador</text>
+<g class="foco" data-name="foco 1"><circle cx="22" cy="437" r="9" fill="#4338CA"/><text x="22" y="441" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text></g>
+<rect x="306" y="413" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="310" y="422.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-03</text>
+<text x="20" y="506.48" font-size="14" font-weight="700" fill="#1A1D21" >Permisos por nivel (BR-021)</text>
+<text x="20" y="528.48" font-size="14" font-weight="700" fill="#1A1D21" >•</text>
+<text x="36" y="528.48" font-size="14" font-weight="400" fill="#1A1D21" >Soporte: lectura de cuentas, evidencias</text>
+<text x="36" y="548.08" font-size="14" font-weight="400" fill="#1A1D21" >y ranking.</text>
+<text x="20" y="571.48" font-size="14" font-weight="700" fill="#1A1D21" >•</text>
+<text x="36" y="571.48" font-size="14" font-weight="400" fill="#1A1D21" >Moderador: + crear/editar/bloquear</text>
+<text x="36" y="591.08" font-size="14" font-weight="400" fill="#1A1D21" >clientes, métricas y Error persistente.</text>
+<text x="20" y="614.48" font-size="14" font-weight="700" fill="#1A1D21" >•</text>
+<text x="36" y="614.48" font-size="14" font-weight="400" fill="#1A1D21" >Super: + administradores, rol, nivel,</text>
+<text x="36" y="634.08" font-size="14" font-weight="400" fill="#1A1D21" >eliminar y métricas del LLM.</text>
+<rect x="20" y="658" width="335" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="187.5" y="682.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Cancelar</text>
+<g class="foco" data-name="foco 2"><circle cx="22" cy="660" r="9" fill="#4338CA"/><text x="22" y="664" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text></g>
+<text x="20" y="714.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-032</text>
+<rect x="20" y="724" width="335" height="44" fill="#4338CA" rx="8" />
+<text x="187.5" y="748.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Guardar nivel</text>
+<g class="foco" data-name="foco 3"><circle cx="22" cy="726" r="9" fill="#4338CA"/><text x="22" y="730" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text></g>
+<text x="20" y="780.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-032</text>
+<text x="8" y="342.2" font-size="10" font-weight="600" fill="#4338CA" >‹dialog aria-modal, aria-labelledby›</text>
+<text x="8" y="826.2" font-size="10" font-weight="400" fill="#4B5563" >Foco atrapado · Escape cierra · el foco vuelve al elemento que lo abrió</text>
+</g>
+</g>
+<rect x="0" y="836" width="375" height="698" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1" />
+<text x="16" y="857.48" font-size="14" font-weight="700" fill="#1A1D21" >Anotaciones — PAN-037 (móvil 375 px)</text>
+<text x="16" y="883.84" font-size="12" font-weight="700" fill="#4338CA" >Ficha</text>
+<text x="16" y="901.84" font-size="12" font-weight="400" fill="#1A1D21" >PAN-037 · Cambiar nivel de acceso</text>
+<text x="16" y="918.84" font-size="12" font-weight="400" fill="#1A1D21" >Ruta: (modal) · Rol: super</text>
+<text x="16" y="935.84" font-size="12" font-weight="400" fill="#1A1D21" >CU: CU-019</text>
+<text x="16" y="952.84" font-size="12" font-weight="400" fill="#1A1D21" >Layout: MODAL</text>
+<text x="16" y="989.84" font-size="12" font-weight="700" fill="#4338CA" >Orden de foco (Tab)</text>
+<text x="16" y="1007.84" font-size="12" font-weight="400" fill="#1A1D21" >1  Nivel de acceso</text>
+<text x="16" y="1024.84" font-size="12" font-weight="400" fill="#1A1D21" >2  Cancelar</text>
+<text x="16" y="1041.84" font-size="12" font-weight="400" fill="#1A1D21" >3  Guardar nivel</text>
+<text x="16" y="1077.84" font-size="12" font-weight="700" fill="#4338CA" >Regiones / landmarks ARIA</text>
+<text x="16" y="1095.84" font-size="12" font-weight="400" fill="#1A1D21" >dialog</text>
+<text x="16" y="1129.84" font-size="12" font-weight="700" fill="#4338CA" >Componentes</text>
+<text x="16" y="1147.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-03 Controles de selección</text>
+<text x="16" y="1181.84" font-size="12" font-weight="700" fill="#4338CA" >Endpoints (OpenAPI)</text>
+<text x="16" y="1199.84" font-size="12" font-weight="400" fill="#1A1D21" >EP-049</text>
+<text x="16" y="1233.84" font-size="12" font-weight="700" fill="#4338CA" >Navegación (acción → destino)</text>
+<text x="16" y="1251.84" font-size="12" font-weight="400" fill="#1A1D21" >Cancelar → PAN-032 Cuenta: detalle</text>
+<text x="16" y="1268.84" font-size="12" font-weight="400" fill="#1A1D21" >Guardar nivel → PAN-032 Cuenta: detalle</text>
+<text x="16" y="1303.84" font-size="12" font-weight="700" fill="#4338CA" >Estados diseñados</text>
+<text x="16" y="1321.84" font-size="12" font-weight="400" fill="#1A1D21" >CAR: Cargando</text>
+<text x="16" y="1338.84" font-size="12" font-weight="400" fill="#1A1D21" >VAL: Validación (422)</text>
+<text x="16" y="1355.84" font-size="12" font-weight="400" fill="#1A1D21" >CONF: Conflicto (409)</text>
+<text x="16" y="1372.84" font-size="12" font-weight="400" fill="#1A1D21" >ERR: Error recuperable</text>
+<text x="16" y="1389.84" font-size="12" font-weight="400" fill="#1A1D21" >OFF: Sin conexión</text>
+<text x="16" y="1406.84" font-size="12" font-weight="400" fill="#1A1D21" >OK: Éxito</text>
+<text x="16" y="1423.84" font-size="12" font-weight="400" fill="#1A1D21" >PERM: Sin permiso (403/404)</text>
+<text x="16" y="1440.84" font-size="12" font-weight="400" fill="#1A1D21" >Ver PAN-037_cambiar-nivel_estados.svg</text>
+<text x="16" y="1484.2" font-size="10" font-weight="400" fill="#4B5563" >Leyenda: círculo índigo = orden de foco · recuadro punteado =</text>
+<text x="16" y="1498.2" font-size="10" font-weight="400" fill="#4B5563" >landmark ARIA · etiqueta gris = componente · → PAN =</text>
+<text x="16" y="1512.2" font-size="10" font-weight="400" fill="#4B5563" >navegación</text>
+</svg>

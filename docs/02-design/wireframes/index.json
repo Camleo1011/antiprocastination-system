@@ -1,0 +1,286 @@
+{
+  "PAN-001": [
+    "PAN-001_register_desktop.svg",
+    "PAN-001_register_states.svg",
+    "PAN-001_register_mobile.svg"
+  ],
+  "PAN-002": [
+    "PAN-002_login_desktop.svg",
+    "PAN-002_login_states.svg",
+    "PAN-002_login_mobile.svg"
+  ],
+  "PAN-003": [
+    "PAN-003_recover-request_desktop.svg",
+    "PAN-003_recover-request_states.svg",
+    "PAN-003_recover-request_mobile.svg"
+  ],
+  "PAN-004": [
+    "PAN-004_recover-reset_desktop.svg",
+    "PAN-004_recover-reset_states.svg",
+    "PAN-004_recover-reset_mobile.svg"
+  ],
+  "PAN-005": [
+    "PAN-005_age-confirmation_desktop.svg",
+    "PAN-005_age-confirmation_states.svg",
+    "PAN-005_age-confirmation_mobile.svg"
+  ],
+  "PAN-006": [
+    "PAN-006_home_desktop.svg",
+    "PAN-006_home_states.svg",
+    "PAN-006_home_mobile.svg"
+  ],
+  "PAN-007": [
+    "PAN-007_agenda_320.svg",
+    "PAN-007_agenda_desktop.svg",
+    "PAN-007_agenda_states.svg",
+    "PAN-007_agenda_mobile.svg"
+  ],
+  "PAN-008": [
+    "PAN-008_my-goals_desktop.svg",
+    "PAN-008_my-goals_states.svg",
+    "PAN-008_my-goals_mobile.svg"
+  ],
+  "PAN-009": [
+    "PAN-009_goal-detail_desktop.svg",
+    "PAN-009_goal-detail_states.svg",
+    "PAN-009_goal-detail_mobile.svg"
+  ],
+  "PAN-010": [
+    "PAN-010_create-goal-step1_desktop.svg",
+    "PAN-010_create-goal-step1_states.svg",
+    "PAN-010_create-goal-step1_mobile.svg"
+  ],
+  "PAN-011": [
+    "PAN-011_create-goal-step2_320.svg",
+    "PAN-011_create-goal-step2_desktop.svg",
+    "PAN-011_create-goal-step2_states.svg",
+    "PAN-011_create-goal-step2_mobile.svg"
+  ],
+  "PAN-012": [
+    "PAN-012_ai-recommendation_desktop.svg",
+    "PAN-012_ai-recommendation_states.svg",
+    "PAN-012_ai-recommendation_mobile.svg"
+  ],
+  "PAN-013": [
+    "PAN-013_create-goal-breakdown_desktop.svg",
+    "PAN-013_create-goal-breakdown_states.svg",
+    "PAN-013_create-goal-breakdown_mobile.svg"
+  ],
+  "PAN-014": [
+    "PAN-014_manual-breakdown_320.svg",
+    "PAN-014_manual-breakdown_desktop.svg",
+    "PAN-014_manual-breakdown_states.svg",
+    "PAN-014_manual-breakdown_mobile.svg"
+  ],
+  "PAN-015": [
+    "PAN-015_create-goal-summary_desktop.svg",
+    "PAN-015_create-goal-summary_states.svg",
+    "PAN-015_create-goal-summary_mobile.svg"
+  ],
+  "PAN-016": [
+    "PAN-016_ai-wait_desktop.svg",
+    "PAN-016_ai-wait_states.svg",
+    "PAN-016_ai-wait_mobile.svg"
+  ],
+  "PAN-017": [
+    "PAN-017_edit-goal_desktop.svg",
+    "PAN-017_edit-goal_states.svg",
+    "PAN-017_edit-goal_mobile.svg"
+  ],
+  "PAN-018": [
+    "PAN-018_subgoal-detail_desktop.svg",
+    "PAN-018_subgoal-detail_states.svg",
+    "PAN-018_subgoal-detail_mobile.svg"
+  ],
+  "PAN-019": [
+    "PAN-019_upload-evidence_desktop.svg",
+    "PAN-019_upload-evidence_states.svg",
+    "PAN-019_upload-evidence_mobile.svg"
+  ],
+  "PAN-020": [
+    "PAN-020_evaluation-status_desktop.svg",
+    "PAN-020_evaluation-status_states.svg",
+    "PAN-020_evaluation-status_mobile.svg"
+  ],
+  "PAN-021": [
+    "PAN-021_result_desktop.svg",
+    "PAN-021_result_states.svg",
+    "PAN-021_result_mobile.svg"
+  ],
+  "PAN-022": [
+    "PAN-022_pomodoro_320.svg",
+    "PAN-022_pomodoro_desktop.svg",
+    "PAN-022_pomodoro_states.svg",
+    "PAN-022_pomodoro_mobile.svg"
+  ],
+  "PAN-023": [
+    "PAN-023_profile_320.svg",
+    "PAN-023_profile_desktop.svg",
+    "PAN-023_profile_states.svg",
+    "PAN-023_profile_mobile.svg"
+  ],
+  "PAN-024": [
+    "PAN-024_activity-calendar_320.svg",
+    "PAN-024_activity-calendar_desktop.svg",
+    "PAN-024_activity-calendar_states.svg",
+    "PAN-024_activity-calendar_mobile.svg"
+  ],
+  "PAN-025": [
+    "PAN-025_achievements_desktop.svg",
+    "PAN-025_achievements_states.svg",
+    "PAN-025_achievements_mobile.svg"
+  ],
+  "PAN-026": [
+    "PAN-026_ranking_320.svg",
+    "PAN-026_ranking_desktop.svg",
+    "PAN-026_ranking_states.svg",
+    "PAN-026_ranking_mobile.svg"
+  ],
+  "PAN-027": [
+    "PAN-027_preferences_desktop.svg",
+    "PAN-027_preferences_states.svg",
+    "PAN-027_preferences_mobile.svg"
+  ],
+  "PAN-028": [
+    "PAN-028_ai-notice_desktop.svg",
+    "PAN-028_ai-notice_states.svg",
+    "PAN-028_ai-notice_mobile.svg"
+  ],
+  "PAN-029": [
+    "PAN-029_confirm-delete-goal_desktop.svg",
+    "PAN-029_confirm-delete-goal_states.svg",
+    "PAN-029_confirm-delete-goal_mobile.svg"
+  ],
+  "PAN-030": [
+    "PAN-030_admin-panel_desktop.svg",
+    "PAN-030_admin-panel_states.svg",
+    "PAN-030_admin-panel_mobile.svg"
+  ],
+  "PAN-031": [
+    "PAN-031_accounts-list_320.svg",
+    "PAN-031_accounts-list_desktop.svg",
+    "PAN-031_accounts-list_states.svg",
+    "PAN-031_accounts-list_mobile.svg"
+  ],
+  "PAN-032": [
+    "PAN-032_account-detail_desktop.svg",
+    "PAN-032_account-detail_states.svg",
+    "PAN-032_account-detail_mobile.svg"
+  ],
+  "PAN-033": [
+    "PAN-033_accounts-create_desktop.svg",
+    "PAN-033_accounts-create_states.svg",
+    "PAN-033_accounts-create_mobile.svg"
+  ],
+  "PAN-034": [
+    "PAN-034_accounts-edit_desktop.svg",
+    "PAN-034_accounts-edit_states.svg",
+    "PAN-034_accounts-edit_mobile.svg"
+  ],
+  "PAN-035": [
+    "PAN-035_block-account_desktop.svg",
+    "PAN-035_block-account_states.svg",
+    "PAN-035_block-account_mobile.svg"
+  ],
+  "PAN-036": [
+    "PAN-036_change-role_desktop.svg",
+    "PAN-036_change-role_states.svg",
+    "PAN-036_change-role_mobile.svg"
+  ],
+  "PAN-037": [
+    "PAN-037_change-level_desktop.svg",
+    "PAN-037_change-level_states.svg",
+    "PAN-037_change-level_mobile.svg"
+  ],
+  "PAN-038": [
+    "PAN-038_delete-account_desktop.svg",
+    "PAN-038_delete-account_states.svg",
+    "PAN-038_delete-account_mobile.svg"
+  ],
+  "PAN-039": [
+    "PAN-039_app-metrics_desktop.svg",
+    "PAN-039_app-metrics_states.svg",
+    "PAN-039_app-metrics_mobile.svg"
+  ],
+  "PAN-040": [
+    "PAN-040_llm-metrics_320.svg",
+    "PAN-040_llm-metrics_desktop.svg",
+    "PAN-040_llm-metrics_states.svg",
+    "PAN-040_llm-metrics_mobile.svg"
+  ],
+  "PAN-041": [
+    "PAN-041_evidence-list_320.svg",
+    "PAN-041_evidence-list_desktop.svg",
+    "PAN-041_evidence-list_states.svg",
+    "PAN-041_evidence-list_mobile.svg"
+  ],
+  "PAN-042": [
+    "PAN-042_evidence-detail_desktop.svg",
+    "PAN-042_evidence-detail_states.svg",
+    "PAN-042_evidence-detail_mobile.svg"
+  ],
+  "PAN-043": [
+    "PAN-043_admin-ranking_320.svg",
+    "PAN-043_admin-ranking_desktop.svg",
+    "PAN-043_admin-ranking_states.svg",
+    "PAN-043_admin-ranking_mobile.svg"
+  ],
+  "PAN-044": [
+    "PAN-044_persistent-error_320.svg",
+    "PAN-044_persistent-error_desktop.svg",
+    "PAN-044_persistent-error_states.svg",
+    "PAN-044_persistent-error_mobile.svg"
+  ],
+  "PAN-045": [
+    "PAN-045_admin-closure_320.svg",
+    "PAN-045_admin-closure_desktop.svg",
+    "PAN-045_admin-closure_states.svg",
+    "PAN-045_admin-closure_mobile.svg"
+  ],
+  "PAN-046": [
+    "PAN-046_confirm-admin-closure_desktop.svg",
+    "PAN-046_confirm-admin-closure_states.svg",
+    "PAN-046_confirm-admin-closure_mobile.svg"
+  ],
+  "PAN-047": [
+    "PAN-047_session-expired_desktop.svg",
+    "PAN-047_session-expired_states.svg",
+    "PAN-047_session-expired_mobile.svg"
+  ],
+  "PAN-048": [
+    "PAN-048_error-403-age-confirmation_desktop.svg",
+    "PAN-048_error-403-age-confirmation_states.svg",
+    "PAN-048_error-403-age-confirmation_mobile.svg"
+  ],
+  "PAN-049": [
+    "PAN-049_error-404_desktop.svg",
+    "PAN-049_error-404_states.svg",
+    "PAN-049_error-404_mobile.svg"
+  ],
+  "PAN-050": [
+    "PAN-050_error-409_320.svg",
+    "PAN-050_error-409_desktop.svg",
+    "PAN-050_error-409_states.svg",
+    "PAN-050_error-409_mobile.svg"
+  ],
+  "PAN-051": [
+    "PAN-051_error-422_desktop.svg",
+    "PAN-051_error-422_states.svg",
+    "PAN-051_error-422_mobile.svg"
+  ],
+  "PAN-052": [
+    "PAN-052_error-429_desktop.svg",
+    "PAN-052_error-429_states.svg",
+    "PAN-052_error-429_mobile.svg"
+  ],
+  "PAN-053": [
+    "PAN-053_error-5xx_desktop.svg",
+    "PAN-053_error-5xx_states.svg",
+    "PAN-053_error-5xx_mobile.svg"
+  ],
+  "PAN-054": [
+    "PAN-054_offline_desktop.svg",
+    "PAN-054_offline_states.svg",
+    "PAN-054_offline_mobile.svg"
+  ]
+}

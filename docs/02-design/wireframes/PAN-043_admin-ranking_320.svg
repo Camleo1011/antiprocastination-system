@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="1695" viewBox="0 0 320 1695" role="img" aria-labelledby="t d" data-pan="PAN-043" data-viewport="320" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-043 Ranking de administración — wireframe 320</title>
+<desc id="d">Wireframe de baja fidelidad de PAN-043 (Ranking de administración), reflujo a 320 px. Ruta /admin/ranking, rol soporte+. CU CU-021, CU-018. Estructura, orden de foco numerado (7 elementos), regiones ARIA (banner, main, navigation), componentes COMP-21, COMP-25, COMP-26, COMP-29 y navegación hacia otras pantallas. Estados: CAR VAC ERR OFF PERM.</desc>
+<rect width="320" height="1695" fill="#FFFFFF"/>
+<g id="pantalla" data-name="Pantalla PAN-043 320">
+<rect x="0" y="0" width="320" height="817" fill="#F5F7FA" stroke="#8D97A8" stroke-width="1" />
+<rect x="0" y="0" width="320" height="24" fill="#E0E4FF" />
+<text x="10" y="14.02" font-size="11" font-weight="600" fill="#1A1D21" >Saltar al contenido principal (visible al recibir el foco)</text>
+<g class="foco" data-name="foco 1"><circle cx="304" cy="12" r="9" fill="#4338CA"/><text x="304" y="16" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text></g>
+<g id="header" data-name="Cabecera (banner)">
+<rect x="0" y="24" width="320" height="56" fill="#FFFFFF" />
+<line x1="0" y1="80" x2="320" y2="80" stroke="#D7DDE8" stroke-width="1"/>
+<text x="16" y="55.76" font-size="18" font-weight="700" fill="#4338CA" >FocusStrike</text>
+<rect x="207" y="30" width="97" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="255.5" y="54.48" font-size="14" font-weight="600" fill="#1A1D21" text-anchor="middle" >Cuenta ▾</text>
+<g class="foco" data-name="foco 2"><circle cx="209" cy="32" r="9" fill="#4338CA"/><text x="209" y="36" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text></g>
+<rect x="255" y="20" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="259" y="29.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-21</text>
+<rect x="0" y="24" width="320" height="56" fill="none" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="110" y="36.2" font-size="10" font-weight="600" fill="#4338CA" text-anchor="middle" >‹banner›</text>
+</g>
+<g id="nav" data-name="Navegación de administración">
+<rect x="0" y="80" width="320" height="52" fill="#EBEEF3" />
+<rect x="16" y="96" width="116" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="23" y="108.84" font-size="12" font-weight="600" fill="#1A1D21" >Nivel: Soporte</text>
+<rect x="180" y="84" width="124" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="242" y="107.66" font-size="13" font-weight="600" fill="#1A1D21" text-anchor="middle" >☰ Secciones</text>
+<g class="foco" data-name="foco 3"><circle cx="182" cy="86" r="9" fill="#4338CA"/><text x="182" y="90" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text></g>
+<rect x="209" y="76" width="105" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="213" y="85.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-21 + COMP-29</text>
+</g>
+<g id="main" data-name="Contenido principal (main)">
+<text x="16" y="175.68" font-size="24" font-weight="700" fill="#1A1D21" >Ranking de</text>
+<text x="16" y="205.68" font-size="24" font-weight="700" fill="#1A1D21" >administración</text>
+<rect x="255" y="220" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="259" y="229.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-26</text>
+<rect x="16" y="232" width="288" height="113" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="30" y="257.12" font-size="16" font-weight="700" fill="#1A1D21" >1</text>
+<text x="30" y="281.48" font-size="14" font-weight="400" fill="#1A1D21" >Nombre: Camila R.</text>
+<text x="30" y="302.48" font-size="14" font-weight="400" fill="#1A1D21" >Puntaje: 2.310</text>
+<text x="30" y="323.48" font-size="14" font-weight="400" fill="#1A1D21" >Estado: —</text>
+<g class="foco" data-name="foco 4"><circle cx="18" cy="234" r="9" fill="#4338CA"/><text x="18" y="238" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text></g>
+<rect x="16" y="353" width="288" height="113" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="30" y="378.12" font-size="16" font-weight="700" fill="#1A1D21" >2</text>
+<text x="30" y="402.48" font-size="14" font-weight="400" fill="#1A1D21" >Nombre: Luis P.</text>
+<text x="30" y="423.48" font-size="14" font-weight="400" fill="#1A1D21" >Puntaje: 1.900</text>
+<text x="30" y="444.48" font-size="14" font-weight="400" fill="#1A1D21" >Estado: —</text>
+<g class="foco" data-name="foco 5"><circle cx="18" cy="355" r="9" fill="#4338CA"/><text x="18" y="359" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text></g>
+<rect x="16" y="474" width="288" height="113" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="30" y="499.12" font-size="16" font-weight="700" fill="#1A1D21" >2</text>
+<text x="30" y="523.48" font-size="14" font-weight="400" fill="#1A1D21" >Nombre: Pedro Ruiz</text>
+<text x="30" y="544.48" font-size="14" font-weight="400" fill="#1A1D21" >Puntaje: 1.900</text>
+<text x="30" y="565.48" font-size="14" font-weight="400" fill="#1A1D21" >Estado: [Bloqueada]</text>
+<g class="foco" data-name="foco 6"><circle cx="18" cy="476" r="9" fill="#4338CA"/><text x="18" y="480" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text></g>
+<text x="16" y="604.02" font-size="11" font-weight="400" fill="#4B5563" >Cada fila se convierte en tarjeta (sin</text>
+<text x="16" y="619.42" font-size="11" font-weight="400" fill="#4B5563" >desplazamiento horizontal, 1.4.10)</text>
+<text x="16" y="655.66" font-size="13" font-weight="400" fill="#4B5563" >Mostrando 1-20 de 134 · Página 1 de 7</text>
+<rect x="212" y="667" width="92" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="258" y="691.66" font-size="13" font-weight="600" fill="#4338CA" text-anchor="middle" >Siguiente</text>
+<rect x="122" y="667" width="84" height="44" fill="#B9C2D3" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="164" y="691.66" font-size="13" font-weight="600" fill="#4B5563" text-anchor="middle" >Anterior</text>
+<g class="foco" data-name="foco 7"><circle cx="124" cy="669" r="9" fill="#4338CA"/><text x="124" y="673" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text></g>
+<rect x="255" y="631" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="259" y="640.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-25</text>
+<text x="16" y="744.84" font-size="12" font-weight="400" fill="#4B5563" >A diferencia del ranking de clientes,</text>
+<text x="16" y="761.64" font-size="12" font-weight="400" fill="#4B5563" >incluye cuentas bloqueadas con texto +</text>
+<text x="16" y="778.44" font-size="12" font-weight="400" fill="#4B5563" >ícono (BR-023).</text>
+<rect x="8" y="144" width="304" height="659" fill="none" rx="4" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="12" y="139.2" font-size="10" font-weight="600" fill="#4338CA" >‹main›</text>
+</g>
+</g>
+<rect x="0" y="841" width="320" height="854" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1" />
+<text x="16" y="862.48" font-size="14" font-weight="700" fill="#1A1D21" >Anotaciones — PAN-043 (móvil 320 px)</text>
+<text x="16" y="888.84" font-size="12" font-weight="700" fill="#4338CA" >Ficha</text>
+<text x="16" y="906.84" font-size="12" font-weight="400" fill="#1A1D21" >PAN-043 · Ranking de administración</text>
+<text x="16" y="923.84" font-size="12" font-weight="400" fill="#1A1D21" >Ruta: /admin/ranking · Rol: soporte+</text>
+<text x="16" y="940.84" font-size="12" font-weight="400" fill="#1A1D21" >CU: CU-021, CU-018</text>
+<text x="16" y="957.84" font-size="12" font-weight="400" fill="#1A1D21" >Layout: ADM</text>
+<text x="16" y="994.84" font-size="12" font-weight="700" fill="#4338CA" >Orden de foco (Tab)</text>
+<text x="16" y="1012.84" font-size="12" font-weight="400" fill="#1A1D21" >1  Saltar al contenido</text>
+<text x="16" y="1029.84" font-size="12" font-weight="400" fill="#1A1D21" >2  Menú de usuario (Cerrar sesión,</text>
+<text x="16" y="1045.8" font-size="12" font-weight="400" fill="#1A1D21" >Pomodoro, Preferencias)</text>
+<text x="16" y="1062.84" font-size="12" font-weight="400" fill="#1A1D21" >3  Abrir cajón de secciones (Panel,</text>
+<text x="16" y="1078.8" font-size="12" font-weight="400" fill="#1A1D21" >Cuentas, Evidencias…)</text>
+<text x="16" y="1095.84" font-size="12" font-weight="400" fill="#1A1D21" >4  1</text>
+<text x="16" y="1112.84" font-size="12" font-weight="400" fill="#1A1D21" >5  2</text>
+<text x="16" y="1129.84" font-size="12" font-weight="400" fill="#1A1D21" >6  2</text>
+<text x="16" y="1146.84" font-size="12" font-weight="400" fill="#1A1D21" >7  Paginación (nav aria-label=Paginación)</text>
+<text x="16" y="1186.84" font-size="12" font-weight="700" fill="#4338CA" >Regiones / landmarks ARIA</text>
+<text x="16" y="1204.84" font-size="12" font-weight="400" fill="#1A1D21" >banner</text>
+<text x="16" y="1221.84" font-size="12" font-weight="400" fill="#1A1D21" >main</text>
+<text x="16" y="1238.84" font-size="12" font-weight="400" fill="#1A1D21" >navigation</text>
+<text x="16" y="1274.84" font-size="12" font-weight="700" fill="#4338CA" >Componentes</text>
+<text x="16" y="1292.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-21 Navegación</text>
+<text x="16" y="1309.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-25 Filtros y paginación</text>
+<text x="16" y="1326.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-26 Fila de ranking</text>
+<text x="16" y="1343.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-29 Indicador de nivel de</text>
+<text x="16" y="1359.8" font-size="12" font-weight="400" fill="#1A1D21" >administración</text>
+<text x="16" y="1396.84" font-size="12" font-weight="700" fill="#4338CA" >Endpoints (OpenAPI)</text>
+<text x="16" y="1414.84" font-size="12" font-weight="400" fill="#1A1D21" >EP-055</text>
+<text x="16" y="1448.84" font-size="12" font-weight="700" fill="#4338CA" >Navegación (acción → destino)</text>
+<text x="16" y="1466.84" font-size="12" font-weight="400" fill="#1A1D21" >(sin salidas propias)</text>
+<text x="16" y="1500.84" font-size="12" font-weight="700" fill="#4338CA" >Estados diseñados</text>
+<text x="16" y="1518.84" font-size="12" font-weight="400" fill="#1A1D21" >CAR: Cargando</text>
+<text x="16" y="1535.84" font-size="12" font-weight="400" fill="#1A1D21" >VAC: Vacío</text>
+<text x="16" y="1552.84" font-size="12" font-weight="400" fill="#1A1D21" >ERR: Error recuperable</text>
+<text x="16" y="1569.84" font-size="12" font-weight="400" fill="#1A1D21" >OFF: Sin conexión</text>
+<text x="16" y="1586.84" font-size="12" font-weight="400" fill="#1A1D21" >PERM: Sin permiso (403/404)</text>
+<text x="16" y="1603.84" font-size="12" font-weight="400" fill="#1A1D21" >Ver PAN-043_ranking-admin_estados.svg</text>
+<text x="16" y="1645.2" font-size="10" font-weight="400" fill="#4B5563" >Leyenda: círculo índigo = orden de foco · recuadro</text>
+<text x="16" y="1659.2" font-size="10" font-weight="400" fill="#4B5563" >punteado = landmark ARIA · etiqueta gris =</text>
+<text x="16" y="1673.2" font-size="10" font-weight="400" fill="#4B5563" >componente · → PAN = navegación</text>
+</svg>

@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="3244" viewBox="0 0 1280 3244" role="img" aria-labelledby="t d" data-pan="PAN-033" data-viewport="estados" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-033 Cuentas: crear — wireframe estados</title>
+<desc id="d">Wireframe de baja fidelidad de los estados de PAN-033 (Cuentas: crear): Estado: cargando (CAR); Estado: error recuperable (ERR); Estado: éxito (OK); Estado: validación (422) (VAL); Estado: conflicto (409) (CONF); Estado: sin permiso (403/404) (PERM); Estado: sin conexión (OFF). Cada panel es un estado con su mensaje, acción de salida y navegación.</desc>
+<rect width="1280" height="3244" fill="#FFFFFF"/>
+<text x="20" y="40" font-size="24" font-weight="700" fill="#1A1D21">PAN-033 — Cuentas: crear: estados</text>
+<text x="20" y="64" font-size="13" fill="#4B5563">Paneles móviles (375 px) del contenido principal; el escritorio cambia solo la disposición. Cabecera y navegación omitidas: ver los wireframes de pantalla.</text>
+<g id="PAN-033-estado-1" data-name="Estado: cargando (CAR)" transform="translate(20,96)">
+<rect x="0" y="0" width="375" height="885" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5" rx="12"/>
+<rect x="0" y="0" width="375" height="36" fill="#E0E4FF" rx="12"/>
+<text x="14" y="23" font-size="14" font-weight="700" fill="#1A1D21">Estado: cargando (CAR)</text>
+<g>
+<text x="16" y="70.76" font-size="18" font-weight="700" fill="#1A1D21" >Cuentas: crear</text>
+<rect x="16" y="90" width="343" height="18" fill="#EBEEF3" rx="4" />
+<rect x="16" y="116" width="274.4" height="18" fill="#EBEEF3" rx="4" />
+<rect x="16" y="142" width="308.7" height="72" fill="#EBEEF3" rx="8" />
+<rect x="16" y="230" width="343" height="18" fill="#EBEEF3" rx="4" />
+<rect x="16" y="256" width="274.4" height="18" fill="#EBEEF3" rx="4" />
+<rect x="16" y="282" width="308.7" height="467" fill="#EBEEF3" rx="8" />
+<rect x="16" y="765" width="343" height="18" fill="#EBEEF3" rx="4" />
+<rect x="16" y="791" width="274.4" height="18" fill="#EBEEF3" rx="4" />
+<rect x="16" y="817" width="308.7" height="44" fill="#EBEEF3" rx="8" />
+</g>
+</g>
+<g id="PAN-033-estado-2" data-name="Estado: error recuperable (ERR)" transform="translate(435,96)">
+<rect x="0" y="0" width="375" height="885" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5" rx="12"/>
+<rect x="0" y="0" width="375" height="36" fill="#E0E4FF" rx="12"/>
+<text x="14" y="23" font-size="14" font-weight="700" fill="#1A1D21">Estado: error recuperable (ERR)</text>
+<g>
+<text x="16" y="70.76" font-size="18" font-weight="700" fill="#1A1D21" >Cuentas: crear</text>
+<rect x="16" y="90" width="343" height="104" fill="#EBEEF3" rx="8" stroke="#1A1D21" stroke-width="2" />
+<rect x="16" y="90" width="6" height="104" fill="#1A1D21" />
+<rect x="30" y="98" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="110.02" font-size="11" font-weight="600" fill="#1A1D21" >ERROR</text>
+<text x="351" y="108.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=alert</text>
+<text x="30" y="135.48" font-size="14" font-weight="400" fill="#1A1D21" >No pudimos cargar esta pantalla (error</text>
+<text x="30" y="155.08" font-size="14" font-weight="400" fill="#1A1D21" >de red o del servidor). Tus datos no se</text>
+<text x="30" y="174.68" font-size="14" font-weight="400" fill="#1A1D21" >perdieron.</text>
+<rect x="310" y="82" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="91.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-16</text>
+<rect x="16" y="210" width="343" height="44" fill="#4338CA" rx="8" />
+<text x="187.5" y="234.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Reintentar</text>
+<text x="34" y="293.48" font-size="14" font-weight="600" fill="#4338CA" >Comprobar estado</text>
+<line x1="34" y1="300" x2="170" y2="300" stroke="#4338CA"/>
+<text x="34" y="313.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-053</text>
+</g>
+</g>
+<g id="PAN-033-estado-3" data-name="Estado: éxito (OK)" transform="translate(850,96)">
+<rect x="0" y="0" width="375" height="885" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5" rx="12"/>
+<rect x="0" y="0" width="375" height="36" fill="#E0E4FF" rx="12"/>
+<text x="14" y="23" font-size="14" font-weight="700" fill="#1A1D21">Estado: éxito (OK)</text>
+<g>
+<text x="16" y="70.76" font-size="18" font-weight="700" fill="#1A1D21" >Cuentas: crear</text>
+<rect x="16" y="90" width="343" height="52" fill="#1A1D21" rx="8" />
+<text x="30" y="109.48" font-size="14" font-weight="600" fill="#FFFFFF" >Cuenta creada</text>
+<text x="30" y="127.02" font-size="11" font-weight="400" fill="#B9C2D3" >role=status · se cierra solo a los 8 s · no roba el foco</text>
+<rect x="310" y="78" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="87.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-15</text>
+<text x="16" y="169.48" font-size="14" font-weight="400" fill="#1A1D21" >Siguiente paso: PAN-032</text>
+</g>
+</g>
+<g id="PAN-033-estado-4" data-name="Estado: validación (422) (VAL)" transform="translate(20,1013)">
+<rect x="0" y="0" width="375" height="1110" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5" rx="12"/>
+<rect x="0" y="0" width="375" height="36" fill="#E0E4FF" rx="12"/>
+<text x="14" y="23" font-size="14" font-weight="700" fill="#1A1D21">Estado: validación (422) (VAL)</text>
+<g>
+<text x="16" y="70.76" font-size="18" font-weight="700" fill="#1A1D21" >Cuentas: crear</text>
+<rect x="16" y="90" width="343" height="85" fill="#EBEEF3" rx="8" stroke="#1A1D21" stroke-width="2" />
+<rect x="16" y="90" width="6" height="85" fill="#1A1D21" />
+<rect x="30" y="98" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="110.02" font-size="11" font-weight="600" fill="#1A1D21" >ERROR</text>
+<text x="351" y="108.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=alert</text>
+<text x="30" y="135.48" font-size="14" font-weight="400" fill="#1A1D21" >Revisa 1 campos: NIVEL_ACCESO_REQUERIDO</text>
+<text x="30" y="155.08" font-size="14" font-weight="400" fill="#1A1D21" >/ CONTRASENA_DEBIL.</text>
+<rect x="310" y="82" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="91.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-16</text>
+<rect x="16" y="191" width="343" height="124" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<rect x="16" y="191" width="6" height="124" fill="#4B5563" />
+<rect x="30" y="199" width="42" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="211.02" font-size="11" font-weight="600" fill="#1A1D21" >INFO</text>
+<text x="30" y="236.48" font-size="14" font-weight="400" fill="#1A1D21" >La persona deberá declarar que es mayor</text>
+<text x="30" y="256.08" font-size="14" font-weight="400" fill="#1A1D21" >de 18 años en su primer inicio de</text>
+<text x="30" y="275.68" font-size="14" font-weight="400" fill="#1A1D21" >sesión. Su zona horaria será</text>
+<text x="30" y="295.28" font-size="14" font-weight="400" fill="#1A1D21" >America/Bogota hasta entonces.</text>
+<rect x="310" y="183" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="192.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-13</text>
+<text x="26" y="360.48" font-size="14" font-weight="600" fill="#1A1D21" >Nombre *</text>
+<text x="292" y="360.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">nombre</text>
+<rect x="26" y="371" width="323" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="38" y="395.48" font-size="14" font-weight="400" fill="#4B5563" ></text>
+<rect x="300" y="349" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="304" y="358.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-02</text>
+<text x="26" y="442.48" font-size="14" font-weight="600" fill="#1A1D21" >Correo *</text>
+<text x="292" y="442.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">correo</text>
+<rect x="26" y="453" width="323" height="44" fill="#FFFFFF" rx="8" stroke="#1A1D21" stroke-width="3" />
+<text x="38" y="477.48" font-size="14" font-weight="400" fill="#4B5563" ></text>
+<rect x="300" y="431" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="304" y="440.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-02</text>
+<text x="26" y="511.66" font-size="13" font-weight="600" fill="#1A1D21" >Error: Formato de correo no válido</text>
+<text x="26" y="550.48" font-size="14" font-weight="600" fill="#1A1D21" >Contraseña inicial *</text>
+<text x="292" y="550.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">contrasena</text>
+<rect x="26" y="561" width="323" height="44" fill="#FFFFFF" rx="8" stroke="#1A1D21" stroke-width="3" />
+<text x="337" y="583.84" font-size="12" font-weight="600" fill="#4338CA" text-anchor="end" >Mostrar</text>
+<text x="38" y="585.48" font-size="14" font-weight="400" fill="#4B5563" >••••••••</text>
+<rect x="300" y="539" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="304" y="548.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-02</text>
+<text x="26" y="618.84" font-size="12" font-weight="400" fill="#4B5563" >Política: 8+ caracteres, letra y número. No se</text>
+<text x="26" y="635.64" font-size="12" font-weight="400" fill="#4B5563" >vuelve a mostrar.</text>
+<text x="26" y="660.66" font-size="13" font-weight="600" fill="#1A1D21" >Error: Contraseña débil</text>
+<text x="26" y="699.48" font-size="14" font-weight="600" fill="#1A1D21" >Rol</text>
+<g role="radiogroup" data-name="grupo de opciones">
+<circle cx="38" cy="732" r="10" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5"/>
+<circle cx="38" cy="732" r="5" fill="#1A1D21"/>
+<text x="58" y="727.48" font-size="14" font-weight="600" fill="#1A1D21" >cliente</text>
+<circle cx="38" cy="776" r="10" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5"/>
+<text x="58" y="771.48" font-size="14" font-weight="600" fill="#1A1D21" >administrador (solo super)</text>
+</g>
+<rect x="300" y="680" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="304" y="689.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-03</text>
+<text x="26" y="825.48" font-size="14" font-weight="600" fill="#1A1D21" >Nivel de acceso *</text>
+<text x="292" y="825.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">nivel_acceso</text>
+<rect x="26" y="836" width="323" height="44" fill="#FFFFFF" rx="8" stroke="#1A1D21" stroke-width="3" />
+<text x="337" y="860.48" font-size="14" font-weight="400" fill="#1A1D21" text-anchor="end" >▾</text>
+<text x="38" y="860.48" font-size="14" font-weight="400" fill="#4B5563" >soporte / moderador / super</text>
+<rect x="300" y="814" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="304" y="823.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-03</text>
+<text x="26" y="894.66" font-size="13" font-weight="600" fill="#1A1D21" >Error: El nivel de acceso es obligatorio</text>
+<text x="26" y="912.86" font-size="13" font-weight="600" fill="#1A1D21" >para administradores</text>
+<rect x="16" y="337" width="343" height="609" fill="none" rx="6" stroke="#4338CA" stroke-width="1.2" stroke-dasharray="5 3" />
+<rect x="24" y="327" width="118" height="14" fill="#FFFFFF" rx="3" />
+<text x="28" y="336.2" font-size="10" font-weight="600" fill="#4338CA" >form: Nueva cuenta</text>
+<rect x="16" y="962" width="343" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="187.5" y="986.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Cancelar</text>
+<text x="16" y="1018.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-031</text>
+<rect x="16" y="1028" width="343" height="44" fill="#4338CA" rx="8" />
+<text x="187.5" y="1052.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Crear cuenta</text>
+<text x="16" y="1084.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-032</text>
+</g>
+</g>
+<g id="PAN-033-estado-5" data-name="Estado: conflicto (409) (CONF)" transform="translate(435,1013)">
+<rect x="0" y="0" width="375" height="1110" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5" rx="12"/>
+<rect x="0" y="0" width="375" height="36" fill="#E0E4FF" rx="12"/>
+<text x="14" y="23" font-size="14" font-weight="700" fill="#1A1D21">Estado: conflicto (409) (CONF)</text>
+<g>
+<text x="16" y="70.76" font-size="18" font-weight="700" fill="#1A1D21" >Cuentas: crear</text>
+<rect x="16" y="90" width="343" height="65" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" stroke-dasharray="6 3" />
+<rect x="16" y="90" width="6" height="65" fill="#4B5563" />
+<rect x="30" y="98" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="110.02" font-size="11" font-weight="600" fill="#1A1D21" >AVISO</text>
+<text x="351" y="108.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=alert</text>
+<text x="30" y="135.48" font-size="14" font-weight="400" fill="#1A1D21" >409 CORREO_DUPLICADO</text>
+<rect x="310" y="82" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="91.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-16</text>
+<rect x="16" y="171" width="122" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="77" y="195.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Actualizar</text>
+<text x="16" y="227.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-050</text>
+</g>
+</g>
+<g id="PAN-033-estado-6" data-name="Estado: sin permiso (403/404) (PERM)" transform="translate(850,1013)">
+<rect x="0" y="0" width="375" height="1110" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5" rx="12"/>
+<rect x="0" y="0" width="375" height="36" fill="#E0E4FF" rx="12"/>
+<text x="14" y="23" font-size="14" font-weight="700" fill="#1A1D21">Estado: sin permiso (403/404) (PERM)</text>
+<g>
+<text x="16" y="70.76" font-size="18" font-weight="700" fill="#1A1D21" >Cuentas: crear</text>
+<rect x="16" y="90" width="343" height="104" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" stroke-dasharray="6 3" />
+<rect x="16" y="90" width="6" height="104" fill="#4B5563" />
+<rect x="30" y="98" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="110.02" font-size="11" font-weight="600" fill="#1A1D21" >AVISO</text>
+<text x="351" y="108.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=alert</text>
+<text x="30" y="135.48" font-size="14" font-weight="400" fill="#1A1D21" >No tienes permiso para esta sección. Un</text>
+<text x="30" y="155.08" font-size="14" font-weight="400" fill="#1A1D21" >recurso inexistente o ajeno muestra el</text>
+<text x="30" y="174.68" font-size="14" font-weight="400" fill="#1A1D21" >mismo mensaje (404).</text>
+<rect x="310" y="82" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="91.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-16</text>
+<rect x="16" y="210" width="343" height="44" fill="#4338CA" rx="8" />
+<text x="187.5" y="234.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Ir a mi inicio</text>
+<text x="16" y="266.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-048 / PAN-049</text>
+</g>
+</g>
+<g id="PAN-033-estado-7" data-name="Estado: sin conexión (OFF)" transform="translate(20,2155)">
+<rect x="0" y="0" width="375" height="987" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5" rx="12"/>
+<rect x="0" y="0" width="375" height="36" fill="#E0E4FF" rx="12"/>
+<text x="14" y="23" font-size="14" font-weight="700" fill="#1A1D21">Estado: sin conexión (OFF)</text>
+<g>
+<text x="16" y="70.76" font-size="18" font-weight="700" fill="#1A1D21" >Cuentas: crear</text>
+<rect x="16" y="90" width="343" height="124" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" stroke-dasharray="6 3" />
+<rect x="16" y="90" width="6" height="124" fill="#4B5563" />
+<rect x="30" y="98" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="110.02" font-size="11" font-weight="600" fill="#1A1D21" >AVISO</text>
+<text x="351" y="108.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=status</text>
+<text x="30" y="135.48" font-size="14" font-weight="400" fill="#1A1D21" >Sin conexión. Algunos datos pueden estar</text>
+<text x="30" y="155.08" font-size="14" font-weight="400" fill="#1A1D21" >desactualizados. Las acciones que</text>
+<text x="30" y="174.68" font-size="14" font-weight="400" fill="#1A1D21" >escriben datos (enviar, guardar,</text>
+<text x="30" y="194.28" font-size="14" font-weight="400" fill="#1A1D21" >iniciar) exigen conexión.</text>
+<rect x="310" y="82" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="91.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-30</text>
+<rect x="16" y="230" width="343" height="124" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<rect x="16" y="230" width="6" height="124" fill="#4B5563" />
+<rect x="30" y="238" width="42" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="250.02" font-size="11" font-weight="600" fill="#1A1D21" >INFO</text>
+<text x="30" y="275.48" font-size="14" font-weight="400" fill="#1A1D21" >La persona deberá declarar que es mayor</text>
+<text x="30" y="295.08" font-size="14" font-weight="400" fill="#1A1D21" >de 18 años en su primer inicio de</text>
+<text x="30" y="314.68" font-size="14" font-weight="400" fill="#1A1D21" >sesión. Su zona horaria será</text>
+<text x="30" y="334.28" font-size="14" font-weight="400" fill="#1A1D21" >America/Bogota hasta entonces.</text>
+<rect x="310" y="222" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="231.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-13</text>
+<text x="26" y="399.48" font-size="14" font-weight="600" fill="#1A1D21" >Nombre *</text>
+<text x="292" y="399.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">nombre</text>
+<rect x="26" y="410" width="323" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="38" y="434.48" font-size="14" font-weight="400" fill="#4B5563" ></text>
+<rect x="300" y="388" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="304" y="397.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-02</text>
+<text x="26" y="481.48" font-size="14" font-weight="600" fill="#1A1D21" >Correo *</text>
+<text x="292" y="481.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">correo</text>
+<rect x="26" y="492" width="323" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="38" y="516.48" font-size="14" font-weight="400" fill="#4B5563" ></text>
+<rect x="300" y="470" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="304" y="479.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-02</text>
+<text x="26" y="563.48" font-size="14" font-weight="600" fill="#1A1D21" >Contraseña inicial *</text>
+<text x="292" y="563.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">contrasena</text>
+<rect x="26" y="574" width="323" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="337" y="596.84" font-size="12" font-weight="600" fill="#4338CA" text-anchor="end" >Mostrar</text>
+<text x="38" y="598.48" font-size="14" font-weight="400" fill="#4B5563" >••••••••</text>
+<rect x="300" y="552" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="304" y="561.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-02</text>
+<text x="26" y="631.84" font-size="12" font-weight="400" fill="#4B5563" >Política: 8+ caracteres, letra y número. No se</text>
+<text x="26" y="648.64" font-size="12" font-weight="400" fill="#4B5563" >vuelve a mostrar.</text>
+<text x="26" y="686.48" font-size="14" font-weight="600" fill="#1A1D21" >Rol</text>
+<g role="radiogroup" data-name="grupo de opciones">
+<circle cx="38" cy="719" r="10" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5"/>
+<circle cx="38" cy="719" r="5" fill="#1A1D21"/>
+<text x="58" y="714.48" font-size="14" font-weight="600" fill="#1A1D21" >cliente</text>
+<circle cx="38" cy="763" r="10" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5"/>
+<text x="58" y="758.48" font-size="14" font-weight="600" fill="#1A1D21" >administrador (solo super)</text>
+</g>
+<rect x="300" y="667" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="304" y="676.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-03</text>
+<text x="26" y="812.48" font-size="14" font-weight="600" fill="#1A1D21" >Nivel de acceso *</text>
+<text x="292" y="812.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">nivel_acceso</text>
+<rect x="26" y="823" width="323" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="337" y="847.48" font-size="14" font-weight="400" fill="#1A1D21" text-anchor="end" >▾</text>
+<text x="38" y="847.48" font-size="14" font-weight="400" fill="#4B5563" >soporte / moderador / super</text>
+<rect x="300" y="801" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="304" y="810.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-03</text>
+<rect x="16" y="376" width="343" height="513" fill="none" rx="6" stroke="#4338CA" stroke-width="1.2" stroke-dasharray="5 3" />
+<rect x="24" y="366" width="118" height="14" fill="#FFFFFF" rx="3" />
+<text x="28" y="375.2" font-size="10" font-weight="600" fill="#4338CA" >form: Nueva cuenta</text>
+<rect x="16" y="905" width="122" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="77" y="929.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Reintentar</text>
+<text x="16" y="961.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-054</text>
+</g>
+</g>
+<text x="20" y="3208" font-size="11" fill="#4B5563">Componentes: COMP-02, COMP-03, COMP-13, COMP-15, COMP-16, COMP-30 · Navegación: PAN-031, PAN-032, PAN-048, PAN-049, PAN-050, PAN-053, PAN-054</text>
+<text x="20" y="3226" font-size="11" fill="#4B5563">Wireframe de baja fidelidad (v0.1, 2026-11-02, disenador-ui-ux). Sin color de marca: gris con acento indigo.</text>
+</svg>

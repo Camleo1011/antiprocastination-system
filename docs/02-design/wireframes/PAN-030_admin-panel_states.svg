@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1867" viewBox="0 0 1280 1867" role="img" aria-labelledby="t d" data-pan="PAN-030" data-viewport="estados" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-030 Panel de administración — wireframe estados</title>
+<desc id="d">Wireframe de baja fidelidad de los estados de PAN-030 (Panel de administración): Estado: cargando (CAR); Estado: vacío (VAC); Estado: error recuperable (ERR); Estado: sin permiso (403/404) (PERM); Estado: sin conexión (OFF). Cada panel es un estado con su mensaje, acción de salida y navegación.</desc>
+<rect width="1280" height="1867" fill="#FFFFFF"/>
+<text x="20" y="40" font-size="24" font-weight="700" fill="#1A1D21">PAN-030 — Panel de administración: estados</text>
+<text x="20" y="64" font-size="13" fill="#4B5563">Paneles móviles (375 px) del contenido principal; el escritorio cambia solo la disposición. Cabecera y navegación omitidas: ver los wireframes de pantalla.</text>
+<g id="PAN-030-estado-1" data-name="Estado: cargando (CAR)" transform="translate(20,96)">
+<rect x="0" y="0" width="375" height="1054" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5" rx="12"/>
+<rect x="0" y="0" width="375" height="36" fill="#E0E4FF" rx="12"/>
+<text x="14" y="23" font-size="14" font-weight="700" fill="#1A1D21">Estado: cargando (CAR)</text>
+<g>
+<text x="16" y="70.76" font-size="18" font-weight="700" fill="#1A1D21" >Panel de administración</text>
+<rect x="16" y="90" width="343" height="18" fill="#EBEEF3" rx="4" />
+<rect x="16" y="116" width="274.4" height="13" fill="#EBEEF3" rx="4" />
+<rect x="16" y="145" width="343" height="18" fill="#EBEEF3" rx="4" />
+<rect x="16" y="171" width="274.4" height="18" fill="#EBEEF3" rx="4" />
+<rect x="16" y="197" width="308.7" height="148" fill="#EBEEF3" rx="8" />
+<rect x="16" y="361" width="343" height="18" fill="#EBEEF3" rx="4" />
+<rect x="16" y="387" width="274.4" height="18" fill="#EBEEF3" rx="4" />
+<rect x="16" y="413" width="308.7" height="617" fill="#EBEEF3" rx="8" />
+</g>
+</g>
+<g id="PAN-030-estado-2" data-name="Estado: vacío (VAC)" transform="translate(435,96)">
+<rect x="0" y="0" width="375" height="1054" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5" rx="12"/>
+<rect x="0" y="0" width="375" height="36" fill="#E0E4FF" rx="12"/>
+<text x="14" y="23" font-size="14" font-weight="700" fill="#1A1D21">Estado: vacío (VAC)</text>
+<g>
+<text x="16" y="70.76" font-size="18" font-weight="700" fill="#1A1D21" >Panel de administración</text>
+<rect x="155.5" y="90" width="64" height="64" fill="#EBEEF3" rx="32" stroke="#8D97A8" stroke-width="1" stroke-dasharray="4 3" />
+<text x="187.5" y="119.84" font-size="12" font-weight="400" fill="#4B5563" text-anchor="middle" >Ilus.</text>
+<text x="187.5" y="182.76" font-size="18" font-weight="700" fill="#1A1D21" text-anchor="middle" >Sin datos todavía</text>
+<text x="187.5" y="195.48" font-size="14" font-weight="400" fill="#4B5563" text-anchor="middle" >Las métricas están en 0.</text>
+<rect x="310" y="76" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="85.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-22</text>
+</g>
+</g>
+<g id="PAN-030-estado-3" data-name="Estado: error recuperable (ERR)" transform="translate(850,96)">
+<rect x="0" y="0" width="375" height="1054" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5" rx="12"/>
+<rect x="0" y="0" width="375" height="36" fill="#E0E4FF" rx="12"/>
+<text x="14" y="23" font-size="14" font-weight="700" fill="#1A1D21">Estado: error recuperable (ERR)</text>
+<g>
+<text x="16" y="70.76" font-size="18" font-weight="700" fill="#1A1D21" >Panel de administración</text>
+<rect x="16" y="90" width="343" height="104" fill="#EBEEF3" rx="8" stroke="#1A1D21" stroke-width="2" />
+<rect x="16" y="90" width="6" height="104" fill="#1A1D21" />
+<rect x="30" y="98" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="110.02" font-size="11" font-weight="600" fill="#1A1D21" >ERROR</text>
+<text x="351" y="108.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=alert</text>
+<text x="30" y="135.48" font-size="14" font-weight="400" fill="#1A1D21" >No pudimos cargar esta pantalla (error</text>
+<text x="30" y="155.08" font-size="14" font-weight="400" fill="#1A1D21" >de red o del servidor). Tus datos no se</text>
+<text x="30" y="174.68" font-size="14" font-weight="400" fill="#1A1D21" >perdieron.</text>
+<rect x="310" y="82" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="91.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-16</text>
+<rect x="16" y="210" width="343" height="44" fill="#4338CA" rx="8" />
+<text x="187.5" y="234.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Reintentar</text>
+<text x="34" y="293.48" font-size="14" font-weight="600" fill="#4338CA" >Comprobar estado</text>
+<line x1="34" y1="300" x2="170" y2="300" stroke="#4338CA"/>
+<text x="34" y="313.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-053</text>
+</g>
+</g>
+<g id="PAN-030-estado-4" data-name="Estado: sin permiso (403/404) (PERM)" transform="translate(20,1182)">
+<rect x="0" y="0" width="375" height="583" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5" rx="12"/>
+<rect x="0" y="0" width="375" height="36" fill="#E0E4FF" rx="12"/>
+<text x="14" y="23" font-size="14" font-weight="700" fill="#1A1D21">Estado: sin permiso (403/404) (PERM)</text>
+<g>
+<text x="16" y="70.76" font-size="18" font-weight="700" fill="#1A1D21" >Panel de administración</text>
+<rect x="16" y="90" width="343" height="104" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" stroke-dasharray="6 3" />
+<rect x="16" y="90" width="6" height="104" fill="#4B5563" />
+<rect x="30" y="98" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="110.02" font-size="11" font-weight="600" fill="#1A1D21" >AVISO</text>
+<text x="351" y="108.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=alert</text>
+<text x="30" y="135.48" font-size="14" font-weight="400" fill="#1A1D21" >No tienes permiso para esta sección. Un</text>
+<text x="30" y="155.08" font-size="14" font-weight="400" fill="#1A1D21" >recurso inexistente o ajeno muestra el</text>
+<text x="30" y="174.68" font-size="14" font-weight="400" fill="#1A1D21" >mismo mensaje (404).</text>
+<rect x="310" y="82" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="91.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-16</text>
+<rect x="16" y="210" width="343" height="44" fill="#4338CA" rx="8" />
+<text x="187.5" y="234.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Ir a mi inicio</text>
+<text x="16" y="266.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-048 / PAN-049</text>
+</g>
+</g>
+<g id="PAN-030-estado-5" data-name="Estado: sin conexión (OFF)" transform="translate(435,1182)">
+<rect x="0" y="0" width="375" height="583" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5" rx="12"/>
+<rect x="0" y="0" width="375" height="36" fill="#E0E4FF" rx="12"/>
+<text x="14" y="23" font-size="14" font-weight="700" fill="#1A1D21">Estado: sin conexión (OFF)</text>
+<g>
+<text x="16" y="70.76" font-size="18" font-weight="700" fill="#1A1D21" >Panel de administración</text>
+<rect x="16" y="90" width="343" height="124" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" stroke-dasharray="6 3" />
+<rect x="16" y="90" width="6" height="124" fill="#4B5563" />
+<rect x="30" y="98" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="110.02" font-size="11" font-weight="600" fill="#1A1D21" >AVISO</text>
+<text x="351" y="108.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=status</text>
+<text x="30" y="135.48" font-size="14" font-weight="400" fill="#1A1D21" >Sin conexión. Algunos datos pueden estar</text>
+<text x="30" y="155.08" font-size="14" font-weight="400" fill="#1A1D21" >desactualizados. Las acciones que</text>
+<text x="30" y="174.68" font-size="14" font-weight="400" fill="#1A1D21" >escriben datos (enviar, guardar,</text>
+<text x="30" y="194.28" font-size="14" font-weight="400" fill="#1A1D21" >iniciar) exigen conexión.</text>
+<rect x="310" y="82" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="91.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-30</text>
+<text x="16" y="241.48" font-size="14" font-weight="400" fill="#1A1D21" >Tu nivel de acceso: Moderador (texto, no</text>
+<text x="16" y="261.08" font-size="14" font-weight="400" fill="#1A1D21" >solo color).</text>
+<rect x="16" y="285" width="163.5" height="92" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="30" y="321.6" font-size="30" font-weight="700" fill="#1A1D21" >128</text>
+<text x="30" y="351.66" font-size="13" font-weight="400" fill="#4B5563" >Usuarios</text>
+<rect x="195.5" y="285" width="163.5" height="92" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="209.5" y="321.6" font-size="30" font-weight="700" fill="#1A1D21" >412</text>
+<text x="209.5" y="351.66" font-size="13" font-weight="400" fill="#4B5563" >Metas</text>
+<rect x="16" y="393" width="163.5" height="92" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="30" y="429.6" font-size="30" font-weight="700" fill="#1A1D21" >905</text>
+<text x="30" y="459.66" font-size="13" font-weight="400" fill="#4B5563" >Evidencias</text>
+<text x="30" y="477.86" font-size="13" font-weight="400" fill="#4B5563" >evaluadas</text>
+<rect x="195.5" y="393" width="163.5" height="92" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="209.5" y="429.6" font-size="30" font-weight="700" fill="#1A1D21" >2</text>
+<text x="209.5" y="459.66" font-size="13" font-weight="400" fill="#4B5563" >En Error</text>
+<text x="209.5" y="477.86" font-size="13" font-weight="400" fill="#4B5563" >persistente</text>
+<rect x="16" y="501" width="122" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="77" y="525.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Reintentar</text>
+<text x="16" y="557.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-054</text>
+</g>
+</g>
+<text x="20" y="1831" font-size="11" fill="#4B5563">Componentes: COMP-16, COMP-22, COMP-30 · Navegación: PAN-048, PAN-049, PAN-053, PAN-054</text>
+<text x="20" y="1849" font-size="11" fill="#4B5563">Wireframe de baja fidelidad (v0.1, 2026-11-02, disenador-ui-ux). Sin color de marca: gris con acento indigo.</text>
+</svg>

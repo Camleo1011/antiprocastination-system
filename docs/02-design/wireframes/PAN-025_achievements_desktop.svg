@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1212" viewBox="0 0 1280 1212" role="img" aria-labelledby="t d" data-pan="PAN-025" data-viewport="desktop" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-025 Logros — wireframe desktop</title>
+<desc id="d">Wireframe de baja fidelidad de PAN-025 (Logros), escritorio 1280 px. Ruta /perfil/logros, rol cliente. CU CU-017, CU-026. Estructura, orden de foco numerado (3 elementos), regiones ARIA (banner, main, navigation), componentes COMP-21, COMP-27 y navegación hacia otras pantallas. Estados: CAR VAC ERR OFF PERM 18+.</desc>
+<rect width="1280" height="1212" fill="#FFFFFF"/>
+<g id="pantalla" data-name="Pantalla PAN-025 desktop">
+<rect x="0" y="0" width="1280" height="800" fill="#F5F7FA" stroke="#8D97A8" stroke-width="1" />
+<rect x="0" y="80" width="220" height="720" fill="#FFFFFF" />
+<line x1="220" y1="80" x2="220" y2="800" stroke="#D7DDE8" stroke-width="1"/>
+<rect x="0" y="0" width="1280" height="24" fill="#E0E4FF" />
+<text x="10" y="14.02" font-size="11" font-weight="600" fill="#1A1D21" >Saltar al contenido principal (visible al recibir el foco)</text>
+<g class="foco" data-name="foco 1"><circle cx="1264" cy="12" r="9" fill="#4338CA"/><text x="1264" y="16" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text></g>
+<g id="header" data-name="Cabecera (banner)">
+<rect x="0" y="24" width="1280" height="56" fill="#FFFFFF" />
+<line x1="0" y1="80" x2="1280" y2="80" stroke="#D7DDE8" stroke-width="1"/>
+<text x="24" y="55.76" font-size="18" font-weight="700" fill="#4338CA" >FocusStrike</text>
+<rect x="1159" y="30" width="105" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="1211.5" y="54.48" font-size="14" font-weight="600" fill="#1A1D21" text-anchor="middle" >Usuario ▾</text>
+<g class="foco" data-name="foco 2"><circle cx="1161" cy="32" r="9" fill="#4338CA"/><text x="1161" y="36" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text></g>
+<rect x="1215" y="20" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="1219" y="29.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-21</text>
+<rect x="0" y="24" width="1280" height="56" fill="none" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="640" y="36.2" font-size="10" font-weight="600" fill="#4338CA" text-anchor="middle" >‹banner›</text>
+</g>
+<g id="nav" data-name="Navegación principal">
+<rect x="12" y="92" width="196" height="44" fill="#FFFFFF" rx="8" />
+<text x="28" y="116.48" font-size="14" font-weight="400" fill="#1A1D21" >Inicio</text>
+<rect x="12" y="144" width="196" height="44" fill="#FFFFFF" rx="8" />
+<text x="28" y="168.48" font-size="14" font-weight="400" fill="#1A1D21" >Agenda</text>
+<rect x="12" y="196" width="196" height="44" fill="#FFFFFF" rx="8" />
+<text x="28" y="220.48" font-size="14" font-weight="400" fill="#1A1D21" >Metas</text>
+<rect x="12" y="248" width="196" height="44" fill="#FFFFFF" rx="8" />
+<text x="28" y="272.48" font-size="14" font-weight="400" fill="#1A1D21" >Ranking</text>
+<rect x="12" y="300" width="196" height="44" fill="#E0E4FF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="28" y="324.48" font-size="14" font-weight="700" fill="#1A1D21" >Perfil  (página actual)</text>
+<g class="foco" data-name="foco 3"><circle cx="14" cy="94" r="9" fill="#4338CA"/><text x="14" y="98" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text></g>
+<text x="110" y="364.2" font-size="10" font-weight="600" fill="#4338CA" text-anchor="middle" >‹navigation: Principal›</text>
+<rect x="157" y="76" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="161" y="85.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-21</text>
+</g>
+<g id="main" data-name="Contenido principal (main)">
+<text x="244" y="136.6" font-size="30" font-weight="700" fill="#1A1D21" >Logros</text>
+<text x="244" y="176.48" font-size="14" font-weight="400" fill="#4B5563" >Los logros no dan puntos ni afectan el ranking.</text>
+<rect x="244" y="200" width="326.667" height="71" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="258" y="225.12" font-size="16" font-weight="700" fill="#1A1D21" >Primer paso</text>
+<text x="258" y="249.48" font-size="14" font-weight="400" fill="#1A1D21" >Obtenido 20/10/2026</text>
+<rect x="513.667" y="194" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="517.667" y="203.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-27</text>
+<rect x="586.667" y="200" width="326.667" height="71" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="600.667" y="225.12" font-size="16" font-weight="700" fill="#1A1D21" >Constante</text>
+<text x="600.667" y="249.48" font-size="14" font-weight="400" fill="#1A1D21" >Bloqueado · racha de 7 días</text>
+<rect x="856.333" y="194" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="860.333" y="203.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-27</text>
+<rect x="929.333" y="200" width="326.667" height="71" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="943.333" y="225.12" font-size="16" font-weight="700" fill="#1A1D21" >Imparable</text>
+<text x="943.333" y="249.48" font-size="14" font-weight="400" fill="#1A1D21" >Bloqueado · racha de 30 días</text>
+<rect x="1199" y="194" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="1203" y="203.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-27</text>
+<rect x="244" y="287" width="326.667" height="71" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="258" y="312.12" font-size="16" font-weight="700" fill="#1A1D21" >Impecable</text>
+<text x="258" y="336.48" font-size="14" font-weight="400" fill="#1A1D21" >Bloqueado · condición escrita</text>
+<rect x="513.667" y="281" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="517.667" y="290.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-27</text>
+<rect x="586.667" y="287" width="326.667" height="71" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="600.667" y="312.12" font-size="16" font-weight="700" fill="#1A1D21" >Segunda oportunidad</text>
+<text x="600.667" y="336.48" font-size="14" font-weight="400" fill="#1A1D21" >Obtenido 02/11/2026</text>
+<rect x="856.333" y="281" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="860.333" y="290.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-27</text>
+<rect x="929.333" y="287" width="326.667" height="71" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="943.333" y="312.12" font-size="16" font-weight="700" fill="#1A1D21" >Meta cumplida</text>
+<text x="943.333" y="336.48" font-size="14" font-weight="400" fill="#1A1D21" >Bloqueado</text>
+<rect x="1199" y="281" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="1203" y="290.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-27</text>
+<rect x="244" y="374" width="326.667" height="71" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="258" y="399.12" font-size="16" font-weight="700" fill="#1A1D21" >Mil puntos</text>
+<text x="258" y="423.48" font-size="14" font-weight="400" fill="#1A1D21" >Obtenido 30/10/2026</text>
+<rect x="513.667" y="368" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="517.667" y="377.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-27</text>
+<rect x="236" y="100" width="1028" height="363" fill="none" rx="4" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="240" y="95.2" font-size="10" font-weight="600" fill="#4338CA" >‹main›</text>
+</g>
+</g>
+<rect x="0" y="824" width="1280" height="388" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1" />
+<text x="24" y="845.48" font-size="14" font-weight="700" fill="#1A1D21" >Anotaciones — PAN-025 (escritorio 1280 px)</text>
+<text x="24" y="871.84" font-size="12" font-weight="700" fill="#4338CA" >Ficha</text>
+<text x="24" y="889.84" font-size="12" font-weight="400" fill="#1A1D21" >PAN-025 · Logros</text>
+<text x="24" y="906.84" font-size="12" font-weight="400" fill="#1A1D21" >Ruta: /perfil/logros · Rol: cliente</text>
+<text x="24" y="923.84" font-size="12" font-weight="400" fill="#1A1D21" >CU: CU-017, CU-026</text>
+<text x="24" y="940.84" font-size="12" font-weight="400" fill="#1A1D21" >Layout: APP</text>
+<text x="442.667" y="871.84" font-size="12" font-weight="700" fill="#4338CA" >Orden de foco (Tab)</text>
+<text x="442.667" y="889.84" font-size="12" font-weight="400" fill="#1A1D21" >1  Saltar al contenido</text>
+<text x="442.667" y="906.84" font-size="12" font-weight="400" fill="#1A1D21" >2  Menú de usuario (Cerrar sesión, Pomodoro, Preferencias)</text>
+<text x="442.667" y="923.84" font-size="12" font-weight="400" fill="#1A1D21" >3  Navegación principal (Inicio, Agenda, Metas, Ranking,</text>
+<text x="442.667" y="939.8" font-size="12" font-weight="400" fill="#1A1D21" >Perfil)</text>
+<text x="861.333" y="871.84" font-size="12" font-weight="700" fill="#4338CA" >Regiones / landmarks ARIA</text>
+<text x="861.333" y="889.84" font-size="12" font-weight="400" fill="#1A1D21" >banner</text>
+<text x="861.333" y="906.84" font-size="12" font-weight="400" fill="#1A1D21" >main</text>
+<text x="861.333" y="923.84" font-size="12" font-weight="400" fill="#1A1D21" >navigation</text>
+<text x="861.333" y="959.84" font-size="12" font-weight="700" fill="#4338CA" >Componentes</text>
+<text x="861.333" y="977.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-21 Navegación</text>
+<text x="861.333" y="994.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-27 Tarjeta de logro</text>
+<text x="442.667" y="975.84" font-size="12" font-weight="700" fill="#4338CA" >Endpoints (OpenAPI)</text>
+<text x="442.667" y="993.84" font-size="12" font-weight="400" fill="#1A1D21" >EP-010</text>
+<text x="24" y="977.84" font-size="12" font-weight="700" fill="#4338CA" >Navegación (acción → destino)</text>
+<text x="24" y="995.84" font-size="12" font-weight="400" fill="#1A1D21" >(sin salidas propias)</text>
+<text x="442.667" y="1027.84" font-size="12" font-weight="700" fill="#4338CA" >Estados diseñados</text>
+<text x="442.667" y="1045.84" font-size="12" font-weight="400" fill="#1A1D21" >CAR: Cargando</text>
+<text x="442.667" y="1062.84" font-size="12" font-weight="400" fill="#1A1D21" >VAC: Vacío</text>
+<text x="442.667" y="1079.84" font-size="12" font-weight="400" fill="#1A1D21" >ERR: Error recuperable</text>
+<text x="442.667" y="1096.84" font-size="12" font-weight="400" fill="#1A1D21" >OFF: Sin conexión</text>
+<text x="442.667" y="1113.84" font-size="12" font-weight="400" fill="#1A1D21" >PERM: Sin permiso (403/404)</text>
+<text x="442.667" y="1130.84" font-size="12" font-weight="400" fill="#1A1D21" >18+: 18+ pendiente</text>
+<text x="442.667" y="1147.84" font-size="12" font-weight="400" fill="#1A1D21" >Ver PAN-025_logros_estados.svg</text>
+<text x="24" y="1029.84" font-size="12" font-weight="700" fill="#4338CA" >Notas de diseño</text>
+<text x="24" y="1047.84" font-size="12" font-weight="400" fill="#1A1D21" >Bloqueado = ícono de candado + texto + condición; nunca</text>
+<text x="24" y="1063.8" font-size="12" font-weight="400" fill="#1A1D21" >solo atenuado.</text>
+<text x="24" y="1190.2" font-size="10" font-weight="400" fill="#4B5563" >Leyenda: círculo índigo = orden de foco · recuadro punteado = landmark ARIA · etiqueta gris = componente · → PAN = navegación</text>
+</svg>

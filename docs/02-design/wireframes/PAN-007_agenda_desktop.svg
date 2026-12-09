@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1320" viewBox="0 0 1280 1320" role="img" aria-labelledby="t d" data-pan="PAN-007" data-viewport="desktop" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-007 Agenda — wireframe desktop</title>
+<desc id="d">Wireframe de baja fidelidad de PAN-007 (Agenda), escritorio 1280 px. Ruta /agenda, rol cliente. CU CU-010. Estructura, orden de foco numerado (11 elementos), regiones ARIA (banner, main, navigation), componentes COMP-06, COMP-19, COMP-21, COMP-25 y navegación hacia otras pantallas. Estados: CAR VAC ERR OFF VAL PERM 18+.</desc>
+<rect width="1280" height="1320" fill="#FFFFFF"/>
+<g id="pantalla" data-name="Pantalla PAN-007 desktop">
+<rect x="0" y="0" width="1280" height="852" fill="#F5F7FA" stroke="#8D97A8" stroke-width="1" />
+<rect x="0" y="80" width="220" height="772" fill="#FFFFFF" />
+<line x1="220" y1="80" x2="220" y2="852" stroke="#D7DDE8" stroke-width="1"/>
+<rect x="0" y="0" width="1280" height="24" fill="#E0E4FF" />
+<text x="10" y="14.02" font-size="11" font-weight="600" fill="#1A1D21" >Saltar al contenido principal (visible al recibir el foco)</text>
+<g class="foco" data-name="foco 1"><circle cx="1264" cy="12" r="9" fill="#4338CA"/><text x="1264" y="16" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text></g>
+<g id="header" data-name="Cabecera (banner)">
+<rect x="0" y="24" width="1280" height="56" fill="#FFFFFF" />
+<line x1="0" y1="80" x2="1280" y2="80" stroke="#D7DDE8" stroke-width="1"/>
+<text x="24" y="55.76" font-size="18" font-weight="700" fill="#4338CA" >FocusStrike</text>
+<rect x="1159" y="30" width="105" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="1211.5" y="54.48" font-size="14" font-weight="600" fill="#1A1D21" text-anchor="middle" >Usuario ▾</text>
+<g class="foco" data-name="foco 2"><circle cx="1161" cy="32" r="9" fill="#4338CA"/><text x="1161" y="36" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text></g>
+<rect x="1215" y="20" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="1219" y="29.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-21</text>
+<rect x="0" y="24" width="1280" height="56" fill="none" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="640" y="36.2" font-size="10" font-weight="600" fill="#4338CA" text-anchor="middle" >‹banner›</text>
+</g>
+<g id="nav" data-name="Navegación principal">
+<rect x="12" y="92" width="196" height="44" fill="#FFFFFF" rx="8" />
+<text x="28" y="116.48" font-size="14" font-weight="400" fill="#1A1D21" >Inicio</text>
+<rect x="12" y="144" width="196" height="44" fill="#E0E4FF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="28" y="168.48" font-size="14" font-weight="700" fill="#1A1D21" >Agenda  (página actual)</text>
+<rect x="12" y="196" width="196" height="44" fill="#FFFFFF" rx="8" />
+<text x="28" y="220.48" font-size="14" font-weight="400" fill="#1A1D21" >Metas</text>
+<rect x="12" y="248" width="196" height="44" fill="#FFFFFF" rx="8" />
+<text x="28" y="272.48" font-size="14" font-weight="400" fill="#1A1D21" >Ranking</text>
+<rect x="12" y="300" width="196" height="44" fill="#FFFFFF" rx="8" />
+<text x="28" y="324.48" font-size="14" font-weight="400" fill="#1A1D21" >Perfil</text>
+<g class="foco" data-name="foco 3"><circle cx="14" cy="94" r="9" fill="#4338CA"/><text x="14" y="98" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text></g>
+<text x="110" y="364.2" font-size="10" font-weight="600" fill="#4338CA" text-anchor="middle" >‹navigation: Principal›</text>
+<rect x="157" y="76" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="161" y="85.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-21</text>
+</g>
+<g id="main" data-name="Contenido principal (main)">
+<text x="244" y="136.6" font-size="30" font-weight="700" fill="#1A1D21" >Agenda</text>
+<text x="244" y="174.84" font-size="12" font-weight="600" fill="#4B5563" >Mes: noviembre 2026</text>
+<rect x="244" y="183" width="329.333" height="40" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="254" y="204.66" font-size="13" font-weight="400" fill="#4B5563" >Todos</text>
+<text x="563.333" y="204.66" font-size="13" font-weight="400" fill="#1A1D21" text-anchor="end" >▾</text>
+<g class="foco" data-name="foco 4"><circle cx="246" cy="185" r="9" fill="#4338CA"/><text x="246" y="189" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text></g>
+<text x="585.333" y="174.84" font-size="12" font-weight="600" fill="#4B5563" >Estado</text>
+<rect x="585.333" y="183" width="329.333" height="40" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="595.333" y="204.66" font-size="13" font-weight="400" fill="#4B5563" >Todos</text>
+<text x="904.667" y="204.66" font-size="13" font-weight="400" fill="#1A1D21" text-anchor="end" >▾</text>
+<g class="foco" data-name="foco 5"><circle cx="587.333" cy="185" r="9" fill="#4338CA"/><text x="587.333" y="189" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text></g>
+<text x="926.667" y="174.84" font-size="12" font-weight="600" fill="#4B5563" >Meta</text>
+<rect x="926.667" y="183" width="329.333" height="40" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="936.667" y="204.66" font-size="13" font-weight="400" fill="#4B5563" >Todos</text>
+<text x="1246" y="204.66" font-size="13" font-weight="400" fill="#1A1D21" text-anchor="end" >▾</text>
+<g class="foco" data-name="foco 6"><circle cx="928.667" cy="185" r="9" fill="#4338CA"/><text x="928.667" y="189" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text></g>
+<rect x="1207" y="151" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="1211" y="160.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-25</text>
+<rect x="244" y="239" width="155" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="321.5" y="263.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >‹ Mes anterior</text>
+<g class="foco" data-name="foco 7"><circle cx="246" cy="241" r="9" fill="#4338CA"/><text x="246" y="245" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text></g>
+<rect x="411" y="239" width="120" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="471" y="263.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Hoy</text>
+<g class="foco" data-name="foco 8"><circle cx="413" cy="241" r="9" fill="#4338CA"/><text x="413" y="245" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">8</text></g>
+<rect x="543" y="239" width="164" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="625" y="263.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Mes siguiente ›</text>
+<g class="foco" data-name="foco 9"><circle cx="545" cy="241" r="9" fill="#4338CA"/><text x="545" y="245" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">9</text></g>
+<text x="314.571" y="308.84" font-size="12" font-weight="700" fill="#4B5563" text-anchor="middle" >Lun</text>
+<text x="459.714" y="308.84" font-size="12" font-weight="700" fill="#4B5563" text-anchor="middle" >Mar</text>
+<text x="604.857" y="308.84" font-size="12" font-weight="700" fill="#4B5563" text-anchor="middle" >Mié</text>
+<text x="750" y="308.84" font-size="12" font-weight="700" fill="#4B5563" text-anchor="middle" >Jue</text>
+<text x="895.143" y="308.84" font-size="12" font-weight="700" fill="#4B5563" text-anchor="middle" >Vie</text>
+<text x="1040.29" y="308.84" font-size="12" font-weight="700" fill="#4B5563" text-anchor="middle" >Sáb</text>
+<text x="1185.43" y="308.84" font-size="12" font-weight="700" fill="#4B5563" text-anchor="middle" >Dom</text>
+<rect x="244" y="319" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="250" y="332.84" font-size="12" font-weight="700" fill="#1A1D21" >1</text>
+<rect x="248" y="343" width="133.143" height="16" fill="#E0E4FF" rx="3" stroke="#4338CA" stroke-width="1" />
+<text x="251" y="352.2" font-size="10" font-weight="400" fill="#1A1D21" >09:00 Estudiar [Pend.]</text>
+<rect x="389.143" y="319" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="395.143" y="332.84" font-size="12" font-weight="700" fill="#1A1D21" >2</text>
+<rect x="534.286" y="319" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="540.286" y="332.84" font-size="12" font-weight="700" fill="#1A1D21" >3</text>
+<rect x="679.429" y="319" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="685.429" y="332.84" font-size="12" font-weight="700" fill="#1A1D21" >4</text>
+<rect x="824.571" y="319" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="830.571" y="332.84" font-size="12" font-weight="700" fill="#1A1D21" >5</text>
+<rect x="828.571" y="343" width="133.143" height="16" fill="#E0E4FF" rx="3" stroke="#4338CA" stroke-width="1" />
+<text x="831.571" y="352.2" font-size="10" font-weight="400" fill="#1A1D21" >09:00 Estudiar [Pend.]</text>
+<rect x="969.714" y="319" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="975.714" y="332.84" font-size="12" font-weight="700" fill="#1A1D21" >6</text>
+<rect x="1114.86" y="319" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="1120.86" y="332.84" font-size="12" font-weight="700" fill="#1A1D21" >7</text>
+<rect x="244" y="393" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="250" y="406.84" font-size="12" font-weight="700" fill="#1A1D21" >8</text>
+<rect x="389.143" y="393" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="395.143" y="406.84" font-size="12" font-weight="700" fill="#1A1D21" >9</text>
+<rect x="393.143" y="417" width="133.143" height="16" fill="#E0E4FF" rx="3" stroke="#4338CA" stroke-width="1" />
+<text x="396.143" y="426.2" font-size="10" font-weight="400" fill="#1A1D21" >09:00 Estudiar [Pend.]</text>
+<rect x="534.286" y="393" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="540.286" y="406.84" font-size="12" font-weight="700" fill="#1A1D21" >10</text>
+<rect x="679.429" y="393" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="685.429" y="406.84" font-size="12" font-weight="700" fill="#1A1D21" >11</text>
+<rect x="824.571" y="393" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="830.571" y="406.84" font-size="12" font-weight="700" fill="#1A1D21" >12</text>
+<rect x="969.714" y="393" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="975.714" y="406.84" font-size="12" font-weight="700" fill="#1A1D21" >13</text>
+<rect x="973.714" y="417" width="133.143" height="16" fill="#E0E4FF" rx="3" stroke="#4338CA" stroke-width="1" />
+<text x="976.714" y="426.2" font-size="10" font-weight="400" fill="#1A1D21" >09:00 Estudiar [Pend.]</text>
+<rect x="1114.86" y="393" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="1120.86" y="406.84" font-size="12" font-weight="700" fill="#1A1D21" >14</text>
+<rect x="244" y="467" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="250" y="480.84" font-size="12" font-weight="700" fill="#1A1D21" >15</text>
+<rect x="389.143" y="467" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="395.143" y="480.84" font-size="12" font-weight="700" fill="#1A1D21" >16</text>
+<rect x="534.286" y="467" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="540.286" y="480.84" font-size="12" font-weight="700" fill="#1A1D21" >17</text>
+<rect x="538.286" y="491" width="133.143" height="16" fill="#E0E4FF" rx="3" stroke="#4338CA" stroke-width="1" />
+<text x="541.286" y="500.2" font-size="10" font-weight="400" fill="#1A1D21" >09:00 Estudiar [Pend.]</text>
+<rect x="679.429" y="467" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="685.429" y="480.84" font-size="12" font-weight="700" fill="#1A1D21" >18</text>
+<rect x="824.571" y="467" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="830.571" y="480.84" font-size="12" font-weight="700" fill="#1A1D21" >19</text>
+<rect x="969.714" y="467" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="975.714" y="480.84" font-size="12" font-weight="700" fill="#1A1D21" >20</text>
+<rect x="1114.86" y="467" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="1120.86" y="480.84" font-size="12" font-weight="700" fill="#1A1D21" >21</text>
+<rect x="1118.86" y="491" width="133.143" height="16" fill="#E0E4FF" rx="3" stroke="#4338CA" stroke-width="1" />
+<text x="1121.86" y="500.2" font-size="10" font-weight="400" fill="#1A1D21" >09:00 Estudiar [Pend.]</text>
+<rect x="244" y="541" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="250" y="554.84" font-size="12" font-weight="700" fill="#1A1D21" >22</text>
+<rect x="389.143" y="541" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="395.143" y="554.84" font-size="12" font-weight="700" fill="#1A1D21" >23</text>
+<rect x="534.286" y="541" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="540.286" y="554.84" font-size="12" font-weight="700" fill="#1A1D21" >24</text>
+<rect x="679.429" y="541" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="685.429" y="554.84" font-size="12" font-weight="700" fill="#1A1D21" >25</text>
+<rect x="683.429" y="565" width="133.143" height="16" fill="#E0E4FF" rx="3" stroke="#4338CA" stroke-width="1" />
+<text x="686.429" y="574.2" font-size="10" font-weight="400" fill="#1A1D21" >09:00 Estudiar [Pend.]</text>
+<rect x="824.571" y="541" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="830.571" y="554.84" font-size="12" font-weight="700" fill="#1A1D21" >26</text>
+<rect x="969.714" y="541" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="975.714" y="554.84" font-size="12" font-weight="700" fill="#1A1D21" >27</text>
+<rect x="1114.86" y="541" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="1120.86" y="554.84" font-size="12" font-weight="700" fill="#1A1D21" >28</text>
+<rect x="244" y="615" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="250" y="628.84" font-size="12" font-weight="700" fill="#1A1D21" >29</text>
+<rect x="248" y="639" width="133.143" height="16" fill="#E0E4FF" rx="3" stroke="#4338CA" stroke-width="1" />
+<text x="251" y="648.2" font-size="10" font-weight="400" fill="#1A1D21" >09:00 Estudiar [Pend.]</text>
+<rect x="389.143" y="615" width="141.143" height="70" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.2" />
+<text x="395.143" y="628.84" font-size="12" font-weight="700" fill="#1A1D21" >30</text>
+<g class="foco" data-name="foco 10"><circle cx="246" cy="321" r="9" fill="#4338CA"/><text x="246" y="325" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">10</text></g>
+<rect x="1151" y="279" width="105" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="1155" y="288.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-19 + COMP-06</text>
+<text x="244" y="714.84" font-size="12" font-weight="400" fill="#4B5563" >Cada submeta: franja de color de su meta + nombre de la meta + estado en texto con ícono (BR-031). Vista de lista alternativa en escritorio. Rango</text>
+<text x="244" y="731.64" font-size="12" font-weight="400" fill="#4B5563" >máximo 93 días.</text>
+<text x="262" y="777.48" font-size="14" font-weight="600" fill="#4338CA" >Abrir una submeta</text>
+<line x1="262" y1="784" x2="406" y2="784" stroke="#4338CA"/>
+<g class="foco" data-name="foco 11"><circle cx="252" cy="775" r="9" fill="#4338CA"/><text x="252" y="779" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">11</text></g>
+<text x="262" y="797.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-018</text>
+<rect x="236" y="100" width="1028" height="730" fill="none" rx="4" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="240" y="95.2" font-size="10" font-weight="600" fill="#4338CA" >‹main›</text>
+</g>
+</g>
+<rect x="0" y="876" width="1280" height="444" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1" />
+<text x="24" y="897.48" font-size="14" font-weight="700" fill="#1A1D21" >Anotaciones — PAN-007 (escritorio 1280 px)</text>
+<text x="24" y="923.84" font-size="12" font-weight="700" fill="#4338CA" >Ficha</text>
+<text x="24" y="941.84" font-size="12" font-weight="400" fill="#1A1D21" >PAN-007 · Agenda</text>
+<text x="24" y="958.84" font-size="12" font-weight="400" fill="#1A1D21" >Ruta: /agenda · Rol: cliente</text>
+<text x="24" y="975.84" font-size="12" font-weight="400" fill="#1A1D21" >CU: CU-010</text>
+<text x="24" y="992.84" font-size="12" font-weight="400" fill="#1A1D21" >Layout: APP</text>
+<text x="442.667" y="923.84" font-size="12" font-weight="700" fill="#4338CA" >Orden de foco (Tab)</text>
+<text x="442.667" y="941.84" font-size="12" font-weight="400" fill="#1A1D21" >1  Saltar al contenido</text>
+<text x="442.667" y="958.84" font-size="12" font-weight="400" fill="#1A1D21" >2  Menú de usuario (Cerrar sesión, Pomodoro, Preferencias)</text>
+<text x="442.667" y="975.84" font-size="12" font-weight="400" fill="#1A1D21" >3  Navegación principal (Inicio, Agenda, Metas, Ranking,</text>
+<text x="442.667" y="991.8" font-size="12" font-weight="400" fill="#1A1D21" >Perfil)</text>
+<text x="442.667" y="1008.84" font-size="12" font-weight="400" fill="#1A1D21" >4  Mes: noviembre 2026</text>
+<text x="442.667" y="1025.84" font-size="12" font-weight="400" fill="#1A1D21" >5  Estado</text>
+<text x="442.667" y="1042.84" font-size="12" font-weight="400" fill="#1A1D21" >6  Meta</text>
+<text x="442.667" y="1059.84" font-size="12" font-weight="400" fill="#1A1D21" >7  ‹ Mes anterior</text>
+<text x="442.667" y="1076.84" font-size="12" font-weight="400" fill="#1A1D21" >8  Hoy</text>
+<text x="442.667" y="1093.84" font-size="12" font-weight="400" fill="#1A1D21" >9  Mes siguiente ›</text>
+<text x="442.667" y="1110.84" font-size="12" font-weight="400" fill="#1A1D21" >10  Cuadrícula mensual (flechas)</text>
+<text x="442.667" y="1127.84" font-size="12" font-weight="400" fill="#1A1D21" >11  Abrir una submeta</text>
+<text x="861.333" y="923.84" font-size="12" font-weight="700" fill="#4338CA" >Regiones / landmarks ARIA</text>
+<text x="861.333" y="941.84" font-size="12" font-weight="400" fill="#1A1D21" >banner</text>
+<text x="861.333" y="958.84" font-size="12" font-weight="400" fill="#1A1D21" >main</text>
+<text x="861.333" y="975.84" font-size="12" font-weight="400" fill="#1A1D21" >navigation</text>
+<text x="861.333" y="1011.84" font-size="12" font-weight="700" fill="#4338CA" >Componentes</text>
+<text x="861.333" y="1029.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-06 Tarjeta de submeta (reloj y estado)</text>
+<text x="861.333" y="1046.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-19 Tarjeta de meta</text>
+<text x="861.333" y="1063.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-21 Navegación</text>
+<text x="861.333" y="1080.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-25 Filtros y paginación</text>
+<text x="24" y="1029.84" font-size="12" font-weight="700" fill="#4338CA" >Endpoints (OpenAPI)</text>
+<text x="24" y="1047.84" font-size="12" font-weight="400" fill="#1A1D21" >EP-029, EP-030</text>
+<text x="24" y="1081.84" font-size="12" font-weight="700" fill="#4338CA" >Navegación (acción → destino)</text>
+<text x="24" y="1099.84" font-size="12" font-weight="400" fill="#1A1D21" >Abrir una submeta → PAN-018 Detalle de submeta</text>
+<text x="861.333" y="1117.84" font-size="12" font-weight="700" fill="#4338CA" >Estados diseñados</text>
+<text x="861.333" y="1135.84" font-size="12" font-weight="400" fill="#1A1D21" >CAR: Cargando</text>
+<text x="861.333" y="1152.84" font-size="12" font-weight="400" fill="#1A1D21" >VAC: Vacío</text>
+<text x="861.333" y="1169.84" font-size="12" font-weight="400" fill="#1A1D21" >ERR: Error recuperable</text>
+<text x="861.333" y="1186.84" font-size="12" font-weight="400" fill="#1A1D21" >OFF: Sin conexión</text>
+<text x="861.333" y="1203.84" font-size="12" font-weight="400" fill="#1A1D21" >VAL: Validación (422)</text>
+<text x="861.333" y="1220.84" font-size="12" font-weight="400" fill="#1A1D21" >PERM: Sin permiso (403/404)</text>
+<text x="861.333" y="1237.84" font-size="12" font-weight="400" fill="#1A1D21" >18+: 18+ pendiente</text>
+<text x="861.333" y="1254.84" font-size="12" font-weight="400" fill="#1A1D21" >Ver PAN-007_agenda_estados.svg</text>
+<text x="24" y="1298.2" font-size="10" font-weight="400" fill="#4B5563" >Leyenda: círculo índigo = orden de foco · recuadro punteado = landmark ARIA · etiqueta gris = componente · → PAN = navegación</text>
+</svg>

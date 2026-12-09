@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="2387" viewBox="0 0 375 2387" role="img" aria-labelledby="t d" data-pan="PAN-017" data-viewport="movil" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-017 Editar meta — wireframe movil</title>
+<desc id="d">Wireframe de baja fidelidad de PAN-017 (Editar meta), móvil 375 px. Ruta /metas/:id/editar, rol cliente. CU CU-008a, CU-032, CU-006. Estructura, orden de foco numerado (12 elementos), regiones ARIA (banner, form: Datos, form: Fechas y horario (bloqueados si hay submetas iniciadas), group: Desglose manual (si aplica), main, navigation), componentes COMP-02, COMP-03, COMP-16, COMP-21 y navegación hacia otras pantallas. Estados: VAL CONF IA-OFF IA-WAIT ERR OFF OK PERM 18+.</desc>
+<rect width="375" height="2387" fill="#FFFFFF"/>
+<g id="pantalla" data-name="Pantalla PAN-017 movil">
+<rect x="0" y="0" width="375" height="1241" fill="#F5F7FA" stroke="#8D97A8" stroke-width="1" />
+<rect x="0" y="0" width="375" height="24" fill="#E0E4FF" />
+<text x="10" y="14.02" font-size="11" font-weight="600" fill="#1A1D21" >Saltar al contenido principal (visible al recibir el foco)</text>
+<g class="foco" data-name="foco 1"><circle cx="359" cy="12" r="9" fill="#4338CA"/><text x="359" y="16" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text></g>
+<g id="header" data-name="Cabecera (banner)">
+<rect x="0" y="24" width="375" height="56" fill="#FFFFFF" />
+<line x1="0" y1="80" x2="375" y2="80" stroke="#D7DDE8" stroke-width="1"/>
+<text x="16" y="55.76" font-size="18" font-weight="700" fill="#4338CA" >FocusStrike</text>
+<rect x="254" y="30" width="105" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="306.5" y="54.48" font-size="14" font-weight="600" fill="#1A1D21" text-anchor="middle" >Usuario ▾</text>
+<g class="foco" data-name="foco 2"><circle cx="256" cy="32" r="9" fill="#4338CA"/><text x="256" y="36" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text></g>
+<rect x="310" y="20" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="29.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-21</text>
+<rect x="0" y="24" width="375" height="56" fill="none" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="110" y="36.2" font-size="10" font-weight="600" fill="#4338CA" text-anchor="middle" >‹banner›</text>
+</g>
+<g id="main" data-name="Contenido principal (main)">
+<text x="16" y="123.68" font-size="24" font-weight="700" fill="#1A1D21" >Editar meta</text>
+<rect x="16" y="150" width="343" height="85" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" stroke-dasharray="6 3" />
+<rect x="16" y="150" width="6" height="85" fill="#4B5563" />
+<rect x="30" y="158" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="170.02" font-size="11" font-weight="600" fill="#1A1D21" >AVISO</text>
+<text x="30" y="195.48" font-size="14" font-weight="400" fill="#1A1D21" >Al cambiar días, tiempo, fechas u</text>
+<text x="30" y="215.08" font-size="14" font-weight="400" fill="#1A1D21" >horario se regenerarán las submetas.</text>
+<rect x="310" y="142" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="151.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-16</text>
+<text x="26" y="280.48" font-size="14" font-weight="600" fill="#1A1D21" >Nombre de la meta *</text>
+<text x="292" y="280.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">nombre</text>
+<rect x="26" y="291" width="323" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="38" y="315.48" font-size="14" font-weight="400" fill="#4B5563" >Aprender cálculo</text>
+<g class="foco" data-name="foco 3"><circle cx="28" cy="293" r="9" fill="#4338CA"/><text x="28" y="297" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text></g>
+<rect x="300" y="269" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="304" y="278.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-02</text>
+<text x="26" y="362.48" font-size="14" font-weight="600" fill="#1A1D21" >Categoría *</text>
+<text x="292" y="362.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">categoria</text>
+<rect x="26" y="373" width="323" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="337" y="397.48" font-size="14" font-weight="400" fill="#1A1D21" text-anchor="end" >▾</text>
+<text x="38" y="397.48" font-size="14" font-weight="400" fill="#4B5563" >Estudio</text>
+<g class="foco" data-name="foco 4"><circle cx="28" cy="375" r="9" fill="#4338CA"/><text x="28" y="379" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text></g>
+<rect x="300" y="351" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="304" y="360.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-03</text>
+<text x="26" y="444.48" font-size="14" font-weight="600" fill="#1A1D21" >Descripción</text>
+<text x="292" y="444.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">descripcion</text>
+<rect x="26" y="455" width="323" height="88" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="38" y="478.48" font-size="14" font-weight="400" fill="#4B5563" >Repasar derivadas</text>
+<g class="foco" data-name="foco 5"><circle cx="28" cy="457" r="9" fill="#4338CA"/><text x="28" y="461" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text></g>
+<rect x="300" y="433" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="304" y="442.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-02</text>
+<rect x="16" y="257" width="343" height="308" fill="none" rx="6" stroke="#4338CA" stroke-width="1.2" stroke-dasharray="5 3" />
+<rect x="24" y="247" width="76" height="14" fill="#FFFFFF" rx="3" />
+<text x="28" y="256.2" font-size="10" font-weight="600" fill="#4338CA" >form: Datos</text>
+<text x="26" y="610.48" font-size="14" font-weight="600" fill="#1A1D21" >Tiempo total (horas)</text>
+<text x="292" y="610.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">tiempo_total</text>
+<rect x="26" y="621" width="323" height="44" fill="#EBEEF3" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="38" y="645.48" font-size="14" font-weight="400" fill="#4B5563" >8</text>
+<g class="foco" data-name="foco 6"><circle cx="28" cy="623" r="9" fill="#4338CA"/><text x="28" y="627" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text></g>
+<rect x="300" y="599" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="304" y="608.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-02</text>
+<text x="26" y="678.84" font-size="12" font-weight="400" fill="#4B5563" >No editable: hay submetas iniciadas</text>
+<text x="26" y="716.48" font-size="14" font-weight="600" fill="#1A1D21" >Fechas de trabajo</text>
+<text x="292" y="716.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">fechas_trabajo</text>
+<rect x="26" y="727" width="323" height="44" fill="#EBEEF3" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="38" y="751.48" font-size="14" font-weight="400" fill="#4B5563" >02/11, 03/11, 09/11, 10/11</text>
+<g class="foco" data-name="foco 7"><circle cx="28" cy="729" r="9" fill="#4338CA"/><text x="28" y="733" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text></g>
+<rect x="300" y="705" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="304" y="714.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-02</text>
+<text x="26" y="798.48" font-size="14" font-weight="600" fill="#1A1D21" >Horario diario</text>
+<text x="292" y="798.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">horario_inicio / horario_fin</text>
+<rect x="26" y="809" width="323" height="44" fill="#EBEEF3" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="38" y="833.48" font-size="14" font-weight="400" fill="#4B5563" >09:00 - 11:00</text>
+<g class="foco" data-name="foco 8"><circle cx="28" cy="811" r="9" fill="#4338CA"/><text x="28" y="815" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">8</text></g>
+<rect x="300" y="787" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="304" y="796.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-02</text>
+<rect x="16" y="587" width="343" height="288" fill="none" rx="6" stroke="#4338CA" stroke-width="1.2" stroke-dasharray="5 3" />
+<rect x="24" y="577" width="376" height="14" fill="#FFFFFF" rx="3" />
+<text x="28" y="586.2" font-size="10" font-weight="600" fill="#4338CA" >form: Fechas y horario (bloqueados si hay submetas iniciadas)</text>
+<rect x="26" y="909" width="164" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="108" y="933.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Editar submetas</text>
+<g class="foco" data-name="foco 9"><circle cx="28" cy="911" r="9" fill="#4338CA"/><text x="28" y="915" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">9</text></g>
+<text x="26" y="965.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-014</text>
+<rect x="16" y="897" width="343" height="92" fill="none" rx="6" stroke="#4338CA" stroke-width="1.2" stroke-dasharray="5 3" />
+<rect x="24" y="887" width="214" height="14" fill="#FFFFFF" rx="3" />
+<text x="28" y="896.2" font-size="10" font-weight="600" fill="#4338CA" >group: Desglose manual (si aplica)</text>
+<rect x="16" y="1005" width="343" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="187.5" y="1029.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Cancelar</text>
+<g class="foco" data-name="foco 10"><circle cx="18" cy="1007" r="9" fill="#4338CA"/><text x="18" y="1011" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">10</text></g>
+<text x="16" y="1061.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-009</text>
+<rect x="16" y="1071" width="343" height="44" fill="#4338CA" rx="8" />
+<text x="187.5" y="1095.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Guardar cambios</text>
+<g class="foco" data-name="foco 11"><circle cx="18" cy="1073" r="9" fill="#4338CA"/><text x="18" y="1077" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">11</text></g>
+<text x="16" y="1127.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-009</text>
+<rect x="8" y="92" width="359" height="1055" fill="none" rx="4" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="12" y="87.2" font-size="10" font-weight="600" fill="#4338CA" >‹main›</text>
+</g>
+<g id="nav" data-name="Navegación principal">
+<rect x="0" y="1177" width="375" height="64" fill="#FFFFFF" />
+<line x1="0" y1="1177" x2="375" y2="1177" stroke="#8D97A8" stroke-width="1"/>
+<rect x="29.5" y="1187" width="16" height="16" fill="#EBEEF3" rx="3" stroke="#8D97A8" stroke-width="1" />
+<text x="37.5" y="1218.02" font-size="11" font-weight="400" fill="#1A1D21" text-anchor="middle" >Inicio</text>
+<rect x="104.5" y="1187" width="16" height="16" fill="#EBEEF3" rx="3" stroke="#8D97A8" stroke-width="1" />
+<text x="112.5" y="1218.02" font-size="11" font-weight="400" fill="#1A1D21" text-anchor="middle" >Agenda</text>
+<rect x="154" y="1181" width="67" height="56" fill="#E0E4FF" rx="8" stroke="#4338CA" stroke-width="2" />
+<rect x="179.5" y="1187" width="16" height="16" fill="#EBEEF3" rx="3" stroke="#8D97A8" stroke-width="1" />
+<text x="187.5" y="1218.02" font-size="11" font-weight="700" fill="#1A1D21" text-anchor="middle" >Metas</text>
+<rect x="254.5" y="1187" width="16" height="16" fill="#EBEEF3" rx="3" stroke="#8D97A8" stroke-width="1" />
+<text x="262.5" y="1218.02" font-size="11" font-weight="400" fill="#1A1D21" text-anchor="middle" >Ranking</text>
+<rect x="329.5" y="1187" width="16" height="16" fill="#EBEEF3" rx="3" stroke="#8D97A8" stroke-width="1" />
+<text x="337.5" y="1218.02" font-size="11" font-weight="400" fill="#1A1D21" text-anchor="middle" >Perfil</text>
+<g class="foco" data-name="foco 12"><circle cx="10" cy="1185" r="9" fill="#4338CA"/><text x="10" y="1189" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">12</text></g>
+<text x="187.5" y="1173.2" font-size="10" font-weight="600" fill="#4338CA" text-anchor="middle" >‹navigation: Principal›</text>
+<rect x="320" y="1173" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="324" y="1182.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-21</text>
+</g>
+</g>
+<rect x="0" y="1265" width="375" height="1122" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1" />
+<text x="16" y="1286.48" font-size="14" font-weight="700" fill="#1A1D21" >Anotaciones — PAN-017 (móvil 375 px)</text>
+<text x="16" y="1312.84" font-size="12" font-weight="700" fill="#4338CA" >Ficha</text>
+<text x="16" y="1330.84" font-size="12" font-weight="400" fill="#1A1D21" >PAN-017 · Editar meta</text>
+<text x="16" y="1347.84" font-size="12" font-weight="400" fill="#1A1D21" >Ruta: /metas/:id/editar · Rol: cliente</text>
+<text x="16" y="1364.84" font-size="12" font-weight="400" fill="#1A1D21" >CU: CU-008a, CU-032, CU-006</text>
+<text x="16" y="1381.84" font-size="12" font-weight="400" fill="#1A1D21" >Layout: APP</text>
+<text x="16" y="1418.84" font-size="12" font-weight="700" fill="#4338CA" >Orden de foco (Tab)</text>
+<text x="16" y="1436.84" font-size="12" font-weight="400" fill="#1A1D21" >1  Saltar al contenido</text>
+<text x="16" y="1453.84" font-size="12" font-weight="400" fill="#1A1D21" >2  Menú de usuario (Cerrar sesión, Pomodoro,</text>
+<text x="16" y="1469.8" font-size="12" font-weight="400" fill="#1A1D21" >Preferencias)</text>
+<text x="16" y="1486.84" font-size="12" font-weight="400" fill="#1A1D21" >3  Nombre de la meta</text>
+<text x="16" y="1503.84" font-size="12" font-weight="400" fill="#1A1D21" >4  Categoría</text>
+<text x="16" y="1520.84" font-size="12" font-weight="400" fill="#1A1D21" >5  Descripción</text>
+<text x="16" y="1537.84" font-size="12" font-weight="400" fill="#1A1D21" >6  Tiempo total (horas)</text>
+<text x="16" y="1554.84" font-size="12" font-weight="400" fill="#1A1D21" >7  Fechas de trabajo</text>
+<text x="16" y="1571.84" font-size="12" font-weight="400" fill="#1A1D21" >8  Horario diario</text>
+<text x="16" y="1588.84" font-size="12" font-weight="400" fill="#1A1D21" >9  Editar submetas</text>
+<text x="16" y="1605.84" font-size="12" font-weight="400" fill="#1A1D21" >10  Cancelar</text>
+<text x="16" y="1622.84" font-size="12" font-weight="400" fill="#1A1D21" >11  Guardar cambios</text>
+<text x="16" y="1639.84" font-size="12" font-weight="400" fill="#1A1D21" >12  Navegación principal (barra inferior de 5</text>
+<text x="16" y="1655.8" font-size="12" font-weight="400" fill="#1A1D21" >destinos)</text>
+<text x="16" y="1700.84" font-size="12" font-weight="700" fill="#4338CA" >Regiones / landmarks ARIA</text>
+<text x="16" y="1718.84" font-size="12" font-weight="400" fill="#1A1D21" >banner</text>
+<text x="16" y="1735.84" font-size="12" font-weight="400" fill="#1A1D21" >form: Datos</text>
+<text x="16" y="1752.84" font-size="12" font-weight="400" fill="#1A1D21" >form: Fechas y horario (bloqueados si hay submetas</text>
+<text x="16" y="1768.8" font-size="12" font-weight="400" fill="#1A1D21" >iniciadas)</text>
+<text x="16" y="1785.84" font-size="12" font-weight="400" fill="#1A1D21" >group: Desglose manual (si aplica)</text>
+<text x="16" y="1802.84" font-size="12" font-weight="400" fill="#1A1D21" >main</text>
+<text x="16" y="1819.84" font-size="12" font-weight="400" fill="#1A1D21" >navigation</text>
+<text x="16" y="1858.84" font-size="12" font-weight="700" fill="#4338CA" >Componentes</text>
+<text x="16" y="1876.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-02 Campo de texto y de contraseña</text>
+<text x="16" y="1893.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-03 Controles de selección</text>
+<text x="16" y="1910.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-16 Alerta en línea y resumen de errores</text>
+<text x="16" y="1927.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-21 Navegación</text>
+<text x="16" y="1964.84" font-size="12" font-weight="700" fill="#4338CA" >Endpoints (OpenAPI)</text>
+<text x="16" y="1982.84" font-size="12" font-weight="400" fill="#1A1D21" >EP-025, EP-024, EP-028, EP-027</text>
+<text x="16" y="2016.84" font-size="12" font-weight="700" fill="#4338CA" >Navegación (acción → destino)</text>
+<text x="16" y="2034.84" font-size="12" font-weight="400" fill="#1A1D21" >Editar submetas → PAN-014 Desglose manual de</text>
+<text x="16" y="2050.8" font-size="12" font-weight="400" fill="#1A1D21" >submetas</text>
+<text x="16" y="2067.84" font-size="12" font-weight="400" fill="#1A1D21" >Cancelar → PAN-009 Detalle de meta</text>
+<text x="16" y="2084.84" font-size="12" font-weight="400" fill="#1A1D21" >Guardar cambios → PAN-009 Detalle de meta</text>
+<text x="16" y="2120.84" font-size="12" font-weight="700" fill="#4338CA" >Estados diseñados</text>
+<text x="16" y="2138.84" font-size="12" font-weight="400" fill="#1A1D21" >VAL: Validación (422)</text>
+<text x="16" y="2155.84" font-size="12" font-weight="400" fill="#1A1D21" >CONF: Conflicto (409)</text>
+<text x="16" y="2172.84" font-size="12" font-weight="400" fill="#1A1D21" >IA-OFF: Sin consentimiento de IA</text>
+<text x="16" y="2189.84" font-size="12" font-weight="400" fill="#1A1D21" >IA-WAIT: Espera larga de IA</text>
+<text x="16" y="2206.84" font-size="12" font-weight="400" fill="#1A1D21" >ERR: Error recuperable</text>
+<text x="16" y="2223.84" font-size="12" font-weight="400" fill="#1A1D21" >OFF: Sin conexión</text>
+<text x="16" y="2240.84" font-size="12" font-weight="400" fill="#1A1D21" >OK: Éxito</text>
+<text x="16" y="2257.84" font-size="12" font-weight="400" fill="#1A1D21" >PERM: Sin permiso (403/404)</text>
+<text x="16" y="2274.84" font-size="12" font-weight="400" fill="#1A1D21" >18+: 18+ pendiente</text>
+<text x="16" y="2291.84" font-size="12" font-weight="400" fill="#1A1D21" >Ver PAN-017_editar-meta_estados.svg</text>
+<text x="16" y="2337.2" font-size="10" font-weight="400" fill="#4B5563" >Leyenda: círculo índigo = orden de foco · recuadro punteado =</text>
+<text x="16" y="2351.2" font-size="10" font-weight="400" fill="#4B5563" >landmark ARIA · etiqueta gris = componente · → PAN =</text>
+<text x="16" y="2365.2" font-size="10" font-weight="400" fill="#4B5563" >navegación</text>
+</svg>

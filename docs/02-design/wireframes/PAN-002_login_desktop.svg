@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1250" viewBox="0 0 1280 1250" role="img" aria-labelledby="t d" data-pan="PAN-002" data-viewport="desktop" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-002 Inicio de sesión — wireframe desktop</title>
+<desc id="d">Wireframe de baja fidelidad de PAN-002 (Inicio de sesión), escritorio 1280 px. Ruta /ingresar, rol visitante. CU CU-002, CU-004. Estructura, orden de foco numerado (6 elementos), regiones ARIA (banner, form: Iniciar sesión, main), componentes COMP-02, COMP-16 y navegación hacia otras pantallas. Estados: CAR VAL LIM PERM ERR OFF OK 18+.</desc>
+<rect width="1280" height="1250" fill="#FFFFFF"/>
+<g id="pantalla" data-name="Pantalla PAN-002 desktop">
+<rect x="0" y="0" width="1280" height="800" fill="#F5F7FA" stroke="#8D97A8" stroke-width="1" />
+<rect x="0" y="80" width="704" height="720" fill="#E0E4FF" />
+<text x="352" y="311.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Marca (decorativa, aria-hidden)</text>
+<text x="352" y="335.84" font-size="12" font-weight="400" fill="#4B5563" text-anchor="middle" >Frase de valor + ilustración</text>
+<rect x="0" y="0" width="1280" height="24" fill="#E0E4FF" />
+<text x="10" y="14.02" font-size="11" font-weight="600" fill="#1A1D21" >Saltar al contenido principal (visible al recibir el foco)</text>
+<g class="foco" data-name="foco 1"><circle cx="1264" cy="12" r="9" fill="#4338CA"/><text x="1264" y="16" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text></g>
+<g id="header" data-name="Cabecera (banner)">
+<rect x="0" y="24" width="1280" height="56" fill="#FFFFFF" stroke="#D7DDE8" stroke-width="1" />
+<text x="24" y="55.76" font-size="18" font-weight="700" fill="#4338CA" >FocusStrike</text>
+<text x="640" y="36.2" font-size="10" font-weight="600" fill="#4338CA" text-anchor="middle" >‹banner›</text>
+</g>
+<g id="main" data-name="Contenido principal">
+<rect x="772" y="112" width="440" height="631" fill="#FFFFFF" rx="16" stroke="#8D97A8" stroke-width="1.5" />
+<text x="792" y="160.6" font-size="30" font-weight="700" fill="#1A1D21" >Inicio de sesión</text>
+<rect x="792" y="189" width="400" height="104" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<rect x="792" y="189" width="6" height="104" fill="#4B5563" />
+<rect x="806" y="197" width="42" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="813" y="209.02" font-size="11" font-weight="600" fill="#1A1D21" >INFO</text>
+<text x="1184" y="207.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=status</text>
+<text x="806" y="234.48" font-size="14" font-weight="400" fill="#1A1D21" >Cuenta creada. Inicia sesión.  (también:</text>
+<text x="806" y="254.08" font-size="14" font-weight="400" fill="#1A1D21" >«Contraseña actualizada», «Cerraste sesión»,</text>
+<text x="806" y="273.68" font-size="14" font-weight="400" fill="#1A1D21" >«Tu sesión expiró»)</text>
+<rect x="1143" y="181" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="1147" y="190.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-16</text>
+<text x="802" y="338.48" font-size="14" font-weight="600" fill="#1A1D21" >Correo electrónico *</text>
+<text x="1125" y="338.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">correo</text>
+<rect x="802" y="349" width="380" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="814" y="373.48" font-size="14" font-weight="400" fill="#4B5563" >tu@correo.com</text>
+<g class="foco" data-name="foco 2"><circle cx="804" cy="351" r="9" fill="#4338CA"/><text x="804" y="355" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text></g>
+<rect x="1133" y="327" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="1137" y="336.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-02</text>
+<text x="802" y="420.48" font-size="14" font-weight="600" fill="#1A1D21" >Contraseña *</text>
+<text x="1125" y="420.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">contrasena</text>
+<rect x="802" y="431" width="380" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="1170" y="453.84" font-size="12" font-weight="600" fill="#4338CA" text-anchor="end" >Mostrar</text>
+<text x="814" y="455.48" font-size="14" font-weight="400" fill="#4B5563" >••••••••</text>
+<g class="foco" data-name="foco 3"><circle cx="804" cy="433" r="9" fill="#4338CA"/><text x="804" y="437" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text></g>
+<rect x="1133" y="409" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="1137" y="418.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-02</text>
+<rect x="802" y="491" width="120" height="44" fill="#4338CA" rx="8" />
+<text x="862" y="515.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Ingresar</text>
+<g class="foco" data-name="foco 4"><circle cx="804" cy="493" r="9" fill="#4338CA"/><text x="804" y="497" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text></g>
+<text x="802" y="547.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-006 / PAN-030</text>
+<text x="820" y="588.48" font-size="14" font-weight="600" fill="#4338CA" >¿Olvidaste tu contraseña?</text>
+<line x1="820" y1="595" x2="1032" y2="595" stroke="#4338CA"/>
+<g class="foco" data-name="foco 5"><circle cx="810" cy="586" r="9" fill="#4338CA"/><text x="810" y="590" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text></g>
+<text x="820" y="608.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-003</text>
+<text x="820" y="662.48" font-size="14" font-weight="600" fill="#4338CA" >Crear cuenta</text>
+<line x1="820" y1="669" x2="922" y2="669" stroke="#4338CA"/>
+<g class="foco" data-name="foco 6"><circle cx="810" cy="660" r="9" fill="#4338CA"/><text x="810" y="664" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text></g>
+<text x="820" y="682.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-001</text>
+<rect x="792" y="315" width="400" height="404" fill="none" rx="6" stroke="#4338CA" stroke-width="1.2" stroke-dasharray="5 3" />
+<rect x="800" y="305" width="130" height="14" fill="#FFFFFF" rx="3" />
+<text x="804" y="314.2" font-size="10" font-weight="600" fill="#4338CA" >form: Iniciar sesión</text>
+<rect x="766" y="106" width="452" height="643" fill="none" rx="6" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="772" y="100.2" font-size="10" font-weight="600" fill="#4338CA" >‹main›</text>
+</g>
+</g>
+<rect x="0" y="824" width="1280" height="426" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1" />
+<text x="24" y="845.48" font-size="14" font-weight="700" fill="#1A1D21" >Anotaciones — PAN-002 (escritorio 1280 px)</text>
+<text x="24" y="871.84" font-size="12" font-weight="700" fill="#4338CA" >Ficha</text>
+<text x="24" y="889.84" font-size="12" font-weight="400" fill="#1A1D21" >PAN-002 · Inicio de sesión</text>
+<text x="24" y="906.84" font-size="12" font-weight="400" fill="#1A1D21" >Ruta: /ingresar · Rol: visitante</text>
+<text x="24" y="923.84" font-size="12" font-weight="400" fill="#1A1D21" >CU: CU-002, CU-004</text>
+<text x="24" y="940.84" font-size="12" font-weight="400" fill="#1A1D21" >Layout: PUB</text>
+<text x="442.667" y="871.84" font-size="12" font-weight="700" fill="#4338CA" >Orden de foco (Tab)</text>
+<text x="442.667" y="889.84" font-size="12" font-weight="400" fill="#1A1D21" >1  Saltar al contenido</text>
+<text x="442.667" y="906.84" font-size="12" font-weight="400" fill="#1A1D21" >2  Correo electrónico</text>
+<text x="442.667" y="923.84" font-size="12" font-weight="400" fill="#1A1D21" >3  Contraseña</text>
+<text x="442.667" y="940.84" font-size="12" font-weight="400" fill="#1A1D21" >4  Ingresar</text>
+<text x="442.667" y="957.84" font-size="12" font-weight="400" fill="#1A1D21" >5  ¿Olvidaste tu contraseña?</text>
+<text x="442.667" y="974.84" font-size="12" font-weight="400" fill="#1A1D21" >6  Crear cuenta</text>
+<text x="861.333" y="871.84" font-size="12" font-weight="700" fill="#4338CA" >Regiones / landmarks ARIA</text>
+<text x="861.333" y="889.84" font-size="12" font-weight="400" fill="#1A1D21" >banner</text>
+<text x="861.333" y="906.84" font-size="12" font-weight="400" fill="#1A1D21" >form: Iniciar sesión</text>
+<text x="861.333" y="923.84" font-size="12" font-weight="400" fill="#1A1D21" >main</text>
+<text x="861.333" y="959.84" font-size="12" font-weight="700" fill="#4338CA" >Componentes</text>
+<text x="861.333" y="977.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-02 Campo de texto y de contraseña</text>
+<text x="861.333" y="994.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-16 Alerta en línea y resumen de errores</text>
+<text x="24" y="977.84" font-size="12" font-weight="700" fill="#4338CA" >Endpoints (OpenAPI)</text>
+<text x="24" y="995.84" font-size="12" font-weight="400" fill="#1A1D21" >EP-004, EP-006</text>
+<text x="442.667" y="1013.84" font-size="12" font-weight="700" fill="#4338CA" >Navegación (acción → destino)</text>
+<text x="442.667" y="1031.84" font-size="12" font-weight="400" fill="#1A1D21" >Ingresar → PAN-006 Inicio</text>
+<text x="442.667" y="1048.84" font-size="12" font-weight="400" fill="#1A1D21" >Ingresar → PAN-030 Panel de administración</text>
+<text x="442.667" y="1065.84" font-size="12" font-weight="400" fill="#1A1D21" >¿Olvidaste tu contraseña? → PAN-003 Recuperar contraseña:</text>
+<text x="442.667" y="1081.8" font-size="12" font-weight="400" fill="#1A1D21" >solicitar código</text>
+<text x="442.667" y="1098.84" font-size="12" font-weight="400" fill="#1A1D21" >Crear cuenta → PAN-001 Registro</text>
+<text x="24" y="1029.84" font-size="12" font-weight="700" fill="#4338CA" >Estados diseñados</text>
+<text x="24" y="1047.84" font-size="12" font-weight="400" fill="#1A1D21" >CAR: Cargando</text>
+<text x="24" y="1064.84" font-size="12" font-weight="400" fill="#1A1D21" >VAL: Validación (422)</text>
+<text x="24" y="1081.84" font-size="12" font-weight="400" fill="#1A1D21" >LIM: Límite (429)</text>
+<text x="24" y="1098.84" font-size="12" font-weight="400" fill="#1A1D21" >PERM: Sin permiso (403/404)</text>
+<text x="24" y="1115.84" font-size="12" font-weight="400" fill="#1A1D21" >ERR: Error recuperable</text>
+<text x="24" y="1132.84" font-size="12" font-weight="400" fill="#1A1D21" >OFF: Sin conexión</text>
+<text x="24" y="1149.84" font-size="12" font-weight="400" fill="#1A1D21" >OK: Éxito</text>
+<text x="24" y="1166.84" font-size="12" font-weight="400" fill="#1A1D21" >18+: 18+ pendiente</text>
+<text x="24" y="1183.84" font-size="12" font-weight="400" fill="#1A1D21" >Ver PAN-002_inicio-sesion_estados.svg</text>
+<text x="861.333" y="1029.84" font-size="12" font-weight="700" fill="#4338CA" >Notas de diseño</text>
+<text x="861.333" y="1047.84" font-size="12" font-weight="400" fill="#1A1D21" >La zona horaria del navegador viaja con la solicitud</text>
+<text x="861.333" y="1063.8" font-size="12" font-weight="400" fill="#1A1D21" >(RF-AUT-016).</text>
+<text x="861.333" y="1080.84" font-size="12" font-weight="400" fill="#1A1D21" >Tras 5 fallos: bloqueo 15 min con cuenta regresiva</text>
+<text x="861.333" y="1096.8" font-size="12" font-weight="400" fill="#1A1D21" >(PAN-052).</text>
+<text x="24" y="1228.2" font-size="10" font-weight="400" fill="#4B5563" >Leyenda: círculo índigo = orden de foco · recuadro punteado = landmark ARIA · etiqueta gris = componente · → PAN = navegación</text>
+</svg>

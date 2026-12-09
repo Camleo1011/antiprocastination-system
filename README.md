@@ -59,6 +59,7 @@ FocusStrike/
 │   │   ├── uml/                      # use-cases, activities, domain-model, classes
 │   │   ├── database/                 # ER and relational models, data dictionary
 │   │   ├── architecture/             # diagrams (components, deployment); api and decisions: empty, pending
+│   │   ├── wireframes/               # low-fidelity SVG wireframes and screen index
 │   │   └── mockups/                  # SVG mockups and Figma link
 │   ├── 03-planning/                  # pending
 │   └── assets/
@@ -77,6 +78,7 @@ Start with the [`docs/` index](docs/README.md). Main documents:
 | UML diagrams | [`docs/02-design/uml/`](docs/02-design/uml/) |
 | ER and relational models, data dictionary | [`docs/02-design/database/`](docs/02-design/database/) |
 | Architecture diagrams | [`docs/02-design/architecture/diagrams/`](docs/02-design/architecture/diagrams/) |
+| Wireframes | [`docs/02-design/wireframes/`](docs/02-design/wireframes/) |
 | Mockups | [`docs/02-design/mockups/`](docs/02-design/mockups/) |
 
 ## Database

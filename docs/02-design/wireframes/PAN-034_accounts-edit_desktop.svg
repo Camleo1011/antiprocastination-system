@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1250" viewBox="0 0 1280 1250" role="img" aria-labelledby="t d" data-pan="PAN-034" data-viewport="desktop" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-034 Cuentas: editar — wireframe desktop</title>
+<desc id="d">Wireframe de baja fidelidad de PAN-034 (Cuentas: editar), escritorio 1280 px. Ruta /admin/cuentas/:id/editar, rol moderador+. CU CU-019. Estructura, orden de foco numerado (7 elementos), regiones ARIA (banner, form: Editar cuenta, main, navigation), componentes COMP-02, COMP-21, COMP-29 y navegación hacia otras pantallas. Estados: CAR VAL CONF ERR OFF OK PERM.</desc>
+<rect width="1280" height="1250" fill="#FFFFFF"/>
+<g id="pantalla" data-name="Pantalla PAN-034 desktop">
+<rect x="0" y="0" width="1280" height="800" fill="#F5F7FA" stroke="#8D97A8" stroke-width="1" />
+<rect x="0" y="80" width="240" height="720" fill="#FFFFFF" />
+<line x1="240" y1="80" x2="240" y2="800" stroke="#D7DDE8" stroke-width="1"/>
+<rect x="0" y="0" width="1280" height="24" fill="#E0E4FF" />
+<text x="10" y="14.02" font-size="11" font-weight="600" fill="#1A1D21" >Saltar al contenido principal (visible al recibir el foco)</text>
+<g class="foco" data-name="foco 1"><circle cx="1264" cy="12" r="9" fill="#4338CA"/><text x="1264" y="16" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text></g>
+<g id="header" data-name="Cabecera (banner)">
+<rect x="0" y="24" width="1280" height="56" fill="#FFFFFF" />
+<line x1="0" y1="80" x2="1280" y2="80" stroke="#D7DDE8" stroke-width="1"/>
+<text x="24" y="55.76" font-size="18" font-weight="700" fill="#4338CA" >FocusStrike</text>
+<rect x="190" y="42" width="131" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="197" y="54.84" font-size="12" font-weight="600" fill="#1A1D21" >Nivel: Moderador</text>
+<rect x="261" y="32" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="265" y="41.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-29</text>
+<rect x="1108" y="30" width="156" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="1186" y="54.48" font-size="14" font-weight="600" fill="#1A1D21" text-anchor="middle" >Administrador ▾</text>
+<g class="foco" data-name="foco 2"><circle cx="1110" cy="32" r="9" fill="#4338CA"/><text x="1110" y="36" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text></g>
+<rect x="1215" y="20" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="1219" y="29.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-21</text>
+<rect x="0" y="24" width="1280" height="56" fill="none" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="640" y="36.2" font-size="10" font-weight="600" fill="#4338CA" text-anchor="middle" >‹banner›</text>
+</g>
+<g id="nav" data-name="Navegación de administración">
+<rect x="12" y="92" width="216" height="44" fill="#FFFFFF" rx="8" stroke="#D7DDE8" stroke-width="1" />
+<text x="28" y="116.48" font-size="14" font-weight="400" fill="#1A1D21" >Panel</text>
+<rect x="12" y="144" width="216" height="44" fill="#FFFFFF" rx="8" stroke="#D7DDE8" stroke-width="1" />
+<text x="28" y="168.48" font-size="14" font-weight="400" fill="#1A1D21" >Cuentas</text>
+<rect x="12" y="196" width="216" height="44" fill="#FFFFFF" rx="8" stroke="#D7DDE8" stroke-width="1" />
+<text x="28" y="220.48" font-size="14" font-weight="400" fill="#1A1D21" >Evidencias</text>
+<rect x="12" y="248" width="216" height="44" fill="#FFFFFF" rx="8" stroke="#D7DDE8" stroke-width="1" />
+<text x="28" y="272.48" font-size="14" font-weight="400" fill="#1A1D21" >Ranking</text>
+<rect x="12" y="300" width="216" height="44" fill="#FFFFFF" rx="8" stroke="#D7DDE8" stroke-width="1" />
+<text x="28" y="324.48" font-size="14" font-weight="400" fill="#1A1D21" >Métricas</text>
+<rect x="12" y="352" width="216" height="44" fill="#FFFFFF" rx="8" stroke="#D7DDE8" stroke-width="1" />
+<text x="28" y="376.48" font-size="14" font-weight="400" fill="#1A1D21" >Error persistente</text>
+<g class="foco" data-name="foco 3"><circle cx="14" cy="94" r="9" fill="#4338CA"/><text x="14" y="98" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text></g>
+<text x="16" y="416.2" font-size="10" font-weight="600" fill="#4338CA" >Ejemplo con nivel moderador: las</text>
+<text x="16" y="430.2" font-size="10" font-weight="600" fill="#4338CA" >secciones no permitidas se OCULTAN</text>
+<rect x="177" y="76" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="181" y="85.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-21</text>
+</g>
+<g id="main" data-name="Contenido principal (main)">
+<text x="264" y="136.6" font-size="30" font-weight="700" fill="#1A1D21" >Cuentas: editar</text>
+<text x="264" y="175.66" font-size="13" font-weight="400" fill="#4B5563" >El cambio de rol y de nivel se hace en otras pantallas (PAN-036 y PAN-037).</text>
+<text x="274" y="228.48" font-size="14" font-weight="600" fill="#1A1D21" >Nombre *</text>
+<text x="1189" y="228.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">nombre</text>
+<rect x="274" y="239" width="972" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="286" y="263.48" font-size="14" font-weight="400" fill="#4B5563" >Ana Gómez</text>
+<g class="foco" data-name="foco 4"><circle cx="276" cy="241" r="9" fill="#4338CA"/><text x="276" y="245" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text></g>
+<rect x="1197" y="217" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="1201" y="226.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-02</text>
+<text x="274" y="310.48" font-size="14" font-weight="600" fill="#1A1D21" >Correo *</text>
+<text x="1189" y="310.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">correo</text>
+<rect x="274" y="321" width="972" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="286" y="345.48" font-size="14" font-weight="400" fill="#4B5563" >ana@correo.com</text>
+<g class="foco" data-name="foco 5"><circle cx="276" cy="323" r="9" fill="#4338CA"/><text x="276" y="327" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text></g>
+<rect x="1197" y="299" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="1201" y="308.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-02</text>
+<rect x="264" y="205" width="992" height="182" fill="none" rx="6" stroke="#4338CA" stroke-width="1.2" stroke-dasharray="5 3" />
+<rect x="272" y="195" width="124" height="14" fill="#FFFFFF" rx="3" />
+<text x="276" y="204.2" font-size="10" font-weight="600" fill="#4338CA" >form: Editar cuenta</text>
+<rect x="264" y="403" width="120" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="324" y="427.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Cancelar</text>
+<g class="foco" data-name="foco 6"><circle cx="266" cy="405" r="9" fill="#4338CA"/><text x="266" y="409" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text></g>
+<text x="264" y="459.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-032</text>
+<rect x="396" y="403" width="120" height="44" fill="#4338CA" rx="8" />
+<text x="456" y="427.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Guardar</text>
+<g class="foco" data-name="foco 7"><circle cx="398" cy="405" r="9" fill="#4338CA"/><text x="398" y="409" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text></g>
+<text x="396" y="459.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-032</text>
+<rect x="256" y="100" width="1008" height="379" fill="none" rx="4" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="260" y="95.2" font-size="10" font-weight="600" fill="#4338CA" >‹main›</text>
+</g>
+</g>
+<rect x="0" y="824" width="1280" height="426" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1" />
+<text x="24" y="845.48" font-size="14" font-weight="700" fill="#1A1D21" >Anotaciones — PAN-034 (escritorio 1280 px)</text>
+<text x="24" y="871.84" font-size="12" font-weight="700" fill="#4338CA" >Ficha</text>
+<text x="24" y="889.84" font-size="12" font-weight="400" fill="#1A1D21" >PAN-034 · Cuentas: editar</text>
+<text x="24" y="906.84" font-size="12" font-weight="400" fill="#1A1D21" >Ruta: /admin/cuentas/:id/editar · Rol: moderador+</text>
+<text x="24" y="923.84" font-size="12" font-weight="400" fill="#1A1D21" >CU: CU-019</text>
+<text x="24" y="940.84" font-size="12" font-weight="400" fill="#1A1D21" >Layout: ADM</text>
+<text x="442.667" y="871.84" font-size="12" font-weight="700" fill="#4338CA" >Orden de foco (Tab)</text>
+<text x="442.667" y="889.84" font-size="12" font-weight="400" fill="#1A1D21" >1  Saltar al contenido</text>
+<text x="442.667" y="906.84" font-size="12" font-weight="400" fill="#1A1D21" >2  Menú de usuario (Cerrar sesión, Pomodoro, Preferencias)</text>
+<text x="442.667" y="923.84" font-size="12" font-weight="400" fill="#1A1D21" >3  Navegación de administración (secciones permitidas por</text>
+<text x="442.667" y="939.8" font-size="12" font-weight="400" fill="#1A1D21" >nivel)</text>
+<text x="442.667" y="956.84" font-size="12" font-weight="400" fill="#1A1D21" >4  Nombre</text>
+<text x="442.667" y="973.84" font-size="12" font-weight="400" fill="#1A1D21" >5  Correo</text>
+<text x="442.667" y="990.84" font-size="12" font-weight="400" fill="#1A1D21" >6  Cancelar</text>
+<text x="442.667" y="1007.84" font-size="12" font-weight="400" fill="#1A1D21" >7  Guardar</text>
+<text x="861.333" y="871.84" font-size="12" font-weight="700" fill="#4338CA" >Regiones / landmarks ARIA</text>
+<text x="861.333" y="889.84" font-size="12" font-weight="400" fill="#1A1D21" >banner</text>
+<text x="861.333" y="906.84" font-size="12" font-weight="400" fill="#1A1D21" >form: Editar cuenta</text>
+<text x="861.333" y="923.84" font-size="12" font-weight="400" fill="#1A1D21" >main</text>
+<text x="861.333" y="940.84" font-size="12" font-weight="400" fill="#1A1D21" >navigation</text>
+<text x="24" y="977.84" font-size="12" font-weight="700" fill="#4338CA" >Componentes</text>
+<text x="24" y="995.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-02 Campo de texto y de contraseña</text>
+<text x="24" y="1012.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-21 Navegación</text>
+<text x="24" y="1029.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-29 Indicador de nivel de administración</text>
+<text x="861.333" y="977.84" font-size="12" font-weight="700" fill="#4338CA" >Endpoints (OpenAPI)</text>
+<text x="861.333" y="995.84" font-size="12" font-weight="400" fill="#1A1D21" >EP-046, EP-045</text>
+<text x="861.333" y="1029.84" font-size="12" font-weight="700" fill="#4338CA" >Navegación (acción → destino)</text>
+<text x="861.333" y="1047.84" font-size="12" font-weight="400" fill="#1A1D21" >Cancelar → PAN-032 Cuenta: detalle</text>
+<text x="861.333" y="1064.84" font-size="12" font-weight="400" fill="#1A1D21" >Guardar → PAN-032 Cuenta: detalle</text>
+<text x="442.667" y="1047.84" font-size="12" font-weight="700" fill="#4338CA" >Estados diseñados</text>
+<text x="442.667" y="1065.84" font-size="12" font-weight="400" fill="#1A1D21" >CAR: Cargando</text>
+<text x="442.667" y="1082.84" font-size="12" font-weight="400" fill="#1A1D21" >VAL: Validación (422)</text>
+<text x="442.667" y="1099.84" font-size="12" font-weight="400" fill="#1A1D21" >CONF: Conflicto (409)</text>
+<text x="442.667" y="1116.84" font-size="12" font-weight="400" fill="#1A1D21" >ERR: Error recuperable</text>
+<text x="442.667" y="1133.84" font-size="12" font-weight="400" fill="#1A1D21" >OFF: Sin conexión</text>
+<text x="442.667" y="1150.84" font-size="12" font-weight="400" fill="#1A1D21" >OK: Éxito</text>
+<text x="442.667" y="1167.84" font-size="12" font-weight="400" fill="#1A1D21" >PERM: Sin permiso (403/404)</text>
+<text x="442.667" y="1184.84" font-size="12" font-weight="400" fill="#1A1D21" >Ver PAN-034_cuentas-editar_estados.svg</text>
+<text x="24" y="1228.2" font-size="10" font-weight="400" fill="#4B5563" >Leyenda: círculo índigo = orden de foco · recuadro punteado = landmark ARIA · etiqueta gris = componente · → PAN = navegación</text>
+</svg>

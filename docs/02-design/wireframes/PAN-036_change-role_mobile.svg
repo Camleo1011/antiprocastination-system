@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="1638" viewBox="0 0 375 1638" role="img" aria-labelledby="t d" data-pan="PAN-036" data-viewport="movil" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-036 Cambiar rol de la cuenta — wireframe movil</title>
+<desc id="d">Wireframe de baja fidelidad de PAN-036 (Cambiar rol de la cuenta), móvil 375 px. Ruta (modal), rol super. CU CU-019. Estructura, orden de foco numerado (4 elementos), regiones ARIA (dialog), componentes COMP-03, COMP-16 y navegación hacia otras pantallas. Estados: CAR VAL CONF ERR OFF OK PERM.</desc>
+<rect width="375" height="1638" fill="#FFFFFF"/>
+<g id="pantalla" data-name="Pantalla PAN-036 movil">
+<rect x="0" y="0" width="375" height="812" fill="#D7DDE8" stroke="#8D97A8" stroke-width="1" />
+<rect x="0" y="0" width="375" height="80" fill="#FFFFFF" opacity="0.5"/>
+<rect x="24" y="110" width="225" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="180" width="225" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="250" width="225" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="320" width="225" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="390" width="225" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="460" width="225" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<text x="187.5" y="37.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="middle" >(página de fondo inerte: aria-hidden / inert)</text>
+<g id="dialog" data-name="Diálogo (role=dialog, aria-modal=true)">
+<rect x="0" y="276" width="375" height="536" fill="#FFFFFF" rx="16" stroke="#1A1D21" stroke-width="2" />
+<rect x="167.5" y="284" width="40" height="4" fill="#8D97A8" rx="2" />
+<text x="20" y="314.4" font-size="20" font-weight="600" fill="#1A1D21" >Cambiar rol de la cuenta</text>
+<text x="20" y="350.48" font-size="14" font-weight="400" fill="#1A1D21" >Rol actual: cliente → destino:</text>
+<text x="20" y="385.48" font-size="14" font-weight="600" fill="#1A1D21" >Rol destino</text>
+<g role="radiogroup" data-name="grupo de opciones">
+<circle cx="32" cy="418" r="10" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5"/>
+<circle cx="32" cy="418" r="5" fill="#1A1D21"/>
+<text x="52" y="413.48" font-size="14" font-weight="600" fill="#1A1D21" >administrador</text>
+</g>
+<g class="foco" data-name="foco 1"><circle cx="22" cy="418" r="9" fill="#4338CA"/><text x="22" y="422" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text></g>
+<rect x="306" y="366" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="310" y="375.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-03</text>
+<text x="20" y="467.48" font-size="14" font-weight="600" fill="#1A1D21" >Nivel de acceso *</text>
+<text x="298" y="467.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">nivel_acceso</text>
+<rect x="20" y="478" width="335" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="343" y="502.48" font-size="14" font-weight="400" fill="#1A1D21" text-anchor="end" >▾</text>
+<text x="32" y="502.48" font-size="14" font-weight="400" fill="#4B5563" >moderador</text>
+<g class="foco" data-name="foco 2"><circle cx="22" cy="480" r="9" fill="#4338CA"/><text x="22" y="484" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text></g>
+<rect x="306" y="456" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="310" y="465.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-03</text>
+<rect x="20" y="538" width="335" height="104" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" stroke-dasharray="6 3" />
+<rect x="20" y="538" width="6" height="104" fill="#4B5563" />
+<rect x="34" y="546" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="41" y="558.02" font-size="11" font-weight="600" fill="#1A1D21" >AVISO</text>
+<text x="34" y="583.48" font-size="14" font-weight="400" fill="#1A1D21" >Se eliminarán los datos propios del rol</text>
+<text x="34" y="603.08" font-size="14" font-weight="400" fill="#1A1D21" >anterior y se crearán los del nuevo con</text>
+<text x="34" y="622.68" font-size="14" font-weight="400" fill="#1A1D21" >valores por defecto.</text>
+<rect x="306" y="530" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="310" y="539.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-16</text>
+<rect x="20" y="658" width="335" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="187.5" y="682.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Cancelar</text>
+<g class="foco" data-name="foco 3"><circle cx="22" cy="660" r="9" fill="#4338CA"/><text x="22" y="664" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text></g>
+<text x="20" y="714.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-032</text>
+<rect x="20" y="724" width="335" height="44" fill="#1A1D21" rx="8" />
+<text x="187.5" y="748.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Cambiar rol</text>
+<g class="foco" data-name="foco 4"><circle cx="22" cy="726" r="9" fill="#4338CA"/><text x="22" y="730" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text></g>
+<text x="20" y="780.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-032</text>
+<text x="8" y="268.2" font-size="10" font-weight="600" fill="#4338CA" >‹dialog aria-modal, aria-labelledby›</text>
+<text x="8" y="826.2" font-size="10" font-weight="400" fill="#4B5563" >Foco atrapado · Escape cierra · el foco vuelve al elemento que lo abrió</text>
+</g>
+</g>
+<rect x="0" y="836" width="375" height="802" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1" />
+<text x="16" y="857.48" font-size="14" font-weight="700" fill="#1A1D21" >Anotaciones — PAN-036 (móvil 375 px)</text>
+<text x="16" y="883.84" font-size="12" font-weight="700" fill="#4338CA" >Ficha</text>
+<text x="16" y="901.84" font-size="12" font-weight="400" fill="#1A1D21" >PAN-036 · Cambiar rol de la cuenta</text>
+<text x="16" y="918.84" font-size="12" font-weight="400" fill="#1A1D21" >Ruta: (modal) · Rol: super</text>
+<text x="16" y="935.84" font-size="12" font-weight="400" fill="#1A1D21" >CU: CU-019</text>
+<text x="16" y="952.84" font-size="12" font-weight="400" fill="#1A1D21" >Layout: MODAL</text>
+<text x="16" y="989.84" font-size="12" font-weight="700" fill="#4338CA" >Orden de foco (Tab)</text>
+<text x="16" y="1007.84" font-size="12" font-weight="400" fill="#1A1D21" >1  Rol destino (grupo, flechas)</text>
+<text x="16" y="1024.84" font-size="12" font-weight="400" fill="#1A1D21" >2  Nivel de acceso</text>
+<text x="16" y="1041.84" font-size="12" font-weight="400" fill="#1A1D21" >3  Cancelar</text>
+<text x="16" y="1058.84" font-size="12" font-weight="400" fill="#1A1D21" >4  Cambiar rol</text>
+<text x="16" y="1095.84" font-size="12" font-weight="700" fill="#4338CA" >Regiones / landmarks ARIA</text>
+<text x="16" y="1113.84" font-size="12" font-weight="400" fill="#1A1D21" >dialog</text>
+<text x="16" y="1147.84" font-size="12" font-weight="700" fill="#4338CA" >Componentes</text>
+<text x="16" y="1165.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-03 Controles de selección</text>
+<text x="16" y="1182.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-16 Alerta en línea y resumen de errores</text>
+<text x="16" y="1217.84" font-size="12" font-weight="700" fill="#4338CA" >Endpoints (OpenAPI)</text>
+<text x="16" y="1235.84" font-size="12" font-weight="400" fill="#1A1D21" >EP-048</text>
+<text x="16" y="1269.84" font-size="12" font-weight="700" fill="#4338CA" >Navegación (acción → destino)</text>
+<text x="16" y="1287.84" font-size="12" font-weight="400" fill="#1A1D21" >Cancelar → PAN-032 Cuenta: detalle</text>
+<text x="16" y="1304.84" font-size="12" font-weight="400" fill="#1A1D21" >Cambiar rol → PAN-032 Cuenta: detalle</text>
+<text x="16" y="1339.84" font-size="12" font-weight="700" fill="#4338CA" >Estados diseñados</text>
+<text x="16" y="1357.84" font-size="12" font-weight="400" fill="#1A1D21" >CAR: Cargando</text>
+<text x="16" y="1374.84" font-size="12" font-weight="400" fill="#1A1D21" >VAL: Validación (422)</text>
+<text x="16" y="1391.84" font-size="12" font-weight="400" fill="#1A1D21" >CONF: Conflicto (409)</text>
+<text x="16" y="1408.84" font-size="12" font-weight="400" fill="#1A1D21" >ERR: Error recuperable</text>
+<text x="16" y="1425.84" font-size="12" font-weight="400" fill="#1A1D21" >OFF: Sin conexión</text>
+<text x="16" y="1442.84" font-size="12" font-weight="400" fill="#1A1D21" >OK: Éxito</text>
+<text x="16" y="1459.84" font-size="12" font-weight="400" fill="#1A1D21" >PERM: Sin permiso (403/404)</text>
+<text x="16" y="1476.84" font-size="12" font-weight="400" fill="#1A1D21" >Ver PAN-036_cambiar-rol_estados.svg</text>
+<text x="16" y="1517.84" font-size="12" font-weight="700" fill="#4338CA" >Notas de diseño</text>
+<text x="16" y="1535.84" font-size="12" font-weight="400" fill="#1A1D21" >Solo se ofrece si la cuenta NO tiene datos; si los</text>
+<text x="16" y="1551.8" font-size="12" font-weight="400" fill="#1A1D21" >tiene, el control no aparece y se explica la causa.</text>
+<text x="16" y="1588.2" font-size="10" font-weight="400" fill="#4B5563" >Leyenda: círculo índigo = orden de foco · recuadro punteado =</text>
+<text x="16" y="1602.2" font-size="10" font-weight="400" fill="#4B5563" >landmark ARIA · etiqueta gris = componente · → PAN =</text>
+<text x="16" y="1616.2" font-size="10" font-weight="400" fill="#4B5563" >navegación</text>
+</svg>

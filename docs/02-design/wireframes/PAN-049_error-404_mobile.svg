@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="1516" viewBox="0 0 375 1516" role="img" aria-labelledby="t d" data-pan="PAN-049" data-viewport="movil" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-049 Error 404: no encontrado — wireframe movil</title>
+<desc id="d">Wireframe de baja fidelidad de PAN-049 (Error 404: no encontrado), móvil 375 px. Ruta /no-encontrado, rol todos. CU CU-022, CU-011, CU-019. Estructura, orden de foco numerado (5 elementos), regiones ARIA (banner, main), componentes COMP-22 y navegación hacia otras pantallas. Estados: PERM OFF.</desc>
+<rect width="375" height="1516" fill="#FFFFFF"/>
+<g id="pantalla" data-name="Pantalla PAN-049 movil">
+<rect x="0" y="0" width="375" height="812" fill="#F5F7FA" stroke="#8D97A8" stroke-width="1" />
+<rect x="0" y="0" width="375" height="24" fill="#E0E4FF" />
+<text x="10" y="14.02" font-size="11" font-weight="600" fill="#1A1D21" >Saltar al contenido principal (visible al recibir el foco)</text>
+<g class="foco" data-name="foco 1"><circle cx="359" cy="12" r="9" fill="#4338CA"/><text x="359" y="16" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text></g>
+<g id="header" data-name="Cabecera (banner)">
+<rect x="0" y="24" width="375" height="56" fill="#FFFFFF" stroke="#D7DDE8" stroke-width="1" />
+<text x="16" y="55.76" font-size="18" font-weight="700" fill="#4338CA" >FocusStrike</text>
+<text x="187" y="36.2" font-size="10" font-weight="600" fill="#4338CA" text-anchor="middle" >‹banner›</text>
+</g>
+<g id="main" data-name="Contenido principal">
+<text x="16" y="131.68" font-size="24" font-weight="700" fill="#1A1D21" >Error 404: no</text>
+<text x="16" y="161.68" font-size="24" font-weight="700" fill="#1A1D21" >encontrado</text>
+<rect x="155.5" y="188" width="64" height="64" fill="#EBEEF3" rx="32" stroke="#8D97A8" stroke-width="1" stroke-dasharray="4 3" />
+<text x="187.5" y="217.84" font-size="12" font-weight="400" fill="#4B5563" text-anchor="middle" >Ilus.</text>
+<text x="187.5" y="280.76" font-size="18" font-weight="700" fill="#1A1D21" text-anchor="middle" >No encontramos lo que buscas</text>
+<text x="187.5" y="293.48" font-size="14" font-weight="400" fill="#4B5563" text-anchor="middle" >Mismo mensaje si no existe o si</text>
+<text x="187.5" y="313.48" font-size="14" font-weight="400" fill="#4B5563" text-anchor="middle" >pertenece a otra persona.</text>
+<rect x="16" y="326" width="343" height="44" fill="#4338CA" rx="8" />
+<text x="187.5" y="350.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Ir a Metas</text>
+<g class="foco" data-name="foco 2"><circle cx="18" cy="328" r="9" fill="#4338CA"/><text x="18" y="332" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text></g>
+<text x="147.5" y="383.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-008</text>
+<rect x="310" y="174" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="183.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-22</text>
+<rect x="16" y="406" width="343" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="187.5" y="430.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Volver atrás</text>
+<g class="foco" data-name="foco 3"><circle cx="18" cy="408" r="9" fill="#4338CA"/><text x="18" y="412" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text></g>
+<rect x="16" y="458" width="343" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="187.5" y="482.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Ir a Agenda</text>
+<g class="foco" data-name="foco 4"><circle cx="18" cy="460" r="9" fill="#4338CA"/><text x="18" y="464" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text></g>
+<text x="16" y="514.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-007</text>
+<rect x="16" y="524" width="343" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="187.5" y="548.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Ir al panel</text>
+<g class="foco" data-name="foco 5"><circle cx="18" cy="526" r="9" fill="#4338CA"/><text x="18" y="530" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text></g>
+<text x="16" y="580.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-030</text>
+<rect x="8" y="104" width="359" height="486" fill="none" rx="6" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="12" y="98.2" font-size="10" font-weight="600" fill="#4338CA" >‹main›</text>
+</g>
+</g>
+<rect x="0" y="836" width="375" height="680" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1" />
+<text x="16" y="857.48" font-size="14" font-weight="700" fill="#1A1D21" >Anotaciones — PAN-049 (móvil 375 px)</text>
+<text x="16" y="883.84" font-size="12" font-weight="700" fill="#4338CA" >Ficha</text>
+<text x="16" y="901.84" font-size="12" font-weight="400" fill="#1A1D21" >PAN-049 · Error 404: no encontrado</text>
+<text x="16" y="918.84" font-size="12" font-weight="400" fill="#1A1D21" >Ruta: /no-encontrado · Rol: todos</text>
+<text x="16" y="935.84" font-size="12" font-weight="400" fill="#1A1D21" >CU: CU-022, CU-011, CU-019</text>
+<text x="16" y="952.84" font-size="12" font-weight="400" fill="#1A1D21" >Layout: SYS</text>
+<text x="16" y="989.84" font-size="12" font-weight="700" fill="#4338CA" >Orden de foco (Tab)</text>
+<text x="16" y="1007.84" font-size="12" font-weight="400" fill="#1A1D21" >1  Saltar al contenido</text>
+<text x="16" y="1024.84" font-size="12" font-weight="400" fill="#1A1D21" >2  Ir a Metas</text>
+<text x="16" y="1041.84" font-size="12" font-weight="400" fill="#1A1D21" >3  Volver atrás</text>
+<text x="16" y="1058.84" font-size="12" font-weight="400" fill="#1A1D21" >4  Ir a Agenda</text>
+<text x="16" y="1075.84" font-size="12" font-weight="400" fill="#1A1D21" >5  Ir al panel</text>
+<text x="16" y="1113.84" font-size="12" font-weight="700" fill="#4338CA" >Regiones / landmarks ARIA</text>
+<text x="16" y="1131.84" font-size="12" font-weight="400" fill="#1A1D21" >banner</text>
+<text x="16" y="1148.84" font-size="12" font-weight="400" fill="#1A1D21" >main</text>
+<text x="16" y="1183.84" font-size="12" font-weight="700" fill="#4338CA" >Componentes</text>
+<text x="16" y="1201.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-22 Estado vacío</text>
+<text x="16" y="1235.84" font-size="12" font-weight="700" fill="#4338CA" >Endpoints (OpenAPI)</text>
+<text x="16" y="1253.84" font-size="12" font-weight="400" fill="#1A1D21" >EP-024, EP-031, EP-045</text>
+<text x="16" y="1287.84" font-size="12" font-weight="700" fill="#4338CA" >Navegación (acción → destino)</text>
+<text x="16" y="1305.84" font-size="12" font-weight="400" fill="#1A1D21" >Ir a Metas → PAN-008 Mis metas</text>
+<text x="16" y="1322.84" font-size="12" font-weight="400" fill="#1A1D21" >Ir a Agenda → PAN-007 Agenda</text>
+<text x="16" y="1339.84" font-size="12" font-weight="400" fill="#1A1D21" >Ir al panel → PAN-030 Panel de administración</text>
+<text x="16" y="1375.84" font-size="12" font-weight="700" fill="#4338CA" >Estados diseñados</text>
+<text x="16" y="1393.84" font-size="12" font-weight="400" fill="#1A1D21" >PERM: Sin permiso (403/404)</text>
+<text x="16" y="1410.84" font-size="12" font-weight="400" fill="#1A1D21" >OFF: Sin conexión</text>
+<text x="16" y="1427.84" font-size="12" font-weight="400" fill="#1A1D21" >Ver PAN-049_error-404_estados.svg</text>
+<text x="16" y="1466.2" font-size="10" font-weight="400" fill="#4B5563" >Leyenda: círculo índigo = orden de foco · recuadro punteado =</text>
+<text x="16" y="1480.2" font-size="10" font-weight="400" fill="#4B5563" >landmark ARIA · etiqueta gris = componente · → PAN =</text>
+<text x="16" y="1494.2" font-size="10" font-weight="400" fill="#4B5563" >navegación</text>
+</svg>
