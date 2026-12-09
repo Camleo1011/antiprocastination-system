@@ -1,0 +1,67 @@
+.preferences-form {
+  display: grid;
+  gap: 12px;
+  width: min(100%, 780px);
+}
+
+.preferences-card {
+  display: grid;
+  gap: 8px;
+}
+
+.preferences-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.preferences-card label {
+  margin: 0;
+}
+
+#timezone {
+  max-width: 360px;
+}
+
+.preferences-toggle {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  font-size: 1rem;
+}
+
+.preferences-toggle input {
+  min-height: 0;
+  height: 20px;
+  width: 20px;
+  margin: 0;
+  accent-color: var(--accent);
+}
+
+.preferences-badge,
+.preferences-error {
+  padding: 6px 8px;
+  border-radius: 6px;
+  font-size: 0.875rem;
+}
+
+.preferences-badge {
+  background: var(--page);
+  color: var(--muted);
+}
+
+.preferences-error {
+  background: var(--alert-bg);
+  color: var(--error);
+}
+
+@media (max-width: 600px) {
+  .preferences-form .primary-button {
+    width: 100%;
+    justify-content: center;
+  }
+}

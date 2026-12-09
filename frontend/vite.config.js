@@ -30,6 +30,7 @@ export default defineConfig({
         ),
         profile: fileURLToPath(new URL('profile/index.html', pages)),
         dashboard: fileURLToPath(new URL('home/index.html', pages)),
+        preferences: fileURLToPath(new URL('preferences/index.html', pages)),
         validation: fileURLToPath(new URL('validation/index.html', pages)),
         agenda: fileURLToPath(new URL('agenda/index.html', pages)),
         offline: fileURLToPath(new URL('offline/index.html', pages)),
