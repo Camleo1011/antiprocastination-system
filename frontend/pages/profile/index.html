@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Perfil | FocusStrike</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="../shared/base.css" />
+    <link rel="stylesheet" href="../home/home.css" />
+    <link rel="stylesheet" href="../shared/client-pages.css" />
+    <link rel="stylesheet" href="./profile.css" />
+    <script type="module" src="./profile.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Saltar al contenido principal</a>
+    <div id="client-header"></div>
+    <main id="main" class="shell client-page" tabindex="-1">
+      <h1>Perfil</h1>
+      <p class="client-muted" id="profile-mode">
+        <a href="?preview=1">Ver datos de ejemplo</a>
+      </p>
+      <section class="profile-summary" aria-label="Datos del perfil">
+        <dl class="client-card profile-identity">
+          <div>
+            <dt>Nombre</dt>
+            <dd id="name">—</dd>
+          </div>
+          <div>
+            <dt>Zona horaria</dt>
+            <dd id="zone">—</dd>
+          </div>
+          <div>
+            <dt>Primera actividad de hoy</dt>
+            <dd id="first">—</dd>
+          </div>
+        </dl>
+        <dl class="profile-metrics">
+          <div class="client-card">
+            <dt>Puntaje</dt>
+            <dd id="points">—</dd>
+          </div>
+          <div class="client-card">
+            <dt>Días activos</dt>
+            <dd id="active">0</dd>
+          </div>
+          <div class="client-card">
+            <dt>Posición</dt>
+            <dd id="position">—</dd>
+          </div>
+          <div class="client-card">
+            <dt>Racha actual</dt>
+            <dd id="current">—</dd>
+          </div>
+          <div class="client-card">
+            <dt>Racha máxima</dt>
+            <dd id="best">—</dd>
+          </div>
+          <div class="client-card">
+            <dt>Racha perfecta</dt>
+            <dd id="perfect">—</dd>
+          </div>
+        </dl>
+      </section>
+      <section class="client-card" aria-labelledby="activity-title">
+        <div class="profile-heading">
+          <h2 id="activity-title">Actividad de los últimos 12 meses</h2>
+          <div class="client-actions" id="profile-links"></div>
+        </div>
+        <div id="activity"></div>
+        <p class="client-muted">
+          Un día cuenta al iniciar manualmente una submeta o enviar evidencia.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
