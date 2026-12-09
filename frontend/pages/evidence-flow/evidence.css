@@ -1,0 +1,196 @@
+.evidence-grid,
+.evidence-result-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 16px;
+  margin-block: 20px;
+}
+
+.evidence-notice {
+  margin-block: 0 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  background: var(--info-bg);
+  color: var(--info-text);
+}
+
+.evidence-grid > .evidence-notice {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+.evidence-notice p,
+.evidence-breakdown p {
+  margin-block: 4px 0;
+}
+
+.evidence-clock {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.evidence-form {
+  grid-column: 1;
+  grid-row: 2 / span 2;
+}
+
+.evidence-aside,
+.evidence-result-column {
+  display: grid;
+  gap: 16px;
+}
+
+.evidence-aside {
+  grid-column: 2;
+}
+
+.evidence-aside progress {
+  width: 100%;
+  accent-color: var(--accent);
+}
+
+.evidence-form fieldset {
+  min-inline-size: 0;
+  margin: 0;
+  border: 0;
+  padding: 0;
+}
+
+.evidence-drop {
+  display: grid;
+  gap: 8px;
+  border: 2px dashed var(--border);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.evidence-drop input {
+  width: 100%;
+  color: var(--text);
+}
+
+.evidence-drop input::file-selector-button {
+  min-height: 44px;
+  margin-inline-end: 8px;
+  color: var(--text);
+  background: var(--page);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding-inline: 10px;
+}
+
+.evidence-file-row,
+.evidence-breakdown {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  overflow-wrap: anywhere;
+}
+
+.evidence-file-row {
+  padding-block: 12px;
+}
+
+.evidence-file-row[hidden] {
+  display: none;
+}
+
+.evidence-confirm {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+}
+
+.evidence-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-block: 16px;
+}
+
+.evidence-actions > a,
+.evidence-detail-action {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.evidence-actions > a:hover,
+a.evidence-detail-action:hover {
+  text-decoration: underline;
+}
+
+.evidence-evaluation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.evidence-error {
+  color: var(--pending-text);
+}
+
+.evidence-error:empty,
+.evidence-live:empty,
+[data-operation]:empty {
+  margin: 0;
+}
+
+.evidence-evaluation {
+  overflow-wrap: anywhere;
+}
+
+.evidence-facts {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 8px 16px;
+}
+
+.evidence-facts dt {
+  color: var(--muted);
+}
+
+.evidence-facts dd {
+  margin: 0;
+  text-align: end;
+}
+
+.evidence-result-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.evidence-score {
+  text-align: center;
+  background: var(--selected);
+  color: var(--selected-text);
+}
+
+.evidence-breakdown {
+  align-items: start;
+  border-bottom: 1px solid var(--border);
+  padding-block: 12px;
+}
+
+@media (max-width: 680px) {
+  .evidence-grid,
+  .evidence-evaluation-grid,
+  .evidence-result-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .evidence-clock,
+  .evidence-form,
+  .evidence-aside {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .evidence-actions > .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

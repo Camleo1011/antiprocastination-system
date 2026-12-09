@@ -1,8 +1,19 @@
+import { mountEvidenceFlow } from '../evidence-flow/evidence-flow.js'
+import {
+  evaluationLabels,
+  evidenceUrl,
+  provisionalPoints,
+  uploadEligibility,
+  verdictLabels,
+} from '../evidence-flow/evidence-model.js'
+import { consentMessage, evidenceService, serviceMessage, unavailableMessage } from '../evidence-flow/evidence-service.js'
 import { listGoals, localToday, statuses } from '../metas/goal-store.js'
 
 const STORE_PREFIX = 'focusstrike:goals:v1:'
 const GOAL_COLORS = 6
-const id = new URLSearchParams(location.search).get('id')
+const params = new URLSearchParams(location.search)
+const id = params.get('id')
+const evidenceView = params.get('evidence')
 const container = document.querySelector('#subgoal')
 const pageStatus = document.querySelector('#page-status')
 const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone
@@ -339,6 +350,29 @@ function render() {
     subgoal.fecha_programada === localToday()
   const status = statuses[subgoal.estado]
   const title = subgoal.nombre || meta.nombre
+  if (['carga', 'evaluacion', 'resultado'].includes(evidenceView)) {
+    const back = document.querySelector('#detail-back')
+    back.href = evidenceUrl(id)
+    back.textContent = '‹ Volver a la submeta'
+
+    function getWindow() {
+      const current = findSubgoal()
+      if (current?.meta.requiere_evidencia) return buildWindow(current.meta, current.subgoal)
+      return { ...win, phase: 'closed', remainingMs: 0, timerText: 'La carga de evidencia ya no está disponible.' }
+    }
+
+    mountEvidenceFlow(container, {
+      id,
+      view: evidenceView,
+      title,
+      goal: meta.nombre,
+      required: Boolean(meta.requiere_evidencia),
+      getWindow,
+      clock: hms,
+      escape: escapeHtml,
+    })
+    return
+  }
   const color = goalColor(meta)
   const percent = Math.round(Math.min(win.elapsed, 110))
   const valuetext = `${percent} %, ${phaseText(win.phase)}`
@@ -348,7 +382,7 @@ function render() {
     <section class="detail-layout">
       <section class="card summary-card" style="--goal-color: ${color}">
         <div class="badges">
-          <span class="badge ${badgeClass[subgoal.estado]}">
+          <span id="detail-state" class="badge ${badgeClass[subgoal.estado]}">
             <span aria-hidden="true">${status.icon}</span>${escapeHtml(status.label)}
           </span>
           <span class="badge badge--goal">${escapeHtml(meta.nombre)}</span>
@@ -360,7 +394,7 @@ function render() {
           <dt>Inicio</dt>
           <dd>${escapeHtml(startText(meta, subgoal))}</dd>
           <dt>Puntaje</dt>
-          <dd>${escapeHtml(scoreText(subgoal))}</dd>
+          <dd id="detail-score">${escapeHtml(scoreText(subgoal))}</dd>
         </dl>
       </section>
 
@@ -394,24 +428,24 @@ function render() {
           <li><span class="swatch swatch--grace" aria-hidden="true"></span>Tiempo de gracia (10 %)</li>
           <li><span class="swatch swatch--marker" aria-hidden="true"></span>Evidencia desde el 80 %</li>
         </ul>
-        <p class="muted">${escapeHtml(win.explanation)}</p>
+        <p class="muted" id="window-explanation">${escapeHtml(win.explanation)}</p>
       </section>
 
-      <section class="card shipments-card">
+      <section class="card shipments-card" ${meta.requiere_evidencia ? '' : 'hidden'}>
         <h2>Envíos</h2>
         <div class="shipment">
           <div>
             <strong>Envío 1</strong>
-            <p>Aún no enviado</p>
+            <p>Estado del primer archivo.</p>
           </div>
-          <span class="badge badge--neutral">Pendiente</span>
+          <span class="badge badge--neutral" data-shipment="1">Sin consultar</span>
         </div>
         <div class="shipment">
           <div>
             <strong>Envío 2</strong>
             <p>Se habilita solo si tu primer envío es Incoherente o Inválida; vale la mitad.</p>
           </div>
-          <span class="badge badge--neutral">No disponible</span>
+          <span class="badge badge--neutral" data-shipment="2">Sin consultar</span>
         </div>
       </section>
 
@@ -423,12 +457,11 @@ function render() {
               '<button class="btn btn-primary" type="button" id="start">Iniciar submeta</button>'
             : ''
           }
-          <button class="btn" type="button" disabled aria-describedby="evidence-reason">
-            Cargar evidencia
-          </button>
-          <p class="reason" id="evidence-reason">
-            ${canStart ? 'Primero inicia la submeta.' : 'Disponible próximamente.'}
-          </p>
+          <a class="btn evidence-detail-action" href="${evidenceUrl(id, 'carga')}" id="evidence-upload" hidden>Cargar evidencia</a>
+          <button class="btn evidence-detail-action" type="button" id="evidence-disabled" disabled aria-describedby="evidence-reason">Cargar evidencia</button>
+          <p class="reason" id="evidence-reason"></p>
+          <a class="btn evidence-detail-action" href="${evidenceUrl(id, 'evaluacion')}" id="evidence-evaluation" hidden>Consultar evaluación</a>
+          <a class="btn evidence-detail-action" href="${evidenceUrl(id, 'resultado')}" id="evidence-result" hidden>Ver resultado</a>
           <button class="btn" type="button" disabled aria-describedby="pomodoro-reason">
             Abrir Pomodoro
           </button>
@@ -448,8 +481,87 @@ function render() {
     render()
   })
 
-  if (win.live) {
+  const evidenceAction = container.querySelector('#evidence-upload')
+  const evidenceDisabled = container.querySelector('#evidence-disabled')
+  const evidenceReason = container.querySelector('#evidence-reason')
+  const evaluationAction = container.querySelector('#evidence-evaluation')
+  const resultAction = container.querySelector('#evidence-result')
+  const detailScore = container.querySelector('#detail-score')
+  let snapshot
+  let reading = false
+  let readError = ''
+
+  function updateEvidence(window) {
+    const { attempt, reason } = uploadEligibility({
+      required: Boolean(meta.requiere_evidencia),
+      window,
+      ...snapshot,
+    })
+    const canOpen = Boolean(attempt) && (!evidenceService.available || (Boolean(snapshot) && !readError))
+    evidenceAction.hidden = !canOpen
+    evidenceAction.textContent = attempt === 2 ? 'Enviar segunda evidencia' : 'Cargar evidencia'
+    evidenceDisabled.hidden = canOpen
+    const message = reason || readError || (
+      !evidenceService.available ? unavailableMessage
+      : !snapshot ? 'Consultando los envíos…'
+      : !snapshot.consent ? consentMessage
+      : ''
+    )
+    evidenceReason.hidden = !message
+    if (evidenceReason.textContent !== message) evidenceReason.textContent = message
+    if (snapshot && !snapshot.result && meta.requiere_evidencia) {
+      const showProvisional = snapshot.submissions.length || window.phase === 'grace'
+      detailScore.textContent = showProvisional
+        ? `Provisional: ${provisionalPoints(snapshot.submissions)}`
+        : scoreText(subgoal)
+    }
+  }
+
+  async function readEvidence() {
+    if (!meta.requiere_evidencia || !evidenceService.available || reading) return
+    reading = true
+    try {
+      const next = await evidenceService.read(id)
+      if (!evidenceAction.isConnected) return
+      snapshot = next
+      readError = ''
+      for (const attempt of [1, 2]) {
+        const shipment = next.submissions.find((submission) => submission.attempt === attempt)
+        container.querySelector(`[data-shipment="${attempt}"]`).textContent =
+          shipment?.status === 'evaluated' ? verdictLabels[shipment.verdict]
+          : shipment ? evaluationLabels[shipment.status] : 'Sin envío'
+      }
+      evaluationAction.hidden = !next.submissions.length
+      resultAction.hidden = !next.result
+      if (next.result) {
+        clearInterval(intervalId)
+        detailScore.textContent = `Final: ${next.result.score}`
+        const detailState = container.querySelector('#detail-state')
+        detailState.className = 'badge badge--done'
+        detailState.textContent = statuses.finalizada.label
+        const timer = container.querySelector('#timer-value')
+        timer.textContent = hms(0)
+        timer.dateTime = isoDuration(0)
+        container.querySelector('#timer-text').textContent = 'Submeta finalizada.'
+        container.querySelector('#window-explanation').textContent = 'La submeta ya finalizó.'
+      }
+      updateEvidence(buildWindow(meta, subgoal))
+    } catch (error) {
+      if (evidenceAction.isConnected) {
+        readError = serviceMessage(error, 'No pudimos consultar los envíos de esta submeta.')
+        updateEvidence(buildWindow(meta, subgoal))
+      }
+    } finally {
+      reading = false
+    }
+  }
+
+  updateEvidence(win)
+  readEvidence()
+
+  if (win.live || (meta.requiere_evidencia && evidenceService.available)) {
     const phase = win.phase
+    let ticks = 0
     intervalId = setInterval(() => {
       const current = findSubgoal()
       if (!current) {
@@ -457,10 +569,13 @@ function render() {
         return
       }
       const next = buildWindow(current.meta, current.subgoal)
-      if (!next.live || next.phase !== phase) {
+      if (win.live && (!next.live || next.phase !== phase)) {
         render()
         return
       }
+      updateEvidence(next)
+      if (++ticks % 4 === 0 && !snapshot?.result) readEvidence()
+      if (!next.live) return
       const timerValue = container.querySelector('#timer-value')
       const timerText = container.querySelector('#timer-text')
       const bar = container.querySelector('#progress-bar')
