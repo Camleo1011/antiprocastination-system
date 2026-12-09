@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Logros y racha | FocusStrike</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="../../shared/base.css" />
+    <link rel="stylesheet" href="../../home/home.css" />
+    <link rel="stylesheet" href="../../shared/client-pages.css" />
+    <link rel="stylesheet" href="./achievements.css" />
+    <script type="module" src="./achievements.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Saltar al contenido principal</a>
+    <div id="client-header"></div>
+    <main id="main" class="shell client-page" tabindex="-1">
+      <h1>Logros y racha</h1>
+      <p class="client-muted">
+        Los logros no dan puntos ni afectan el ranking.
+      </p>
+      <p class="client-muted" id="achievement-mode">
+        <a href="?preview=1">Ver datos de ejemplo</a>
+      </p>
+      <section
+        class="client-card achievement-streak"
+        aria-labelledby="streak-title"
+      >
+        <h2 id="streak-title">Racha actual</h2>
+        <strong id="streak-value">—</strong>
+        <p id="streak-summary" class="client-muted">Máxima: — · Perfecta: —</p>
+        <ul
+          id="streak-days"
+          class="streak-days"
+          aria-label="Actividad de los últimos siete días"
+          hidden
+        ></ul>
+        <p id="streak-next" hidden>
+          Te faltan 2 días para el logro «Constante» (racha de 7 días).
+        </p>
+      </section>
+      <section class="client-card" aria-labelledby="achievement-count">
+        <h2 id="achievement-count">Logros</h2>
+        <ul id="achievement-list" class="achievement-list"></ul>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,76 @@
+.achievement-streak {
+  display: grid;
+  gap: 8px;
+}
+
+#streak-value {
+  font-size: 1.5rem;
+}
+
+.streak-days,
+.achievement-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.streak-days {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.streak-days li {
+  padding: 4px 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.streak-days [data-active='true'] {
+  color: var(--notice-icon);
+  background: var(--notice-bg);
+}
+
+.achievement-list li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 6px 12px;
+  padding-block: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.achievement-list li:last-child {
+  border-bottom: 0;
+}
+
+.achievement-icon {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: var(--page);
+  color: var(--notice-icon);
+}
+
+.achievement-list h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.achievement-list p,
+.achievement-list strong {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+@media (max-width: 600px) {
+  .achievement-list li {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .achievement-list strong {
+    grid-column: 2;
+  }
+}
