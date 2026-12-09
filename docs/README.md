@@ -57,6 +57,13 @@ Versión 0.1.
 216 archivos SVG (54 pantallas PAN-001 a PAN-054, en escritorio y móvil, tema claro y oscuro) y un `README.md` con la
 convención de nombres, el índice de pantallas y el enlace de Figma.
 
+### 02-design/ — Mapa de navegación
+
+El mapa general reúne los puntos de entrada, las comprobaciones de sesión, rol y mayoría de edad, y las rutas de las 54 pantallas. La fuente incluye también vistas detalladas de metas, perfil, administración y errores.
+
+- [Mapa general (PNG)](02-design/navigation-map.png)
+- [Fuente editable (PlantUML)](02-design/navigation-map.puml)
+
 ### Otras carpetas
 | Carpeta | Contenido |
 |---|---|
