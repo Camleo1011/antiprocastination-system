@@ -35,7 +35,6 @@ systemTheme.addEventListener('change', updateThemeButton)
 
 const field = document.querySelector('.fs-field')
 const cell = field.querySelector('.fs-cell')
-const coordinates = field.querySelector('.fs-coordinates')
 const followsPointer = window.matchMedia(
   '(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)',
 )
@@ -62,7 +61,6 @@ function paint() {
   field.style.setProperty('--x', `${x}px`)
   field.style.setProperty('--y', `${y}px`)
   cell.style.transform = `translate(${col * size}px, ${row * size}px)`
-  coordinates.textContent = `X: ${String(col).padStart(2, '0')} / Y: ${String(row).padStart(2, '0')}`
 }
 field.addEventListener('pointermove', (event) => {
   if (event.pointerType !== 'mouse' || !followsPointer.matches) return
@@ -76,7 +74,6 @@ function resetField() {
   field.style.removeProperty('--x')
   field.style.removeProperty('--y')
   cell.style.removeProperty('transform')
-  coordinates.textContent = 'X: 02 / Y: 02'
 }
 
 field.addEventListener('pointerleave', resetField)
