@@ -12,6 +12,8 @@ export function mountClientHeader({ root, current, preview = false }) {
     if (section === current) link.setAttribute('aria-current', 'page')
   }
 
+  header.querySelector('[data-preferences]').href = `${root}preferences/`
+
   if (preview) {
     header.querySelector('.account-name').textContent = 'Ana Gómez'
     header.querySelector('.avatar').textContent = 'A'

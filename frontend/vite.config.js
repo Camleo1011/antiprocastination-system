@@ -34,6 +34,7 @@ export default defineConfig({
         profile: fileURLToPath(new URL('profile/index.html', pages)),
         ranking: fileURLToPath(new URL('ranking/index.html', pages)),
         dashboard: fileURLToPath(new URL('home/index.html', pages)),
+        preferences: fileURLToPath(new URL('preferences/index.html', pages)),
         validation: fileURLToPath(new URL('validation/index.html', pages)),
         agenda: fileURLToPath(new URL('agenda/index.html', pages)),
         notFound: fileURLToPath(new URL('not-found/index.html', pages)),

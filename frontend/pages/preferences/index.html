@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Preferencias | FocusStrike</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="../shared/base.css" />
+    <link rel="stylesheet" href="../home/home.css" />
+    <link rel="stylesheet" href="../shared/client-pages.css" />
+    <link rel="stylesheet" href="./preferences.css" />
+    <script type="module" src="./preferences.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Saltar al contenido principal</a>
+    <div id="client-header"></div>
+    <main id="main" class="shell client-page" tabindex="-1">
+      <h1>Preferencias</h1>
+      <p class="client-muted" id="preferences-preview">
+        <a href="?preview=1">Ver estado de permiso denegado</a>
+      </p>
+      <form id="preferences-form" class="preferences-form">
+        <section
+          class="client-card preferences-card"
+          aria-labelledby="timezone-heading"
+        >
+          <h2 id="timezone-heading">Zona horaria</h2>
+          <label for="timezone">Zona horaria</label>
+          <input
+            id="timezone"
+            name="timezone"
+            list="timezones"
+            aria-describedby="timezone-hint timezone-error"
+            required
+          />
+          <datalist id="timezones"></datalist>
+          <p id="timezone-hint" class="client-muted">
+            Tus submetas pendientes conservan su fecha y hora locales.
+          </p>
+          <p
+            id="timezone-error"
+            class="preferences-error"
+            role="alert"
+            hidden
+          ></p>
+        </section>
+        <section
+          class="client-card preferences-card"
+          aria-labelledby="push-heading"
+        >
+          <header class="preferences-heading">
+            <h2 id="push-heading">Notificaciones push</h2>
+            <span class="preferences-badge" id="push-state">Desactivadas</span>
+          </header>
+          <label class="preferences-toggle"
+            ><input
+              type="checkbox"
+              id="push"
+              aria-describedby="push-description push-permission"
+            />
+            Recibir notificaciones push</label
+          >
+          <p id="push-description" class="client-muted">
+            Avisan 10 minutos antes, al llegar al 80 %, al entrar en gracia, al
+            terminar la evaluación y al obtener un logro.
+          </p>
+          <p
+            id="push-permission"
+            class="preferences-error"
+            role="status"
+            hidden
+          ></p>
+        </section>
+        <section
+          class="client-card preferences-card"
+          aria-labelledby="ai-heading"
+        >
+          <header class="preferences-heading">
+            <h2 id="ai-heading">Uso de IA</h2>
+            <span class="preferences-badge" id="consent-state"
+              >Sin aceptación registrada</span
+            >
+          </header>
+          <p class="client-muted">
+            Puedes volver a consultar qué datos usa el servicio externo.
+          </p>
+          <div class="client-actions">
+            <button class="client-secondary" id="review-consent" type="button">
+              Revisar el aviso de IA
+            </button>
+          </div>
+        </section>
+        <div class="client-actions">
+          <button class="primary-button" type="submit" disabled>
+            Guardar preferencias
+          </button>
+        </div>
+        <p id="preferences-status" role="status"></p>
+      </form>
+    </main>
+  </body>
+</html>
