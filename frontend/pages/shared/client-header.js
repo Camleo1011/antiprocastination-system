@@ -3,7 +3,7 @@ import markup from './client-header.html?raw'
 export function mountClientHeader({ root, current, preview = false }) {
   const header = document.querySelector('#client-header')
   header.innerHTML = markup
-  const available = ['home', 'agenda', 'metas', 'profile']
+  const available = ['home', 'agenda', 'metas', 'ranking', 'profile']
 
   for (const link of header.querySelectorAll('[data-section]')) {
     const section = link.dataset.section

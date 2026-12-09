@@ -1,0 +1,50 @@
+.ranking-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(240px, 1fr);
+  align-items: start;
+  gap: 16px;
+}
+
+.ranking-table th:first-child {
+  width: 22%;
+}
+
+.ranking-table :is(th, td):last-child {
+  text-align: end;
+}
+
+.ranking-table [data-own] {
+  background: var(--nav-current);
+}
+
+.ranking-you {
+  margin-inline-start: 8px;
+  color: var(--accent);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.ranking-note {
+  margin-top: 12px;
+}
+
+.ranking-own dl {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-block: 12px;
+}
+
+.ranking-own dt {
+  color: var(--muted);
+}
+
+.ranking-own dd {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+@media (max-width: 760px) {
+  .ranking-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

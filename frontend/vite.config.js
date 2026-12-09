@@ -26,6 +26,7 @@ export default defineConfig({
         pomodoro: fileURLToPath(new URL('pomodoro/index.html', pages)),
         newGoal: fileURLToPath(new URL('metas/nueva/index.html', pages)),
         profile: fileURLToPath(new URL('profile/index.html', pages)),
+        ranking: fileURLToPath(new URL('ranking/index.html', pages)),
         dashboard: fileURLToPath(new URL('home/index.html', pages)),
         validation: fileURLToPath(new URL('validation/index.html', pages)),
         agenda: fileURLToPath(new URL('agenda/index.html', pages)),
