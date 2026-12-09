@@ -1,4 +1,8 @@
 import {
+  showConflict,
+  planConflict,
+} from '../../../components/conflict/conflict.js'
+import {
   categories,
   clockMinutes,
   createGoal,
@@ -838,6 +842,14 @@ function saveEdit(data, options = {}) {
     showDataErrors(result.fieldErrors)
     return false
   }
+  if (result.conflict) {
+    showConflict(query('#goal-conflict'), {
+      code: result.conflict,
+      message: result.error,
+      actions: [{ href: detailUrl, label: 'Volver a la meta' }],
+    })
+    return false
+  }
   throw new Error(result.error)
 }
 
@@ -1028,4 +1040,20 @@ if (startupError) {
   navigate(routeStep(), 'replaceState', false)
   if (pending && step === 'espera' && params.get('iniciar') === '1')
     startAiBreakdown()
+}
+
+if (
+  !editId &&
+  new URLSearchParams(location.search).get('conflict') === 'preview'
+) {
+  showConflict(query('#goal-conflict'), {
+    code: planConflict,
+    message:
+      'Ya no es posible regenerar el desglose porque hay submetas iniciadas.',
+    actions: [
+      { href: '../', label: 'Volver a Metas' },
+      { href: '../../agenda/', label: 'Ver agenda' },
+    ],
+    examples: true,
+  })
 }
