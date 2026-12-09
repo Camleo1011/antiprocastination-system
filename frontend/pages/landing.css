@@ -52,9 +52,11 @@
 .fs-nav {
   min-height: 76px;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 24px;
+  padding-block: 10px;
 }
 .fs-brand {
   min-height: 44px;
@@ -296,23 +298,6 @@
   font-size: 13px;
   color: var(--muted);
 }
-.fs-field-hint,
-.fs-coordinates {
-  position: absolute;
-  bottom: 14px;
-  font:
-    11px ui-monospace,
-    monospace;
-  color: var(--muted);
-  pointer-events: none;
-}
-.fs-field-hint {
-  left: 24px;
-}
-.fs-coordinates {
-  right: 24px;
-  color: var(--accent);
-}
 .fs-features {
   padding-block: 68px;
 }
@@ -488,8 +473,6 @@
   .fs-nav {
     min-height: 70px;
     gap: 10px;
-    flex-wrap: wrap;
-    padding-block: 10px;
   }
   .fs-brand {
     font-size: 17px;
@@ -546,16 +529,6 @@
   .fs-session-copy {
     font-size: 11px;
   }
-  .fs-field-hint,
-  .fs-coordinates {
-    font-size: 9px;
-  }
-  .fs-field-hint {
-    left: 12px;
-  }
-  .fs-coordinates {
-    right: 12px;
-  }
   .fs-features {
     padding-block: 42px;
   }
@@ -574,8 +547,6 @@
   }
 }
 @media (hover: none), (pointer: coarse) {
-  .fs-field-hint,
-  .fs-coordinates,
   .fs-cell {
     display: none;
   }
@@ -583,10 +554,6 @@
 @media (prefers-reduced-motion: reduce) {
   .fs-cell {
     transition: none;
-    display: none;
-  }
-  .fs-field-hint,
-  .fs-coordinates {
     display: none;
   }
 }
