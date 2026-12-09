@@ -25,10 +25,11 @@ export default defineConfig({
         goals: fileURLToPath(new URL('metas/index.html', pages)),
         pomodoro: fileURLToPath(new URL('pomodoro/index.html', pages)),
         newGoal: fileURLToPath(new URL('metas/nueva/index.html', pages)),
-        profileAchievements: fileURLToPath(
-          new URL('profile/achievements/index.html', pages),
         profileActivity: fileURLToPath(
           new URL('profile/activity/index.html', pages),
+        ),
+        profileAchievements: fileURLToPath(
+          new URL('profile/achievements/index.html', pages),
         ),
         profile: fileURLToPath(new URL('profile/index.html', pages)),
         dashboard: fileURLToPath(new URL('home/index.html', pages)),
