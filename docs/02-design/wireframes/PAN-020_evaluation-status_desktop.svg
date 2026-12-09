@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1268" viewBox="0 0 1280 1268" role="img" aria-labelledby="t d" data-pan="PAN-020" data-viewport="desktop" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-020 Estado de la evaluación y reintento — wireframe desktop</title>
+<desc id="d">Wireframe de baja fidelidad de PAN-020 (Estado de la evaluación y reintento), escritorio 1280 px. Ruta /submetas/:id/evaluacion, rol cliente. CU CU-023, CU-014, CU-015. Estructura, orden de foco numerado (5 elementos), regiones ARIA (banner, main, navigation), componentes COMP-09, COMP-10, COMP-21 y navegación hacia otras pantallas. Estados: CAR IA-WAIT OK ERR CONF IA-OFF OFF PERM 18+.</desc>
+<rect width="1280" height="1268" fill="#FFFFFF"/>
+<g id="pantalla" data-name="Pantalla PAN-020 desktop">
+<rect x="0" y="0" width="1280" height="800" fill="#F5F7FA" stroke="#8D97A8" stroke-width="1" />
+<rect x="0" y="80" width="220" height="720" fill="#FFFFFF" />
+<line x1="220" y1="80" x2="220" y2="800" stroke="#D7DDE8" stroke-width="1"/>
+<rect x="0" y="0" width="1280" height="24" fill="#E0E4FF" />
+<text x="10" y="14.02" font-size="11" font-weight="600" fill="#1A1D21" >Saltar al contenido principal (visible al recibir el foco)</text>
+<g class="foco" data-name="foco 1"><circle cx="1264" cy="12" r="9" fill="#4338CA"/><text x="1264" y="16" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text></g>
+<g id="header" data-name="Cabecera (banner)">
+<rect x="0" y="24" width="1280" height="56" fill="#FFFFFF" />
+<line x1="0" y1="80" x2="1280" y2="80" stroke="#D7DDE8" stroke-width="1"/>
+<text x="24" y="55.76" font-size="18" font-weight="700" fill="#4338CA" >FocusStrike</text>
+<rect x="1159" y="30" width="105" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="1211.5" y="54.48" font-size="14" font-weight="600" fill="#1A1D21" text-anchor="middle" >Usuario ▾</text>
+<g class="foco" data-name="foco 2"><circle cx="1161" cy="32" r="9" fill="#4338CA"/><text x="1161" y="36" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text></g>
+<rect x="1215" y="20" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="1219" y="29.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-21</text>
+<rect x="0" y="24" width="1280" height="56" fill="none" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="640" y="36.2" font-size="10" font-weight="600" fill="#4338CA" text-anchor="middle" >‹banner›</text>
+</g>
+<g id="nav" data-name="Navegación principal">
+<rect x="12" y="92" width="196" height="44" fill="#FFFFFF" rx="8" />
+<text x="28" y="116.48" font-size="14" font-weight="400" fill="#1A1D21" >Inicio</text>
+<rect x="12" y="144" width="196" height="44" fill="#E0E4FF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="28" y="168.48" font-size="14" font-weight="700" fill="#1A1D21" >Agenda  (página actual)</text>
+<rect x="12" y="196" width="196" height="44" fill="#FFFFFF" rx="8" />
+<text x="28" y="220.48" font-size="14" font-weight="400" fill="#1A1D21" >Metas</text>
+<rect x="12" y="248" width="196" height="44" fill="#FFFFFF" rx="8" />
+<text x="28" y="272.48" font-size="14" font-weight="400" fill="#1A1D21" >Ranking</text>
+<rect x="12" y="300" width="196" height="44" fill="#FFFFFF" rx="8" />
+<text x="28" y="324.48" font-size="14" font-weight="400" fill="#1A1D21" >Perfil</text>
+<g class="foco" data-name="foco 3"><circle cx="14" cy="94" r="9" fill="#4338CA"/><text x="14" y="98" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text></g>
+<text x="110" y="364.2" font-size="10" font-weight="600" fill="#4338CA" text-anchor="middle" >‹navigation: Principal›</text>
+<rect x="157" y="76" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="161" y="85.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-21</text>
+</g>
+<g id="main" data-name="Contenido principal (main)">
+<text x="244" y="136.6" font-size="30" font-weight="700" fill="#1A1D21" >Estado de la evaluación y reintento</text>
+<rect x="244" y="165" width="1012" height="95" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="258" y="190.12" font-size="16" font-weight="700" fill="#1A1D21" >Envío 1 · captura.png · recibido 09:48</text>
+<text x="258" y="214.48" font-size="14" font-weight="400" fill="#1A1D21" >Ventana: inicial</text>
+<rect x="258" y="223" width="109" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="265" y="235.84" font-size="12" font-weight="600" fill="#1A1D21" >En evaluación</text>
+<rect x="1199" y="159" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="1203" y="168.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-10</text>
+<rect x="244" y="276" width="1012" height="158" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="258" y="301.12" font-size="16" font-weight="700" fill="#1A1D21" >Envío 2 · informe.pdf · recibido 10:40</text>
+<text x="258" y="325.48" font-size="14" font-weight="400" fill="#1A1D21" >Ventana: gracia</text>
+<rect x="258" y="334" width="73" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="265" y="346.84" font-size="12" font-weight="600" fill="#1A1D21" >Evaluada</text>
+<rect x="337" y="334" width="95" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="344" y="346.84" font-size="12" font-weight="600" fill="#1A1D21" >Incoherente</text>
+<text x="258" y="370.48" font-size="14" font-weight="400" fill="#1A1D21" >Justificación: el contenido no cubre el tema.</text>
+<text x="258" y="391.48" font-size="14" font-weight="400" fill="#1A1D21" >Puntos obtenidos: 25</text>
+<text x="258" y="412.48" font-size="14" font-weight="400" fill="#1A1D21" >Qué sigue: cierre al terminar la gracia</text>
+<rect x="1199" y="270" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="1203" y="279.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-09</text>
+<rect x="244" y="450" width="239" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="363.5" y="474.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Enviar segunda evidencia</text>
+<g class="foco" data-name="foco 4"><circle cx="246" cy="452" r="9" fill="#4338CA"/><text x="246" y="456" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text></g>
+<text x="244" y="506.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-019</text>
+<rect x="495" y="450" width="147" height="44" fill="#4338CA" rx="8" />
+<text x="568.5" y="474.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Ver resultado</text>
+<g class="foco" data-name="foco 5"><circle cx="497" cy="452" r="9" fill="#4338CA"/><text x="497" y="456" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text></g>
+<text x="495" y="506.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-021</text>
+<rect x="236" y="100" width="1028" height="426" fill="none" rx="4" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="240" y="95.2" font-size="10" font-weight="600" fill="#4338CA" >‹main›</text>
+</g>
+</g>
+<rect x="0" y="824" width="1280" height="444" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1" />
+<text x="24" y="845.48" font-size="14" font-weight="700" fill="#1A1D21" >Anotaciones — PAN-020 (escritorio 1280 px)</text>
+<text x="24" y="871.84" font-size="12" font-weight="700" fill="#4338CA" >Ficha</text>
+<text x="24" y="889.84" font-size="12" font-weight="400" fill="#1A1D21" >PAN-020 · Estado de la evaluación y reintento</text>
+<text x="24" y="906.84" font-size="12" font-weight="400" fill="#1A1D21" >Ruta: /submetas/:id/evaluacion · Rol: cliente</text>
+<text x="24" y="923.84" font-size="12" font-weight="400" fill="#1A1D21" >CU: CU-023, CU-014, CU-015</text>
+<text x="24" y="940.84" font-size="12" font-weight="400" fill="#1A1D21" >Layout: APP</text>
+<text x="442.667" y="871.84" font-size="12" font-weight="700" fill="#4338CA" >Orden de foco (Tab)</text>
+<text x="442.667" y="889.84" font-size="12" font-weight="400" fill="#1A1D21" >1  Saltar al contenido</text>
+<text x="442.667" y="906.84" font-size="12" font-weight="400" fill="#1A1D21" >2  Menú de usuario (Cerrar sesión, Pomodoro, Preferencias)</text>
+<text x="442.667" y="923.84" font-size="12" font-weight="400" fill="#1A1D21" >3  Navegación principal (Inicio, Agenda, Metas, Ranking,</text>
+<text x="442.667" y="939.8" font-size="12" font-weight="400" fill="#1A1D21" >Perfil)</text>
+<text x="442.667" y="956.84" font-size="12" font-weight="400" fill="#1A1D21" >4  Enviar segunda evidencia</text>
+<text x="442.667" y="973.84" font-size="12" font-weight="400" fill="#1A1D21" >5  Ver resultado</text>
+<text x="861.333" y="871.84" font-size="12" font-weight="700" fill="#4338CA" >Regiones / landmarks ARIA</text>
+<text x="861.333" y="889.84" font-size="12" font-weight="400" fill="#1A1D21" >banner</text>
+<text x="861.333" y="906.84" font-size="12" font-weight="400" fill="#1A1D21" >main</text>
+<text x="861.333" y="923.84" font-size="12" font-weight="400" fill="#1A1D21" >navigation</text>
+<text x="861.333" y="959.84" font-size="12" font-weight="700" fill="#4338CA" >Componentes</text>
+<text x="861.333" y="977.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-09 Insignia de dictamen</text>
+<text x="861.333" y="994.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-10 Insignia de estado</text>
+<text x="861.333" y="1011.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-21 Navegación</text>
+<text x="24" y="977.84" font-size="12" font-weight="700" fill="#4338CA" >Endpoints (OpenAPI)</text>
+<text x="24" y="995.84" font-size="12" font-weight="400" fill="#1A1D21" >EP-037, EP-040, EP-041, EP-038, EP-031</text>
+<text x="442.667" y="1011.84" font-size="12" font-weight="700" fill="#4338CA" >Navegación (acción → destino)</text>
+<text x="442.667" y="1029.84" font-size="12" font-weight="400" fill="#1A1D21" >Enviar segunda evidencia → PAN-019 Cargar evidencia (1.er</text>
+<text x="442.667" y="1045.8" font-size="12" font-weight="400" fill="#1A1D21" >y 2.º envío)</text>
+<text x="442.667" y="1062.84" font-size="12" font-weight="400" fill="#1A1D21" >Ver resultado → PAN-021 Resultado y puntaje de la submeta</text>
+<text x="24" y="1029.84" font-size="12" font-weight="700" fill="#4338CA" >Estados diseñados</text>
+<text x="24" y="1047.84" font-size="12" font-weight="400" fill="#1A1D21" >CAR: Cargando</text>
+<text x="24" y="1064.84" font-size="12" font-weight="400" fill="#1A1D21" >IA-WAIT: Espera larga de IA</text>
+<text x="24" y="1081.84" font-size="12" font-weight="400" fill="#1A1D21" >OK: Éxito</text>
+<text x="24" y="1098.84" font-size="12" font-weight="400" fill="#1A1D21" >ERR: Error recuperable</text>
+<text x="24" y="1115.84" font-size="12" font-weight="400" fill="#1A1D21" >CONF: Conflicto (409)</text>
+<text x="24" y="1132.84" font-size="12" font-weight="400" fill="#1A1D21" >IA-OFF: Sin consentimiento de IA</text>
+<text x="24" y="1149.84" font-size="12" font-weight="400" fill="#1A1D21" >OFF: Sin conexión</text>
+<text x="24" y="1166.84" font-size="12" font-weight="400" fill="#1A1D21" >PERM: Sin permiso (403/404)</text>
+<text x="24" y="1183.84" font-size="12" font-weight="400" fill="#1A1D21" >18+: 18+ pendiente</text>
+<text x="24" y="1200.84" font-size="12" font-weight="400" fill="#1A1D21" >Ver PAN-020_estado-evaluacion_estados.svg</text>
+<text x="24" y="1246.2" font-size="10" font-weight="400" fill="#4B5563" >Leyenda: círculo índigo = orden de foco · recuadro punteado = landmark ARIA · etiqueta gris = componente · → PAN = navegación</text>
+</svg>

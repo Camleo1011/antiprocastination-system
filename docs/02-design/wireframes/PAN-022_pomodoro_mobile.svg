@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="2028" viewBox="0 0 375 2028" role="img" aria-labelledby="t d" data-pan="PAN-022" data-viewport="movil" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-022 Pomodoro — wireframe movil</title>
+<desc id="d">Wireframe de baja fidelidad de PAN-022 (Pomodoro), móvil 375 px. Ruta /pomodoro, rol cliente. CU CU-012. Estructura, orden de foco numerado (8 elementos), regiones ARIA (banner, main, navigation), componentes COMP-03, COMP-20, COMP-21 y navegación hacia otras pantallas. Estados: VAC CAR VAL CONF ERR OFF PERM 18+.</desc>
+<rect width="375" height="2028" fill="#FFFFFF"/>
+<g id="pantalla" data-name="Pantalla PAN-022 movil">
+<rect x="0" y="0" width="375" height="1028" fill="#F5F7FA" stroke="#8D97A8" stroke-width="1" />
+<rect x="0" y="0" width="375" height="24" fill="#E0E4FF" />
+<text x="10" y="14.02" font-size="11" font-weight="600" fill="#1A1D21" >Saltar al contenido principal (visible al recibir el foco)</text>
+<g class="foco" data-name="foco 1"><circle cx="359" cy="12" r="9" fill="#4338CA"/><text x="359" y="16" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text></g>
+<g id="header" data-name="Cabecera (banner)">
+<rect x="0" y="24" width="375" height="56" fill="#FFFFFF" />
+<line x1="0" y1="80" x2="375" y2="80" stroke="#D7DDE8" stroke-width="1"/>
+<text x="16" y="55.76" font-size="18" font-weight="700" fill="#4338CA" >FocusStrike</text>
+<rect x="254" y="30" width="105" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="306.5" y="54.48" font-size="14" font-weight="600" fill="#1A1D21" text-anchor="middle" >Usuario ▾</text>
+<g class="foco" data-name="foco 2"><circle cx="256" cy="32" r="9" fill="#4338CA"/><text x="256" y="36" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text></g>
+<rect x="310" y="20" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="29.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-21</text>
+<rect x="0" y="24" width="375" height="56" fill="none" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="110" y="36.2" font-size="10" font-weight="600" fill="#4338CA" text-anchor="middle" >‹banner›</text>
+</g>
+<g id="main" data-name="Contenido principal (main)">
+<text x="16" y="123.68" font-size="24" font-weight="700" fill="#1A1D21" >Pomodoro</text>
+<text x="16" y="161.48" font-size="14" font-weight="600" fill="#1A1D21" >Vincular submeta (opcional)</text>
+<text x="302" y="161.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">id_submeta</text>
+<rect x="16" y="172" width="343" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="347" y="196.48" font-size="14" font-weight="400" fill="#1A1D21" text-anchor="end" >▾</text>
+<text x="28" y="196.48" font-size="14" font-weight="400" fill="#4B5563" >Derivadas (en curso)</text>
+<g class="foco" data-name="foco 3"><circle cx="18" cy="174" r="9" fill="#4338CA"/><text x="18" y="178" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text></g>
+<rect x="310" y="150" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="159.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-03</text>
+<text x="16" y="229.84" font-size="12" font-weight="400" fill="#4B5563" >Solo submetas en curso. Sin submetas: «No tienes</text>
+<text x="16" y="246.64" font-size="12" font-weight="400" fill="#4B5563" >submetas en curso».</text>
+<rect x="16" y="273" width="343" height="230" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="187.5" y="298.48" font-size="14" font-weight="600" fill="#4B5563" text-anchor="middle" >Foco · 25 min (descanso 5 min)</text>
+<text x="187.5" y="369.48" font-size="64" font-weight="700" fill="#1A1D21" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">25:00</text>
+<text x="187.5" y="402.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="middle" >Sesión de foco · estado anunciado (aria-live=polite) solo al cambiar</text>
+<rect x="30" y="413" width="99.6667" height="44" fill="#4338CA" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="79.8333" y="437.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Iniciar</text>
+<rect x="137.667" y="413" width="99.6667" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="187.5" y="437.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Pausar</text>
+<rect x="245.333" y="413" width="99.6667" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="295.167" y="437.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Finalizar</text>
+<g class="foco" data-name="foco 4"><circle cx="32" cy="415" r="9" fill="#4338CA"/><text x="32" y="419" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text></g>
+<text x="30" y="482.48" font-size="14" font-weight="600" fill="#4338CA" >Abandonar (sin penalización)</text>
+<g class="foco" data-name="foco 5"><circle cx="24" cy="481" r="9" fill="#4338CA"/><text x="24" y="485" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text></g>
+<rect x="310" y="267" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="276.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-20</text>
+<text x="16" y="528.84" font-size="12" font-weight="400" fill="#4B5563" >Foco 25 min · descanso 5 min [SUPUESTO: editables</text>
+<text x="16" y="545.64" font-size="12" font-weight="400" fill="#4B5563" >en esta pantalla]. Aviso visual + vibración</text>
+<text x="16" y="562.44" font-size="12" font-weight="400" fill="#4B5563" >opcional + sonido opcional (nunca solo sonido);</text>
+<text x="16" y="579.24" font-size="12" font-weight="400" fill="#4B5563" >respeta prefers-reduced-motion.</text>
+<text x="16" y="616.76" font-size="18" font-weight="600" fill="#1A1D21" >Historial de sesiones</text>
+<rect x="310" y="628" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="637.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-20</text>
+<rect x="16" y="640" width="343" height="113" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="30" y="665.12" font-size="16" font-weight="700" fill="#1A1D21" >02/11/2026</text>
+<text x="30" y="689.48" font-size="14" font-weight="400" fill="#1A1D21" >Minutos efectivos: 25</text>
+<text x="30" y="710.48" font-size="14" font-weight="400" fill="#1A1D21" >Estado: [Finalizada]</text>
+<text x="30" y="731.48" font-size="14" font-weight="400" fill="#1A1D21" >Submeta: Derivadas</text>
+<g class="foco" data-name="foco 6"><circle cx="18" cy="642" r="9" fill="#4338CA"/><text x="18" y="646" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text></g>
+<rect x="16" y="761" width="343" height="113" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="30" y="786.12" font-size="16" font-weight="700" fill="#1A1D21" >01/11/2026</text>
+<text x="30" y="810.48" font-size="14" font-weight="400" fill="#1A1D21" >Minutos efectivos: 12</text>
+<text x="30" y="831.48" font-size="14" font-weight="400" fill="#1A1D21" >Estado: [Abandonada]</text>
+<text x="30" y="852.48" font-size="14" font-weight="400" fill="#1A1D21" >Submeta: —</text>
+<g class="foco" data-name="foco 7"><circle cx="18" cy="763" r="9" fill="#4338CA"/><text x="18" y="767" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text></g>
+<text x="16" y="891.02" font-size="11" font-weight="400" fill="#4B5563" >Cada fila se convierte en tarjeta (sin desplazamiento</text>
+<text x="16" y="906.42" font-size="11" font-weight="400" fill="#4B5563" >horizontal, 1.4.10)</text>
+<rect x="8" y="92" width="359" height="842" fill="none" rx="4" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="12" y="87.2" font-size="10" font-weight="600" fill="#4338CA" >‹main›</text>
+</g>
+<g id="nav" data-name="Navegación principal">
+<rect x="0" y="964" width="375" height="64" fill="#FFFFFF" />
+<line x1="0" y1="964" x2="375" y2="964" stroke="#8D97A8" stroke-width="1"/>
+<rect x="4" y="968" width="67" height="56" fill="#E0E4FF" rx="8" stroke="#4338CA" stroke-width="2" />
+<rect x="29.5" y="974" width="16" height="16" fill="#EBEEF3" rx="3" stroke="#8D97A8" stroke-width="1" />
+<text x="37.5" y="1005.02" font-size="11" font-weight="700" fill="#1A1D21" text-anchor="middle" >Inicio</text>
+<rect x="104.5" y="974" width="16" height="16" fill="#EBEEF3" rx="3" stroke="#8D97A8" stroke-width="1" />
+<text x="112.5" y="1005.02" font-size="11" font-weight="400" fill="#1A1D21" text-anchor="middle" >Agenda</text>
+<rect x="179.5" y="974" width="16" height="16" fill="#EBEEF3" rx="3" stroke="#8D97A8" stroke-width="1" />
+<text x="187.5" y="1005.02" font-size="11" font-weight="400" fill="#1A1D21" text-anchor="middle" >Metas</text>
+<rect x="254.5" y="974" width="16" height="16" fill="#EBEEF3" rx="3" stroke="#8D97A8" stroke-width="1" />
+<text x="262.5" y="1005.02" font-size="11" font-weight="400" fill="#1A1D21" text-anchor="middle" >Ranking</text>
+<rect x="329.5" y="974" width="16" height="16" fill="#EBEEF3" rx="3" stroke="#8D97A8" stroke-width="1" />
+<text x="337.5" y="1005.02" font-size="11" font-weight="400" fill="#1A1D21" text-anchor="middle" >Perfil</text>
+<g class="foco" data-name="foco 8"><circle cx="10" cy="972" r="9" fill="#4338CA"/><text x="10" y="976" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">8</text></g>
+<text x="187.5" y="960.2" font-size="10" font-weight="600" fill="#4338CA" text-anchor="middle" >‹navigation: Principal›</text>
+<rect x="320" y="960" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="324" y="969.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-21</text>
+</g>
+</g>
+<rect x="0" y="1052" width="375" height="976" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1" />
+<text x="16" y="1073.48" font-size="14" font-weight="700" fill="#1A1D21" >Anotaciones — PAN-022 (móvil 375 px)</text>
+<text x="16" y="1099.84" font-size="12" font-weight="700" fill="#4338CA" >Ficha</text>
+<text x="16" y="1117.84" font-size="12" font-weight="400" fill="#1A1D21" >PAN-022 · Pomodoro</text>
+<text x="16" y="1134.84" font-size="12" font-weight="400" fill="#1A1D21" >Ruta: /pomodoro · Rol: cliente</text>
+<text x="16" y="1151.84" font-size="12" font-weight="400" fill="#1A1D21" >CU: CU-012</text>
+<text x="16" y="1168.84" font-size="12" font-weight="400" fill="#1A1D21" >Layout: APP</text>
+<text x="16" y="1205.84" font-size="12" font-weight="700" fill="#4338CA" >Orden de foco (Tab)</text>
+<text x="16" y="1223.84" font-size="12" font-weight="400" fill="#1A1D21" >1  Saltar al contenido</text>
+<text x="16" y="1240.84" font-size="12" font-weight="400" fill="#1A1D21" >2  Menú de usuario (Cerrar sesión, Pomodoro,</text>
+<text x="16" y="1256.8" font-size="12" font-weight="400" fill="#1A1D21" >Preferencias)</text>
+<text x="16" y="1273.84" font-size="12" font-weight="400" fill="#1A1D21" >3  Vincular submeta (opcional)</text>
+<text x="16" y="1290.84" font-size="12" font-weight="400" fill="#1A1D21" >4  Iniciar / Pausar / Finalizar</text>
+<text x="16" y="1307.84" font-size="12" font-weight="400" fill="#1A1D21" >5  Abandonar</text>
+<text x="16" y="1324.84" font-size="12" font-weight="400" fill="#1A1D21" >6  02/11/2026</text>
+<text x="16" y="1341.84" font-size="12" font-weight="400" fill="#1A1D21" >7  01/11/2026</text>
+<text x="16" y="1358.84" font-size="12" font-weight="400" fill="#1A1D21" >8  Navegación principal (barra inferior de 5</text>
+<text x="16" y="1374.8" font-size="12" font-weight="400" fill="#1A1D21" >destinos)</text>
+<text x="16" y="1415.84" font-size="12" font-weight="700" fill="#4338CA" >Regiones / landmarks ARIA</text>
+<text x="16" y="1433.84" font-size="12" font-weight="400" fill="#1A1D21" >banner</text>
+<text x="16" y="1450.84" font-size="12" font-weight="400" fill="#1A1D21" >main</text>
+<text x="16" y="1467.84" font-size="12" font-weight="400" fill="#1A1D21" >navigation</text>
+<text x="16" y="1503.84" font-size="12" font-weight="700" fill="#4338CA" >Componentes</text>
+<text x="16" y="1521.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-03 Controles de selección</text>
+<text x="16" y="1538.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-20 Temporizador Pomodoro</text>
+<text x="16" y="1555.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-21 Navegación</text>
+<text x="16" y="1591.84" font-size="12" font-weight="700" fill="#4338CA" >Endpoints (OpenAPI)</text>
+<text x="16" y="1609.84" font-size="12" font-weight="400" fill="#1A1D21" >EP-030, EP-033, EP-034</text>
+<text x="16" y="1643.84" font-size="12" font-weight="700" fill="#4338CA" >Navegación (acción → destino)</text>
+<text x="16" y="1661.84" font-size="12" font-weight="400" fill="#1A1D21" >(sin salidas propias)</text>
+<text x="16" y="1695.84" font-size="12" font-weight="700" fill="#4338CA" >Estados diseñados</text>
+<text x="16" y="1713.84" font-size="12" font-weight="400" fill="#1A1D21" >VAC: Vacío</text>
+<text x="16" y="1730.84" font-size="12" font-weight="400" fill="#1A1D21" >CAR: Cargando</text>
+<text x="16" y="1747.84" font-size="12" font-weight="400" fill="#1A1D21" >VAL: Validación (422)</text>
+<text x="16" y="1764.84" font-size="12" font-weight="400" fill="#1A1D21" >CONF: Conflicto (409)</text>
+<text x="16" y="1781.84" font-size="12" font-weight="400" fill="#1A1D21" >ERR: Error recuperable</text>
+<text x="16" y="1798.84" font-size="12" font-weight="400" fill="#1A1D21" >OFF: Sin conexión</text>
+<text x="16" y="1815.84" font-size="12" font-weight="400" fill="#1A1D21" >PERM: Sin permiso (403/404)</text>
+<text x="16" y="1832.84" font-size="12" font-weight="400" fill="#1A1D21" >18+: 18+ pendiente</text>
+<text x="16" y="1849.84" font-size="12" font-weight="400" fill="#1A1D21" >Ver PAN-022_pomodoro_estados.svg</text>
+<text x="16" y="1891.84" font-size="12" font-weight="700" fill="#4338CA" >Notas de diseño</text>
+<text x="16" y="1909.84" font-size="12" font-weight="400" fill="#1A1D21" >Menú de usuario → Pomodoro. El temporizador vive en</text>
+<text x="16" y="1925.8" font-size="12" font-weight="400" fill="#1A1D21" >el cliente (RF-POM-001) y sigue funcionando sin</text>
+<text x="16" y="1941.76" font-size="12" font-weight="400" fill="#1A1D21" >conexión.</text>
+<text x="16" y="1978.2" font-size="10" font-weight="400" fill="#4B5563" >Leyenda: círculo índigo = orden de foco · recuadro punteado =</text>
+<text x="16" y="1992.2" font-size="10" font-weight="400" fill="#4B5563" >landmark ARIA · etiqueta gris = componente · → PAN =</text>
+<text x="16" y="2006.2" font-size="10" font-weight="400" fill="#4B5563" >navegación</text>
+</svg>

@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="1999" viewBox="0 0 375 1999" role="img" aria-labelledby="t d" data-pan="PAN-019" data-viewport="movil" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-019 Cargar evidencia (1.er y 2.º envío) — wireframe movil</title>
+<desc id="d">Wireframe de baja fidelidad de PAN-019 (Cargar evidencia (1.er y 2.º envío)), móvil 375 px. Ruta /submetas/:id/evidencia, rol cliente. CU CU-013, CU-015, CU-014. Estructura, orden de foco numerado (7 elementos), regiones ARIA (banner, main, navigation), componentes COMP-03, COMP-05, COMP-18, COMP-21 y navegación hacia otras pantallas. Estados: CAR VAL CONF IA-OFF ERR OFF PERM 18+.</desc>
+<rect width="375" height="1999" fill="#FFFFFF"/>
+<g id="pantalla" data-name="Pantalla PAN-019 movil">
+<rect x="0" y="0" width="375" height="947" fill="#F5F7FA" stroke="#8D97A8" stroke-width="1" />
+<rect x="0" y="0" width="375" height="24" fill="#E0E4FF" />
+<text x="10" y="14.02" font-size="11" font-weight="600" fill="#1A1D21" >Saltar al contenido principal (visible al recibir el foco)</text>
+<g class="foco" data-name="foco 1"><circle cx="359" cy="12" r="9" fill="#4338CA"/><text x="359" y="16" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text></g>
+<g id="header" data-name="Cabecera (banner)">
+<rect x="0" y="24" width="375" height="56" fill="#FFFFFF" />
+<line x1="0" y1="80" x2="375" y2="80" stroke="#D7DDE8" stroke-width="1"/>
+<text x="16" y="55.76" font-size="18" font-weight="700" fill="#4338CA" >FocusStrike</text>
+<rect x="254" y="30" width="105" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="306.5" y="54.48" font-size="14" font-weight="600" fill="#1A1D21" text-anchor="middle" >Usuario ▾</text>
+<g class="foco" data-name="foco 2"><circle cx="256" cy="32" r="9" fill="#4338CA"/><text x="256" y="36" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text></g>
+<rect x="310" y="20" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="29.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-21</text>
+<rect x="0" y="24" width="375" height="56" fill="none" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="110" y="36.2" font-size="10" font-weight="600" fill="#4338CA" text-anchor="middle" >‹banner›</text>
+</g>
+<g id="main" data-name="Contenido principal (main)">
+<text x="16" y="123.68" font-size="24" font-weight="700" fill="#1A1D21" >Cargar evidencia (1.er</text>
+<text x="16" y="153.68" font-size="24" font-weight="700" fill="#1A1D21" >y 2.º envío)</text>
+<text x="16" y="196.4" font-size="20" font-weight="600" fill="#1A1D21" >Envío 1 de 2</text>
+<rect x="16" y="221" width="343" height="130" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="30" y="242.48" font-size="14" font-weight="600" fill="#4B5563" >Tiempo estipulado</text>
+<text x="30" y="282.52" font-size="36" font-weight="700" fill="#1A1D21" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">01:24:10</text>
+<text x="30" y="308.84" font-size="12" font-weight="400" fill="#4B5563" >restan · se resincroniza cada 30 s (sin</text>
+<text x="30" y="323.84" font-size="12" font-weight="400" fill="#4B5563" >aria-live por segundo)</text>
+<text x="30" y="341.84" font-size="12" font-weight="400" fill="#1A1D21" >Termina a las 11:00</text>
+<rect x="310" y="215" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="224.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-18</text>
+<text x="16" y="377.66" font-size="13" font-weight="400" fill="#4B5563" >Puntos posibles en esta ventana: 100</text>
+<rect x="16" y="401" width="343" height="126" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="2" stroke-dasharray="6 4" />
+<text x="187.5" y="436.48" font-size="14" font-weight="600" fill="#1A1D21" text-anchor="middle" >Arrastra un archivo o elige uno</text>
+<text x="187.5" y="454.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="middle" >Formatos: png, jpg, jpeg, webp, gif, txt, pdf,</text>
+<text x="187.5" y="468.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="middle" >docx, doc, xlsx, xls · máx. 25 MB</text>
+<rect x="117.5" y="477" width="140" height="36" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="187.5" y="496.66" font-size="13" font-weight="600" fill="#4338CA" text-anchor="middle" >Elegir archivo</text>
+<g class="foco" data-name="foco 3"><circle cx="18" cy="403" r="9" fill="#4338CA"/><text x="18" y="407" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text></g>
+<rect x="310" y="387" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="396.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-05</text>
+<text x="16" y="544.84" font-size="12" font-weight="400" fill="#4B5563" >Avisos: el GIF se evalúa solo con su primer</text>
+<text x="16" y="561.64" font-size="12" font-weight="400" fill="#4B5563" >fotograma · Word y Excel se convierten a texto (se</text>
+<text x="16" y="578.44" font-size="12" font-weight="400" fill="#4B5563" >pierden imágenes y formato) · a las imágenes se les</text>
+<text x="16" y="595.24" font-size="12" font-weight="400" fill="#4B5563" >quitan los metadatos EXIF · un archivo vacío,</text>
+<text x="16" y="612.04" font-size="12" font-weight="400" fill="#4B5563" >dañado o no convertible se rechaza y NO consume el</text>
+<text x="16" y="628.84" font-size="12" font-weight="400" fill="#4B5563" >envío.</text>
+<rect x="16" y="661" width="24" height="24" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.5" />
+<text x="52" y="665.48" font-size="14" font-weight="400" fill="#1A1D21" >Voy a usar mi envío 1 de 2</text>
+<g class="foco" data-name="foco 4"><circle cx="18" cy="663" r="9" fill="#4338CA"/><text x="18" y="667" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text></g>
+<rect x="310" y="647" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="656.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-03</text>
+<rect x="16" y="711" width="343" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="187.5" y="735.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Cancelar</text>
+<g class="foco" data-name="foco 5"><circle cx="18" cy="713" r="9" fill="#4338CA"/><text x="18" y="717" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text></g>
+<text x="16" y="767.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-018</text>
+<rect x="16" y="777" width="343" height="44" fill="#4338CA" rx="8" />
+<text x="187.5" y="801.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Enviar evidencia</text>
+<g class="foco" data-name="foco 6"><circle cx="18" cy="779" r="9" fill="#4338CA"/><text x="18" y="783" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text></g>
+<text x="16" y="833.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-020</text>
+<rect x="8" y="92" width="359" height="761" fill="none" rx="4" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="12" y="87.2" font-size="10" font-weight="600" fill="#4338CA" >‹main›</text>
+</g>
+<g id="nav" data-name="Navegación principal">
+<rect x="0" y="883" width="375" height="64" fill="#FFFFFF" />
+<line x1="0" y1="883" x2="375" y2="883" stroke="#8D97A8" stroke-width="1"/>
+<rect x="29.5" y="893" width="16" height="16" fill="#EBEEF3" rx="3" stroke="#8D97A8" stroke-width="1" />
+<text x="37.5" y="924.02" font-size="11" font-weight="400" fill="#1A1D21" text-anchor="middle" >Inicio</text>
+<rect x="79" y="887" width="67" height="56" fill="#E0E4FF" rx="8" stroke="#4338CA" stroke-width="2" />
+<rect x="104.5" y="893" width="16" height="16" fill="#EBEEF3" rx="3" stroke="#8D97A8" stroke-width="1" />
+<text x="112.5" y="924.02" font-size="11" font-weight="700" fill="#1A1D21" text-anchor="middle" >Agenda</text>
+<rect x="179.5" y="893" width="16" height="16" fill="#EBEEF3" rx="3" stroke="#8D97A8" stroke-width="1" />
+<text x="187.5" y="924.02" font-size="11" font-weight="400" fill="#1A1D21" text-anchor="middle" >Metas</text>
+<rect x="254.5" y="893" width="16" height="16" fill="#EBEEF3" rx="3" stroke="#8D97A8" stroke-width="1" />
+<text x="262.5" y="924.02" font-size="11" font-weight="400" fill="#1A1D21" text-anchor="middle" >Ranking</text>
+<rect x="329.5" y="893" width="16" height="16" fill="#EBEEF3" rx="3" stroke="#8D97A8" stroke-width="1" />
+<text x="337.5" y="924.02" font-size="11" font-weight="400" fill="#1A1D21" text-anchor="middle" >Perfil</text>
+<g class="foco" data-name="foco 7"><circle cx="10" cy="891" r="9" fill="#4338CA"/><text x="10" y="895" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text></g>
+<text x="187.5" y="879.2" font-size="10" font-weight="600" fill="#4338CA" text-anchor="middle" >‹navigation: Principal›</text>
+<rect x="320" y="879" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="324" y="888.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-21</text>
+</g>
+</g>
+<rect x="0" y="971" width="375" height="1028" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1" />
+<text x="16" y="992.48" font-size="14" font-weight="700" fill="#1A1D21" >Anotaciones — PAN-019 (móvil 375 px)</text>
+<text x="16" y="1018.84" font-size="12" font-weight="700" fill="#4338CA" >Ficha</text>
+<text x="16" y="1036.84" font-size="12" font-weight="400" fill="#1A1D21" >PAN-019 · Cargar evidencia (1.er y 2.º envío)</text>
+<text x="16" y="1053.84" font-size="12" font-weight="400" fill="#1A1D21" >Ruta: /submetas/:id/evidencia · Rol: cliente</text>
+<text x="16" y="1070.84" font-size="12" font-weight="400" fill="#1A1D21" >CU: CU-013, CU-015, CU-014</text>
+<text x="16" y="1087.84" font-size="12" font-weight="400" fill="#1A1D21" >Layout: APP</text>
+<text x="16" y="1124.84" font-size="12" font-weight="700" fill="#4338CA" >Orden de foco (Tab)</text>
+<text x="16" y="1142.84" font-size="12" font-weight="400" fill="#1A1D21" >1  Saltar al contenido</text>
+<text x="16" y="1159.84" font-size="12" font-weight="400" fill="#1A1D21" >2  Menú de usuario (Cerrar sesión, Pomodoro,</text>
+<text x="16" y="1175.8" font-size="12" font-weight="400" fill="#1A1D21" >Preferencias)</text>
+<text x="16" y="1192.84" font-size="12" font-weight="400" fill="#1A1D21" >3  Elegir archivo</text>
+<text x="16" y="1209.84" font-size="12" font-weight="400" fill="#1A1D21" >4  Voy a usar mi envío 1 de 2</text>
+<text x="16" y="1226.84" font-size="12" font-weight="400" fill="#1A1D21" >5  Cancelar</text>
+<text x="16" y="1243.84" font-size="12" font-weight="400" fill="#1A1D21" >6  Enviar evidencia</text>
+<text x="16" y="1260.84" font-size="12" font-weight="400" fill="#1A1D21" >7  Navegación principal (barra inferior de 5</text>
+<text x="16" y="1276.8" font-size="12" font-weight="400" fill="#1A1D21" >destinos)</text>
+<text x="16" y="1316.84" font-size="12" font-weight="700" fill="#4338CA" >Regiones / landmarks ARIA</text>
+<text x="16" y="1334.84" font-size="12" font-weight="400" fill="#1A1D21" >banner</text>
+<text x="16" y="1351.84" font-size="12" font-weight="400" fill="#1A1D21" >main</text>
+<text x="16" y="1368.84" font-size="12" font-weight="400" fill="#1A1D21" >navigation</text>
+<text x="16" y="1404.84" font-size="12" font-weight="700" fill="#4338CA" >Componentes</text>
+<text x="16" y="1422.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-03 Controles de selección</text>
+<text x="16" y="1439.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-05 Selector de archivo con avisos de formato</text>
+<text x="16" y="1456.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-18 Reloj de ventana (cuenta regresiva)</text>
+<text x="16" y="1473.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-21 Navegación</text>
+<text x="16" y="1510.84" font-size="12" font-weight="700" fill="#4338CA" >Endpoints (OpenAPI)</text>
+<text x="16" y="1528.84" font-size="12" font-weight="400" fill="#1A1D21" >EP-035, EP-036, EP-014, EP-015, EP-031</text>
+<text x="16" y="1562.84" font-size="12" font-weight="700" fill="#4338CA" >Navegación (acción → destino)</text>
+<text x="16" y="1580.84" font-size="12" font-weight="400" fill="#1A1D21" >Cancelar → PAN-018 Detalle de submeta</text>
+<text x="16" y="1597.84" font-size="12" font-weight="400" fill="#1A1D21" >Enviar evidencia → PAN-020 Estado de la evaluación</text>
+<text x="16" y="1613.8" font-size="12" font-weight="400" fill="#1A1D21" >y reintento</text>
+<text x="16" y="1648.84" font-size="12" font-weight="700" fill="#4338CA" >Estados diseñados</text>
+<text x="16" y="1666.84" font-size="12" font-weight="400" fill="#1A1D21" >CAR: Cargando</text>
+<text x="16" y="1683.84" font-size="12" font-weight="400" fill="#1A1D21" >VAL: Validación (422)</text>
+<text x="16" y="1700.84" font-size="12" font-weight="400" fill="#1A1D21" >CONF: Conflicto (409)</text>
+<text x="16" y="1717.84" font-size="12" font-weight="400" fill="#1A1D21" >IA-OFF: Sin consentimiento de IA</text>
+<text x="16" y="1734.84" font-size="12" font-weight="400" fill="#1A1D21" >ERR: Error recuperable</text>
+<text x="16" y="1751.84" font-size="12" font-weight="400" fill="#1A1D21" >OFF: Sin conexión</text>
+<text x="16" y="1768.84" font-size="12" font-weight="400" fill="#1A1D21" >PERM: Sin permiso (403/404)</text>
+<text x="16" y="1785.84" font-size="12" font-weight="400" fill="#1A1D21" >18+: 18+ pendiente</text>
+<text x="16" y="1802.84" font-size="12" font-weight="400" fill="#1A1D21" >Ver PAN-019_cargar-evidencia_estados.svg</text>
+<text x="16" y="1844.84" font-size="12" font-weight="700" fill="#4338CA" >Notas de diseño</text>
+<text x="16" y="1862.84" font-size="12" font-weight="400" fill="#1A1D21" >Formatos: png, jpg, jpeg, webp, gif, txt, pdf,</text>
+<text x="16" y="1878.8" font-size="12" font-weight="400" fill="#1A1D21" >docx, doc, xlsx, xls; máx. 25 MB.</text>
+<text x="16" y="1895.84" font-size="12" font-weight="400" fill="#1A1D21" >Avisos: GIF solo primer fotograma; Word/Excel a</text>
+<text x="16" y="1911.8" font-size="12" font-weight="400" fill="#1A1D21" >texto; EXIF eliminado (D-38, D-61, D-71).</text>
+<text x="16" y="1949.2" font-size="10" font-weight="400" fill="#4B5563" >Leyenda: círculo índigo = orden de foco · recuadro punteado =</text>
+<text x="16" y="1963.2" font-size="10" font-weight="400" fill="#4B5563" >landmark ARIA · etiqueta gris = componente · → PAN =</text>
+<text x="16" y="1977.2" font-size="10" font-weight="400" fill="#4B5563" >navegación</text>
+</svg>

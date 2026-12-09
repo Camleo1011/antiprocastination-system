@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1162" viewBox="0 0 1280 1162" role="img" aria-labelledby="t d" data-pan="PAN-028" data-viewport="desktop" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-028 Aviso de consentimiento de IA — wireframe desktop</title>
+<desc id="d">Wireframe de baja fidelidad de PAN-028 (Aviso de consentimiento de IA), escritorio 1280 px. Ruta (modal), rol cliente. CU CU-005, CU-006, CU-007, CU-013, CU-025. Estructura, orden de foco numerado (2 elementos), regiones ARIA (dialog), componentes COMP-12 y navegación hacia otras pantallas. Estados: CAR OK ERR OFF IA-OFF 18+.</desc>
+<rect width="1280" height="1162" fill="#FFFFFF"/>
+<g id="pantalla" data-name="Pantalla PAN-028 desktop">
+<rect x="0" y="0" width="1280" height="800" fill="#D7DDE8" stroke="#8D97A8" stroke-width="1" />
+<rect x="0" y="0" width="1280" height="80" fill="#FFFFFF" opacity="0.5"/>
+<rect x="24" y="110" width="768" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="180" width="768" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="250" width="768" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="320" width="768" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="390" width="768" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="460" width="768" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<text x="640" y="37.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="middle" >(página de fondo inerte: aria-hidden / inert)</text>
+<g id="dialog" data-name="Diálogo (role=dialog, aria-modal=true)">
+<rect x="380" y="225.5" width="520" height="349" fill="#FFFFFF" rx="16" stroke="#1A1D21" stroke-width="2" />
+<text x="400" y="261.9" font-size="20" font-weight="600" fill="#1A1D21" >Aviso de consentimiento de IA</text>
+<rect x="400" y="286.5" width="480" height="194" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="414" y="311.62" font-size="16" font-weight="700" fill="#1A1D21" >Uso de un servicio externo de IA</text>
+<text x="414" y="335.98" font-size="14" font-weight="400" fill="#1A1D21" >Se envía: la descripción de la meta y los archivos de</text>
+<text x="414" y="355.58" font-size="14" font-weight="400" fill="#1A1D21" >evidencia.</text>
+<text x="414" y="376.98" font-size="14" font-weight="400" fill="#1A1D21" >No se envía: tu nombre, correo ni identificadores.</text>
+<text x="414" y="397.98" font-size="14" font-weight="400" fill="#1A1D21" >A las imágenes se les quitan los metadatos antes de</text>
+<text x="414" y="417.58" font-size="14" font-weight="400" fill="#1A1D21" >enviarlas.</text>
+<text x="414" y="438.98" font-size="14" font-weight="400" fill="#1A1D21" >Si no aceptas: solo metas sin evidencia, sin desglose</text>
+<text x="414" y="458.58" font-size="14" font-weight="400" fill="#1A1D21" >automático, recomendaciones ni fechas sugeridas.</text>
+<rect x="823" y="280.5" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="827" y="289.7" font-size="10" font-weight="600" fill="#1A1D21" >COMP-12</text>
+<rect x="400" y="496.5" width="197" height="44" fill="#4338CA" rx="8" />
+<text x="498.5" y="520.98" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Acepto el uso de IA</text>
+<g class="foco" data-name="foco 1"><circle cx="402" cy="498.5" r="9" fill="#4338CA"/><text x="402" y="502.5" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text></g>
+<text x="400" y="552.52" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-010 / PAN-018</text>
+<rect x="609" y="496.5" width="120" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="669" y="520.98" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Ahora no</text>
+<g class="foco" data-name="foco 2"><circle cx="611" cy="498.5" r="9" fill="#4338CA"/><text x="611" y="502.5" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text></g>
+<text x="388" y="217.7" font-size="10" font-weight="600" fill="#4338CA" >‹dialog aria-modal, aria-labelledby›</text>
+<text x="388" y="588.7" font-size="10" font-weight="400" fill="#4B5563" >Foco atrapado · Escape cierra · el foco vuelve al elemento que lo abrió</text>
+</g>
+</g>
+<rect x="0" y="824" width="1280" height="338" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1" />
+<text x="24" y="845.48" font-size="14" font-weight="700" fill="#1A1D21" >Anotaciones — PAN-028 (escritorio 1280 px)</text>
+<text x="24" y="871.84" font-size="12" font-weight="700" fill="#4338CA" >Ficha</text>
+<text x="24" y="889.84" font-size="12" font-weight="400" fill="#1A1D21" >PAN-028 · Aviso de consentimiento de IA</text>
+<text x="24" y="906.84" font-size="12" font-weight="400" fill="#1A1D21" >Ruta: (modal) · Rol: cliente</text>
+<text x="24" y="923.84" font-size="12" font-weight="400" fill="#1A1D21" >CU: CU-005, CU-006, CU-007, CU-013, CU-025</text>
+<text x="24" y="940.84" font-size="12" font-weight="400" fill="#1A1D21" >Layout: MODAL</text>
+<text x="442.667" y="871.84" font-size="12" font-weight="700" fill="#4338CA" >Orden de foco (Tab)</text>
+<text x="442.667" y="889.84" font-size="12" font-weight="400" fill="#1A1D21" >1  Acepto el uso de IA</text>
+<text x="442.667" y="906.84" font-size="12" font-weight="400" fill="#1A1D21" >2  Ahora no</text>
+<text x="861.333" y="871.84" font-size="12" font-weight="700" fill="#4338CA" >Regiones / landmarks ARIA</text>
+<text x="861.333" y="889.84" font-size="12" font-weight="400" fill="#1A1D21" >dialog</text>
+<text x="861.333" y="923.84" font-size="12" font-weight="700" fill="#4338CA" >Componentes</text>
+<text x="861.333" y="941.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-12 Aviso de consentimiento de IA</text>
+<text x="442.667" y="941.84" font-size="12" font-weight="700" fill="#4338CA" >Endpoints (OpenAPI)</text>
+<text x="442.667" y="959.84" font-size="12" font-weight="400" fill="#1A1D21" >EP-014, EP-015</text>
+<text x="861.333" y="975.84" font-size="12" font-weight="700" fill="#4338CA" >Navegación (acción → destino)</text>
+<text x="861.333" y="993.84" font-size="12" font-weight="400" fill="#1A1D21" >Acepto el uso de IA → PAN-010 Crear meta (paso 1): datos</text>
+<text x="861.333" y="1010.84" font-size="12" font-weight="400" fill="#1A1D21" >Acepto el uso de IA → PAN-018 Detalle de submeta</text>
+<text x="24" y="977.84" font-size="12" font-weight="700" fill="#4338CA" >Estados diseñados</text>
+<text x="24" y="995.84" font-size="12" font-weight="400" fill="#1A1D21" >CAR: Cargando</text>
+<text x="24" y="1012.84" font-size="12" font-weight="400" fill="#1A1D21" >OK: Éxito</text>
+<text x="24" y="1029.84" font-size="12" font-weight="400" fill="#1A1D21" >ERR: Error recuperable</text>
+<text x="24" y="1046.84" font-size="12" font-weight="400" fill="#1A1D21" >OFF: Sin conexión</text>
+<text x="24" y="1063.84" font-size="12" font-weight="400" fill="#1A1D21" >IA-OFF: Sin consentimiento de IA</text>
+<text x="24" y="1080.84" font-size="12" font-weight="400" fill="#1A1D21" >18+: 18+ pendiente</text>
+<text x="24" y="1097.84" font-size="12" font-weight="400" fill="#1A1D21" >Ver PAN-028_aviso-ia_estados.svg</text>
+<text x="442.667" y="993.84" font-size="12" font-weight="700" fill="#4338CA" >Notas de diseño</text>
+<text x="442.667" y="1011.84" font-size="12" font-weight="400" fill="#1A1D21" >Botones de MISMO peso visual (sin patrón oscuro).</text>
+<text x="442.667" y="1028.84" font-size="12" font-weight="400" fill="#1A1D21" >Se abre en el punto de uso, no antes (D-29, D-33).</text>
+<text x="24" y="1140.2" font-size="10" font-weight="400" fill="#4B5563" >Leyenda: círculo índigo = orden de foco · recuadro punteado = landmark ARIA · etiqueta gris = componente · → PAN = navegación</text>
+</svg>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="1566" viewBox="0 0 375 1566" role="img" aria-labelledby="t d" data-pan="PAN-035" data-viewport="movil" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-035 Bloquear o desbloquear cuenta — wireframe movil</title>
+<desc id="d">Wireframe de baja fidelidad de PAN-035 (Bloquear o desbloquear cuenta), móvil 375 px. Ruta (modal), rol moderador+. CU CU-020. Estructura, orden de foco numerado (2 elementos), regiones ARIA (dialog), componentes ninguno y navegación hacia otras pantallas. Estados: CAR CONF ERR OFF PERM OK.</desc>
+<rect width="375" height="1566" fill="#FFFFFF"/>
+<g id="pantalla" data-name="Pantalla PAN-035 movil">
+<rect x="0" y="0" width="375" height="812" fill="#D7DDE8" stroke="#8D97A8" stroke-width="1" />
+<rect x="0" y="0" width="375" height="80" fill="#FFFFFF" opacity="0.5"/>
+<rect x="24" y="110" width="225" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="180" width="225" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="250" width="225" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="320" width="225" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="390" width="225" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="460" width="225" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<text x="187.5" y="37.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="middle" >(página de fondo inerte: aria-hidden / inert)</text>
+<g id="dialog" data-name="Diálogo (role=dialog, aria-modal=true)">
+<rect x="0" y="418" width="375" height="394" fill="#FFFFFF" rx="16" stroke="#1A1D21" stroke-width="2" />
+<rect x="167.5" y="426" width="40" height="4" fill="#8D97A8" rx="2" />
+<text x="20" y="456.4" font-size="20" font-weight="600" fill="#1A1D21" >Bloquear o desbloquear</text>
+<text x="20" y="481.4" font-size="20" font-weight="600" fill="#1A1D21" >cuenta</text>
+<text x="20" y="517.48" font-size="14" font-weight="400" fill="#1A1D21" >Cuenta: Ana Gómez · ana@correo.com</text>
+<text x="20" y="552.48" font-size="14" font-weight="700" fill="#1A1D21" >•</text>
+<text x="36" y="552.48" font-size="14" font-weight="400" fill="#1A1D21" >BLOQUEAR: se revocan sus sesiones y deja</text>
+<text x="36" y="572.08" font-size="14" font-weight="400" fill="#1A1D21" >de aparecer en el ranking de clientes.</text>
+<text x="20" y="595.48" font-size="14" font-weight="700" fill="#1A1D21" >•</text>
+<text x="36" y="595.48" font-size="14" font-weight="400" fill="#1A1D21" >DESBLOQUEAR (solo si el bloqueo es</text>
+<text x="36" y="615.08" font-size="14" font-weight="400" fill="#1A1D21" >administrativo): puede iniciar sesión y</text>
+<text x="36" y="634.68" font-size="14" font-weight="400" fill="#1A1D21" >reaparece.</text>
+<rect x="20" y="658" width="335" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="187.5" y="682.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Cancelar</text>
+<g class="foco" data-name="foco 1"><circle cx="22" cy="660" r="9" fill="#4338CA"/><text x="22" y="664" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text></g>
+<text x="20" y="714.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-032</text>
+<rect x="20" y="724" width="335" height="44" fill="#1A1D21" rx="8" />
+<text x="187.5" y="748.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Bloquear cuenta</text>
+<g class="foco" data-name="foco 2"><circle cx="22" cy="726" r="9" fill="#4338CA"/><text x="22" y="730" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text></g>
+<text x="20" y="780.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-032</text>
+<text x="8" y="410.2" font-size="10" font-weight="600" fill="#4338CA" >‹dialog aria-modal, aria-labelledby›</text>
+<text x="8" y="826.2" font-size="10" font-weight="400" fill="#4B5563" >Foco atrapado · Escape cierra · el foco vuelve al elemento que lo abrió</text>
+</g>
+</g>
+<rect x="0" y="836" width="375" height="730" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1" />
+<text x="16" y="857.48" font-size="14" font-weight="700" fill="#1A1D21" >Anotaciones — PAN-035 (móvil 375 px)</text>
+<text x="16" y="883.84" font-size="12" font-weight="700" fill="#4338CA" >Ficha</text>
+<text x="16" y="901.84" font-size="12" font-weight="400" fill="#1A1D21" >PAN-035 · Bloquear o desbloquear cuenta</text>
+<text x="16" y="918.84" font-size="12" font-weight="400" fill="#1A1D21" >Ruta: (modal) · Rol: moderador+</text>
+<text x="16" y="935.84" font-size="12" font-weight="400" fill="#1A1D21" >CU: CU-020</text>
+<text x="16" y="952.84" font-size="12" font-weight="400" fill="#1A1D21" >Layout: MODAL</text>
+<text x="16" y="989.84" font-size="12" font-weight="700" fill="#4338CA" >Orden de foco (Tab)</text>
+<text x="16" y="1007.84" font-size="12" font-weight="400" fill="#1A1D21" >1  Cancelar</text>
+<text x="16" y="1024.84" font-size="12" font-weight="400" fill="#1A1D21" >2  Bloquear cuenta</text>
+<text x="16" y="1059.84" font-size="12" font-weight="700" fill="#4338CA" >Regiones / landmarks ARIA</text>
+<text x="16" y="1077.84" font-size="12" font-weight="400" fill="#1A1D21" >dialog</text>
+<text x="16" y="1111.84" font-size="12" font-weight="700" fill="#4338CA" >Componentes</text>
+<text x="16" y="1129.84" font-size="12" font-weight="400" fill="#1A1D21" >(ninguno)</text>
+<text x="16" y="1163.84" font-size="12" font-weight="700" fill="#4338CA" >Endpoints (OpenAPI)</text>
+<text x="16" y="1181.84" font-size="12" font-weight="400" fill="#1A1D21" >EP-050, EP-051</text>
+<text x="16" y="1215.84" font-size="12" font-weight="700" fill="#4338CA" >Navegación (acción → destino)</text>
+<text x="16" y="1233.84" font-size="12" font-weight="400" fill="#1A1D21" >Cancelar → PAN-032 Cuenta: detalle</text>
+<text x="16" y="1250.84" font-size="12" font-weight="400" fill="#1A1D21" >Bloquear cuenta → PAN-032 Cuenta: detalle</text>
+<text x="16" y="1285.84" font-size="12" font-weight="700" fill="#4338CA" >Estados diseñados</text>
+<text x="16" y="1303.84" font-size="12" font-weight="400" fill="#1A1D21" >CAR: Cargando</text>
+<text x="16" y="1320.84" font-size="12" font-weight="400" fill="#1A1D21" >CONF: Conflicto (409)</text>
+<text x="16" y="1337.84" font-size="12" font-weight="400" fill="#1A1D21" >ERR: Error recuperable</text>
+<text x="16" y="1354.84" font-size="12" font-weight="400" fill="#1A1D21" >OFF: Sin conexión</text>
+<text x="16" y="1371.84" font-size="12" font-weight="400" fill="#1A1D21" >PERM: Sin permiso (403/404)</text>
+<text x="16" y="1388.84" font-size="12" font-weight="400" fill="#1A1D21" >OK: Éxito</text>
+<text x="16" y="1405.84" font-size="12" font-weight="400" fill="#1A1D21" >Ver PAN-035_bloquear-cuenta_estados.svg</text>
+<text x="16" y="1445.84" font-size="12" font-weight="700" fill="#4338CA" >Notas de diseño</text>
+<text x="16" y="1463.84" font-size="12" font-weight="400" fill="#1A1D21" >Moderador: la acción solo existe sobre cuentas</text>
+<text x="16" y="1479.8" font-size="12" font-weight="400" fill="#1A1D21" >cliente (D-68).</text>
+<text x="16" y="1516.2" font-size="10" font-weight="400" fill="#4B5563" >Leyenda: círculo índigo = orden de foco · recuadro punteado =</text>
+<text x="16" y="1530.2" font-size="10" font-weight="400" fill="#4B5563" >landmark ARIA · etiqueta gris = componente · → PAN =</text>
+<text x="16" y="1544.2" font-size="10" font-weight="400" fill="#4B5563" >navegación</text>
+</svg>

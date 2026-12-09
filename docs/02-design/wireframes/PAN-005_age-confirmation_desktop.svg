@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1214" viewBox="0 0 1280 1214" role="img" aria-labelledby="t d" data-pan="PAN-005" data-viewport="desktop" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-005 Declaración de mayoría de edad pendiente — wireframe desktop</title>
+<desc id="d">Wireframe de baja fidelidad de PAN-005 (Declaración de mayoría de edad pendiente), escritorio 1280 px. Ruta /mayoria-de-edad, rol cliente. CU CU-002, CU-019. Estructura, orden de foco numerado (4 elementos), regiones ARIA (banner, form: Declaración de mayoría de edad, main), componentes COMP-13 y navegación hacia otras pantallas. Estados: CAR VAL PERM ERR OFF OK 18+.</desc>
+<rect width="1280" height="1214" fill="#FFFFFF"/>
+<g id="pantalla" data-name="Pantalla PAN-005 desktop">
+<rect x="0" y="0" width="1280" height="800" fill="#F5F7FA" stroke="#8D97A8" stroke-width="1" />
+<rect x="0" y="0" width="1280" height="24" fill="#E0E4FF" />
+<text x="10" y="14.02" font-size="11" font-weight="600" fill="#1A1D21" >Saltar al contenido principal (visible al recibir el foco)</text>
+<g class="foco" data-name="foco 1"><circle cx="1264" cy="12" r="9" fill="#4338CA"/><text x="1264" y="16" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text></g>
+<g id="header" data-name="Cabecera (banner)">
+<rect x="0" y="24" width="1280" height="56" fill="#FFFFFF" stroke="#D7DDE8" stroke-width="1" />
+<text x="24" y="55.76" font-size="18" font-weight="700" fill="#4338CA" >FocusStrike</text>
+<text x="640" y="36.2" font-size="10" font-weight="600" fill="#4338CA" text-anchor="middle" >‹banner›</text>
+</g>
+<g id="main" data-name="Contenido principal">
+<rect x="420" y="112" width="440" height="546" fill="#FFFFFF" rx="16" stroke="#8D97A8" stroke-width="1.5" />
+<text x="440" y="160.6" font-size="30" font-weight="700" fill="#1A1D21" >Declaración de mayoría</text>
+<text x="440" y="198.1" font-size="30" font-weight="700" fill="#1A1D21" >de edad pendiente</text>
+<rect x="440" y="227" width="400" height="104" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" stroke-dasharray="6 3" />
+<rect x="440" y="227" width="6" height="104" fill="#4B5563" />
+<rect x="454" y="235" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="461" y="247.02" font-size="11" font-weight="600" fill="#1A1D21" >AVISO</text>
+<text x="454" y="272.48" font-size="14" font-weight="400" fill="#1A1D21" >Tu cuenta fue creada por un administrador.</text>
+<text x="454" y="292.08" font-size="14" font-weight="400" fill="#1A1D21" >Antes de usar FocusStrike debes declarar que</text>
+<text x="454" y="311.68" font-size="14" font-weight="400" fill="#1A1D21" >eres mayor de 18 años.</text>
+<rect x="791" y="219" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="795" y="228.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-13</text>
+<rect x="450" y="375" width="24" height="24" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.5" />
+<text x="486" y="379.48" font-size="14" font-weight="400" fill="#1A1D21" >Declaro ser mayor de 18 años (obligatoria,</text>
+<text x="486" y="399.08" font-size="14" font-weight="400" fill="#1A1D21" >sin premarcar)</text>
+<g class="foco" data-name="foco 2"><circle cx="452" cy="377" r="9" fill="#4338CA"/><text x="452" y="381" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text></g>
+<rect x="781" y="361" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="785" y="370.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-13</text>
+<text x="450" y="438.66" font-size="13" font-weight="400" fill="#4B5563" >Solo se guarda el sello de tiempo de la declaración,</text>
+<text x="450" y="456.86" font-size="13" font-weight="400" fill="#4B5563" >nunca tu fecha de nacimiento.</text>
+<rect x="450" y="480" width="120" height="44" fill="#4338CA" rx="8" />
+<text x="510" y="504.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Continuar</text>
+<g class="foco" data-name="foco 3"><circle cx="452" cy="482" r="9" fill="#4338CA"/><text x="452" y="486" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text></g>
+<text x="450" y="536.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-006</text>
+<text x="468" y="577.48" font-size="14" font-weight="600" fill="#4338CA" >No soy mayor de 18 años: cerrar sesión</text>
+<line x1="468" y1="584" x2="789" y2="584" stroke="#4338CA"/>
+<g class="foco" data-name="foco 4"><circle cx="458" cy="575" r="9" fill="#4338CA"/><text x="458" y="579" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text></g>
+<text x="468" y="597.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-002</text>
+<rect x="440" y="353" width="400" height="281" fill="none" rx="6" stroke="#4338CA" stroke-width="1.2" stroke-dasharray="5 3" />
+<rect x="448" y="343" width="226" height="14" fill="#FFFFFF" rx="3" />
+<text x="452" y="352.2" font-size="10" font-weight="600" fill="#4338CA" >form: Declaración de mayoría de edad</text>
+<rect x="414" y="106" width="452" height="558" fill="none" rx="6" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="420" y="100.2" font-size="10" font-weight="600" fill="#4338CA" >‹main›</text>
+</g>
+</g>
+<rect x="0" y="824" width="1280" height="390" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1" />
+<text x="24" y="845.48" font-size="14" font-weight="700" fill="#1A1D21" >Anotaciones — PAN-005 (escritorio 1280 px)</text>
+<text x="24" y="871.84" font-size="12" font-weight="700" fill="#4338CA" >Ficha</text>
+<text x="24" y="889.84" font-size="12" font-weight="400" fill="#1A1D21" >PAN-005 · Declaración de mayoría de edad pendiente</text>
+<text x="24" y="906.84" font-size="12" font-weight="400" fill="#1A1D21" >Ruta: /mayoria-de-edad · Rol: cliente</text>
+<text x="24" y="923.84" font-size="12" font-weight="400" fill="#1A1D21" >CU: CU-002, CU-019</text>
+<text x="24" y="940.84" font-size="12" font-weight="400" fill="#1A1D21" >Layout: NONE</text>
+<text x="442.667" y="871.84" font-size="12" font-weight="700" fill="#4338CA" >Orden de foco (Tab)</text>
+<text x="442.667" y="889.84" font-size="12" font-weight="400" fill="#1A1D21" >1  Saltar al contenido</text>
+<text x="442.667" y="906.84" font-size="12" font-weight="400" fill="#1A1D21" >2  Declaro ser mayor de 18 años (obligatoria, sin</text>
+<text x="442.667" y="922.8" font-size="12" font-weight="400" fill="#1A1D21" >premarcar)</text>
+<text x="442.667" y="939.84" font-size="12" font-weight="400" fill="#1A1D21" >3  Continuar</text>
+<text x="442.667" y="956.84" font-size="12" font-weight="400" fill="#1A1D21" >4  No soy mayor de 18 años: cerrar sesión</text>
+<text x="861.333" y="871.84" font-size="12" font-weight="700" fill="#4338CA" >Regiones / landmarks ARIA</text>
+<text x="861.333" y="889.84" font-size="12" font-weight="400" fill="#1A1D21" >banner</text>
+<text x="861.333" y="906.84" font-size="12" font-weight="400" fill="#1A1D21" >form: Declaración de mayoría de edad</text>
+<text x="861.333" y="923.84" font-size="12" font-weight="400" fill="#1A1D21" >main</text>
+<text x="861.333" y="959.84" font-size="12" font-weight="700" fill="#4338CA" >Componentes</text>
+<text x="861.333" y="977.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-13 Declaración de mayoría de edad (18+)</text>
+<text x="24" y="977.84" font-size="12" font-weight="700" fill="#4338CA" >Endpoints (OpenAPI)</text>
+<text x="24" y="995.84" font-size="12" font-weight="400" fill="#1A1D21" >EP-059, EP-006, EP-005</text>
+<text x="442.667" y="993.84" font-size="12" font-weight="700" fill="#4338CA" >Navegación (acción → destino)</text>
+<text x="442.667" y="1011.84" font-size="12" font-weight="400" fill="#1A1D21" >Continuar → PAN-006 Inicio</text>
+<text x="442.667" y="1028.84" font-size="12" font-weight="400" fill="#1A1D21" >No soy mayor de 18 años: cerrar sesión → PAN-002 Inicio de</text>
+<text x="442.667" y="1044.8" font-size="12" font-weight="400" fill="#1A1D21" >sesión</text>
+<text x="861.333" y="1011.84" font-size="12" font-weight="700" fill="#4338CA" >Estados diseñados</text>
+<text x="861.333" y="1029.84" font-size="12" font-weight="400" fill="#1A1D21" >CAR: Cargando</text>
+<text x="861.333" y="1046.84" font-size="12" font-weight="400" fill="#1A1D21" >VAL: Validación (422)</text>
+<text x="861.333" y="1063.84" font-size="12" font-weight="400" fill="#1A1D21" >PERM: Sin permiso (403/404)</text>
+<text x="861.333" y="1080.84" font-size="12" font-weight="400" fill="#1A1D21" >ERR: Error recuperable</text>
+<text x="861.333" y="1097.84" font-size="12" font-weight="400" fill="#1A1D21" >OFF: Sin conexión</text>
+<text x="861.333" y="1114.84" font-size="12" font-weight="400" fill="#1A1D21" >OK: Éxito</text>
+<text x="861.333" y="1131.84" font-size="12" font-weight="400" fill="#1A1D21" >18+: 18+ pendiente</text>
+<text x="861.333" y="1148.84" font-size="12" font-weight="400" fill="#1A1D21" >Ver PAN-005_mayoria-edad_estados.svg</text>
+<text x="24" y="1029.84" font-size="12" font-weight="700" fill="#4338CA" >Notas de diseño</text>
+<text x="24" y="1047.84" font-size="12" font-weight="400" fill="#1A1D21" >Sin barra de navegación: el resto de la app está bloqueada</text>
+<text x="24" y="1063.8" font-size="12" font-weight="400" fill="#1A1D21" >(D-65).</text>
+<text x="24" y="1080.84" font-size="12" font-weight="400" fill="#1A1D21" >Se muestra una sola vez por cuenta.</text>
+<text x="24" y="1192.2" font-size="10" font-weight="400" fill="#4B5563" >Leyenda: círculo índigo = orden de foco · recuadro punteado = landmark ARIA · etiqueta gris = componente · → PAN = navegación</text>
+</svg>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="940" viewBox="0 0 1280 940" role="img" aria-labelledby="t d" data-pan="PAN-048" data-viewport="estados" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-048 Error 403: sin permiso — wireframe estados</title>
+<desc id="d">Wireframe de baja fidelidad de los estados de PAN-048 (Error 403: sin permiso): Estado: sin permiso (403/404) (PERM); Estado: sin conexión (OFF); Variante: NIVEL_ADMIN_INSUFICIENTE; Variante: ORIGEN_NO_PERMITIDO; Variante: MAYORIA_EDAD_REQUERIDA (D-77). Cada panel es un estado con su mensaje, acción de salida y navegación.</desc>
+<rect width="1280" height="940" fill="#FFFFFF"/>
+<text x="20" y="40" font-size="24" font-weight="700" fill="#1A1D21">PAN-048 — Error 403: sin permiso: estados</text>
+<text x="20" y="64" font-size="13" fill="#4B5563">Paneles móviles (375 px) del contenido principal; el escritorio cambia solo la disposición. Cabecera y navegación omitidas: ver los wireframes de pantalla.</text>
+<g id="PAN-048-estado-1" data-name="Estado: sin permiso (403/404) (PERM)" transform="translate(20,96)">
+<rect x="0" y="0" width="375" height="292" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5" rx="12"/>
+<rect x="0" y="0" width="375" height="36" fill="#E0E4FF" rx="12"/>
+<text x="14" y="23" font-size="14" font-weight="700" fill="#1A1D21">Estado: sin permiso (403/404) (PERM)</text>
+<g>
+<text x="16" y="70.76" font-size="18" font-weight="700" fill="#1A1D21" >Error 403: sin permiso</text>
+<rect x="16" y="90" width="343" height="85" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" stroke-dasharray="6 3" />
+<rect x="16" y="90" width="6" height="85" fill="#4B5563" />
+<rect x="30" y="98" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="110.02" font-size="11" font-weight="600" fill="#1A1D21" >AVISO</text>
+<text x="351" y="108.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=alert</text>
+<text x="30" y="135.48" font-size="14" font-weight="400" fill="#1A1D21" >No tienes permiso para ver esto (403</text>
+<text x="30" y="155.08" font-size="14" font-weight="400" fill="#1A1D21" >ROL_NO_PERMITIDO).</text>
+<rect x="310" y="82" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="91.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-16</text>
+<rect x="16" y="191" width="343" height="44" fill="#4338CA" rx="8" />
+<text x="187.5" y="215.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Ir a mi inicio</text>
+<text x="16" y="247.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-006 / PAN-030</text>
+</g>
+</g>
+<g id="PAN-048-estado-2" data-name="Estado: sin conexión (OFF)" transform="translate(435,96)">
+<rect x="0" y="0" width="375" height="292" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5" rx="12"/>
+<rect x="0" y="0" width="375" height="36" fill="#E0E4FF" rx="12"/>
+<text x="14" y="23" font-size="14" font-weight="700" fill="#1A1D21">Estado: sin conexión (OFF)</text>
+<g>
+<text x="16" y="70.76" font-size="18" font-weight="700" fill="#1A1D21" >Error 403: sin permiso</text>
+<rect x="16" y="90" width="343" height="104" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" stroke-dasharray="6 3" />
+<rect x="16" y="90" width="6" height="104" fill="#4B5563" />
+<rect x="30" y="98" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="110.02" font-size="11" font-weight="600" fill="#1A1D21" >AVISO</text>
+<text x="351" y="108.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=status</text>
+<text x="30" y="135.48" font-size="14" font-weight="400" fill="#1A1D21" >Sin conexión. No podemos comprobar tu</text>
+<text x="30" y="155.08" font-size="14" font-weight="400" fill="#1A1D21" >permiso ahora; se reintentará al volver</text>
+<text x="30" y="174.68" font-size="14" font-weight="400" fill="#1A1D21" >la conexión.</text>
+<rect x="310" y="82" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="91.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-30</text>
+<rect x="16" y="210" width="122" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="77" y="234.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Reintentar</text>
+<text x="16" y="266.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-054</text>
+</g>
+</g>
+<g id="PAN-048-estado-3" data-name="Variante: NIVEL_ADMIN_INSUFICIENTE" transform="translate(850,96)">
+<rect x="0" y="0" width="375" height="292" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5" rx="12"/>
+<rect x="0" y="0" width="375" height="36" fill="#E0E4FF" rx="12"/>
+<text x="14" y="23" font-size="14" font-weight="700" fill="#1A1D21">Variante: NIVEL_ADMIN_INSUFICIENTE</text>
+<g>
+<text x="16" y="70.76" font-size="18" font-weight="700" fill="#1A1D21" >Error 403: sin permiso</text>
+<rect x="16" y="90" width="343" height="85" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" stroke-dasharray="6 3" />
+<rect x="16" y="90" width="6" height="85" fill="#4B5563" />
+<rect x="30" y="98" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="110.02" font-size="11" font-weight="600" fill="#1A1D21" >AVISO</text>
+<text x="351" y="108.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=alert</text>
+<text x="30" y="135.48" font-size="14" font-weight="400" fill="#1A1D21" >Tu nivel de administrador no permite</text>
+<text x="30" y="155.08" font-size="14" font-weight="400" fill="#1A1D21" >esta acción.</text>
+<rect x="310" y="82" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="91.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-16</text>
+<rect x="16" y="191" width="343" height="44" fill="#4338CA" rx="8" />
+<text x="187.5" y="215.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Volver al panel</text>
+<text x="16" y="247.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-030</text>
+</g>
+</g>
+<g id="PAN-048-estado-4" data-name="Variante: ORIGEN_NO_PERMITIDO" transform="translate(20,420)">
+<rect x="0" y="0" width="375" height="418" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5" rx="12"/>
+<rect x="0" y="0" width="375" height="36" fill="#E0E4FF" rx="12"/>
+<text x="14" y="23" font-size="14" font-weight="700" fill="#1A1D21">Variante: ORIGEN_NO_PERMITIDO</text>
+<g>
+<text x="16" y="70.76" font-size="18" font-weight="700" fill="#1A1D21" >Error 403: sin permiso</text>
+<rect x="16" y="90" width="343" height="104" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" stroke-dasharray="6 3" />
+<rect x="16" y="90" width="6" height="104" fill="#4B5563" />
+<rect x="30" y="98" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="110.02" font-size="11" font-weight="600" fill="#1A1D21" >AVISO</text>
+<text x="351" y="108.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=alert</text>
+<text x="30" y="135.48" font-size="14" font-weight="400" fill="#1A1D21" >No pudimos validar el origen de la</text>
+<text x="30" y="155.08" font-size="14" font-weight="400" fill="#1A1D21" >solicitud. Recarga la página e inténtalo</text>
+<text x="30" y="174.68" font-size="14" font-weight="400" fill="#1A1D21" >de nuevo.</text>
+<rect x="310" y="82" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="91.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-16</text>
+<rect x="16" y="210" width="343" height="44" fill="#4338CA" rx="8" />
+<text x="187.5" y="234.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Recargar la página</text>
+</g>
+</g>
+<g id="PAN-048-estado-5" data-name="Variante: MAYORIA_EDAD_REQUERIDA (D-77)" transform="translate(435,420)">
+<rect x="0" y="0" width="375" height="418" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5" rx="12"/>
+<rect x="0" y="0" width="375" height="36" fill="#E0E4FF" rx="12"/>
+<text x="14" y="23" font-size="14" font-weight="700" fill="#1A1D21">Variante: MAYORIA_EDAD_REQUERIDA (D-77)</text>
+<g>
+<text x="16" y="70.76" font-size="18" font-weight="700" fill="#1A1D21" >Error 403: sin permiso</text>
+<text x="16" y="106.4" font-size="20" font-weight="600" fill="#1A1D21" >Falta un paso para usar esta</text>
+<text x="16" y="131.4" font-size="20" font-weight="600" fill="#1A1D21" >función</text>
+<rect x="16" y="156" width="343" height="104" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" stroke-dasharray="6 3" />
+<rect x="16" y="156" width="6" height="104" fill="#4B5563" />
+<rect x="30" y="164" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="176.02" font-size="11" font-weight="600" fill="#1A1D21" >AVISO</text>
+<text x="351" y="174.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=alert</text>
+<text x="30" y="201.48" font-size="14" font-weight="400" fill="#1A1D21" >Tu cuenta aún no tiene la declaración de</text>
+<text x="30" y="221.08" font-size="14" font-weight="400" fill="#1A1D21" >mayoría de edad (403</text>
+<text x="30" y="240.68" font-size="14" font-weight="400" fill="#1A1D21" >MAYORIA_EDAD_REQUERIDA).</text>
+<rect x="310" y="148" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="157.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-13</text>
+<rect x="16" y="276" width="343" height="44" fill="#4338CA" rx="8" />
+<text x="187.5" y="300.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Declarar mayoría de edad</text>
+<text x="16" y="332.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-005</text>
+<text x="34" y="373.48" font-size="14" font-weight="600" fill="#4338CA" >Cerrar sesión</text>
+<line x1="34" y1="380" x2="145" y2="380" stroke="#4338CA"/>
+</g>
+</g>
+<text x="20" y="904" font-size="11" fill="#4B5563">Componentes: COMP-13, COMP-16, COMP-30 · Navegación: PAN-005, PAN-006, PAN-030, PAN-054</text>
+<text x="20" y="922" font-size="11" fill="#4B5563">Wireframe de baja fidelidad (v0.1, 2026-11-02, disenador-ui-ux). Sin color de marca: gris con acento indigo.</text>
+</svg>

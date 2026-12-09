@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="2091" viewBox="0 0 375 2091" role="img" aria-labelledby="t d" data-pan="PAN-033" data-viewport="movil" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-033 Cuentas: crear — wireframe movil</title>
+<desc id="d">Wireframe de baja fidelidad de PAN-033 (Cuentas: crear), móvil 375 px. Ruta /admin/cuentas/nueva, rol moderador+. CU CU-019. Estructura, orden de foco numerado (10 elementos), regiones ARIA (banner, form: Nueva cuenta, main, navigation), componentes COMP-02, COMP-03, COMP-13, COMP-21, COMP-29 y navegación hacia otras pantallas. Estados: CAR VAL CONF ERR OFF OK PERM.</desc>
+<rect width="375" height="2091" fill="#FFFFFF"/>
+<g id="pantalla" data-name="Pantalla PAN-033 movil">
+<rect x="0" y="0" width="375" height="1033" fill="#F5F7FA" stroke="#8D97A8" stroke-width="1" />
+<rect x="0" y="0" width="375" height="24" fill="#E0E4FF" />
+<text x="10" y="14.02" font-size="11" font-weight="600" fill="#1A1D21" >Saltar al contenido principal (visible al recibir el foco)</text>
+<g class="foco" data-name="foco 1"><circle cx="359" cy="12" r="9" fill="#4338CA"/><text x="359" y="16" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text></g>
+<g id="header" data-name="Cabecera (banner)">
+<rect x="0" y="24" width="375" height="56" fill="#FFFFFF" />
+<line x1="0" y1="80" x2="375" y2="80" stroke="#D7DDE8" stroke-width="1"/>
+<text x="16" y="55.76" font-size="18" font-weight="700" fill="#4338CA" >FocusStrike</text>
+<rect x="262" y="30" width="97" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="310.5" y="54.48" font-size="14" font-weight="600" fill="#1A1D21" text-anchor="middle" >Cuenta ▾</text>
+<g class="foco" data-name="foco 2"><circle cx="264" cy="32" r="9" fill="#4338CA"/><text x="264" y="36" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text></g>
+<rect x="310" y="20" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="29.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-21</text>
+<rect x="0" y="24" width="375" height="56" fill="none" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="110" y="36.2" font-size="10" font-weight="600" fill="#4338CA" text-anchor="middle" >‹banner›</text>
+</g>
+<g id="nav" data-name="Navegación de administración">
+<rect x="0" y="80" width="375" height="52" fill="#EBEEF3" />
+<rect x="16" y="96" width="131" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="23" y="108.84" font-size="12" font-weight="600" fill="#1A1D21" >Nivel: Moderador</text>
+<rect x="235" y="84" width="124" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="297" y="107.66" font-size="13" font-weight="600" fill="#1A1D21" text-anchor="middle" >☰ Secciones</text>
+<g class="foco" data-name="foco 3"><circle cx="237" cy="86" r="9" fill="#4338CA"/><text x="237" y="90" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text></g>
+<rect x="264" y="76" width="105" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="268" y="85.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-21 + COMP-29</text>
+</g>
+<g id="main" data-name="Contenido principal (main)">
+<text x="16" y="175.68" font-size="24" font-weight="700" fill="#1A1D21" >Cuentas: crear</text>
+<rect x="16" y="202" width="343" height="124" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<rect x="16" y="202" width="6" height="124" fill="#4B5563" />
+<rect x="30" y="210" width="42" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="222.02" font-size="11" font-weight="600" fill="#1A1D21" >INFO</text>
+<text x="30" y="247.48" font-size="14" font-weight="400" fill="#1A1D21" >La persona deberá declarar que es mayor</text>
+<text x="30" y="267.08" font-size="14" font-weight="400" fill="#1A1D21" >de 18 años en su primer inicio de</text>
+<text x="30" y="286.68" font-size="14" font-weight="400" fill="#1A1D21" >sesión. Su zona horaria será</text>
+<text x="30" y="306.28" font-size="14" font-weight="400" fill="#1A1D21" >America/Bogota hasta entonces.</text>
+<rect x="310" y="194" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="203.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-13</text>
+<text x="26" y="371.48" font-size="14" font-weight="600" fill="#1A1D21" >Nombre *</text>
+<text x="292" y="371.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">nombre</text>
+<rect x="26" y="382" width="323" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="38" y="406.48" font-size="14" font-weight="400" fill="#4B5563" ></text>
+<g class="foco" data-name="foco 4"><circle cx="28" cy="384" r="9" fill="#4338CA"/><text x="28" y="388" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text></g>
+<rect x="300" y="360" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="304" y="369.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-02</text>
+<text x="26" y="453.48" font-size="14" font-weight="600" fill="#1A1D21" >Correo *</text>
+<text x="292" y="453.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">correo</text>
+<rect x="26" y="464" width="323" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="38" y="488.48" font-size="14" font-weight="400" fill="#4B5563" ></text>
+<g class="foco" data-name="foco 5"><circle cx="28" cy="466" r="9" fill="#4338CA"/><text x="28" y="470" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text></g>
+<rect x="300" y="442" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="304" y="451.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-02</text>
+<text x="26" y="535.48" font-size="14" font-weight="600" fill="#1A1D21" >Contraseña inicial *</text>
+<text x="292" y="535.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">contrasena</text>
+<rect x="26" y="546" width="323" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="337" y="568.84" font-size="12" font-weight="600" fill="#4338CA" text-anchor="end" >Mostrar</text>
+<text x="38" y="570.48" font-size="14" font-weight="400" fill="#4B5563" >••••••••</text>
+<g class="foco" data-name="foco 6"><circle cx="28" cy="548" r="9" fill="#4338CA"/><text x="28" y="552" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text></g>
+<rect x="300" y="524" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="304" y="533.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-02</text>
+<text x="26" y="603.84" font-size="12" font-weight="400" fill="#4B5563" >Política: 8+ caracteres, letra y número. No se</text>
+<text x="26" y="620.64" font-size="12" font-weight="400" fill="#4B5563" >vuelve a mostrar.</text>
+<text x="26" y="658.48" font-size="14" font-weight="600" fill="#1A1D21" >Rol</text>
+<g role="radiogroup" data-name="grupo de opciones">
+<circle cx="38" cy="691" r="10" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5"/>
+<circle cx="38" cy="691" r="5" fill="#1A1D21"/>
+<text x="58" y="686.48" font-size="14" font-weight="600" fill="#1A1D21" >cliente</text>
+<circle cx="38" cy="735" r="10" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1.5"/>
+<text x="58" y="730.48" font-size="14" font-weight="600" fill="#1A1D21" >administrador (solo super)</text>
+</g>
+<g class="foco" data-name="foco 7"><circle cx="28" cy="691" r="9" fill="#4338CA"/><text x="28" y="695" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text></g>
+<rect x="300" y="639" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="304" y="648.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-03</text>
+<text x="26" y="784.48" font-size="14" font-weight="600" fill="#1A1D21" >Nivel de acceso *</text>
+<text x="292" y="784.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="end" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace">nivel_acceso</text>
+<rect x="26" y="795" width="323" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="337" y="819.48" font-size="14" font-weight="400" fill="#1A1D21" text-anchor="end" >▾</text>
+<text x="38" y="819.48" font-size="14" font-weight="400" fill="#4B5563" >soporte / moderador / super</text>
+<g class="foco" data-name="foco 8"><circle cx="28" cy="797" r="9" fill="#4338CA"/><text x="28" y="801" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">8</text></g>
+<rect x="300" y="773" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="304" y="782.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-03</text>
+<rect x="16" y="348" width="343" height="513" fill="none" rx="6" stroke="#4338CA" stroke-width="1.2" stroke-dasharray="5 3" />
+<rect x="24" y="338" width="118" height="14" fill="#FFFFFF" rx="3" />
+<text x="28" y="347.2" font-size="10" font-weight="600" fill="#4338CA" >form: Nueva cuenta</text>
+<rect x="16" y="877" width="343" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="187.5" y="901.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Cancelar</text>
+<g class="foco" data-name="foco 9"><circle cx="18" cy="879" r="9" fill="#4338CA"/><text x="18" y="883" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">9</text></g>
+<text x="16" y="933.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-031</text>
+<rect x="16" y="943" width="343" height="44" fill="#4338CA" rx="8" />
+<text x="187.5" y="967.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Crear cuenta</text>
+<g class="foco" data-name="foco 10"><circle cx="18" cy="945" r="9" fill="#4338CA"/><text x="18" y="949" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">10</text></g>
+<text x="16" y="999.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-032</text>
+<rect x="8" y="144" width="359" height="875" fill="none" rx="4" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="12" y="139.2" font-size="10" font-weight="600" fill="#4338CA" >‹main›</text>
+</g>
+</g>
+<rect x="0" y="1057" width="375" height="1034" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1" />
+<text x="16" y="1078.48" font-size="14" font-weight="700" fill="#1A1D21" >Anotaciones — PAN-033 (móvil 375 px)</text>
+<text x="16" y="1104.84" font-size="12" font-weight="700" fill="#4338CA" >Ficha</text>
+<text x="16" y="1122.84" font-size="12" font-weight="400" fill="#1A1D21" >PAN-033 · Cuentas: crear</text>
+<text x="16" y="1139.84" font-size="12" font-weight="400" fill="#1A1D21" >Ruta: /admin/cuentas/nueva · Rol: moderador+</text>
+<text x="16" y="1156.84" font-size="12" font-weight="400" fill="#1A1D21" >CU: CU-019</text>
+<text x="16" y="1173.84" font-size="12" font-weight="400" fill="#1A1D21" >Layout: ADM</text>
+<text x="16" y="1210.84" font-size="12" font-weight="700" fill="#4338CA" >Orden de foco (Tab)</text>
+<text x="16" y="1228.84" font-size="12" font-weight="400" fill="#1A1D21" >1  Saltar al contenido</text>
+<text x="16" y="1245.84" font-size="12" font-weight="400" fill="#1A1D21" >2  Menú de usuario (Cerrar sesión, Pomodoro,</text>
+<text x="16" y="1261.8" font-size="12" font-weight="400" fill="#1A1D21" >Preferencias)</text>
+<text x="16" y="1278.84" font-size="12" font-weight="400" fill="#1A1D21" >3  Abrir cajón de secciones (Panel, Cuentas,</text>
+<text x="16" y="1294.8" font-size="12" font-weight="400" fill="#1A1D21" >Evidencias…)</text>
+<text x="16" y="1311.84" font-size="12" font-weight="400" fill="#1A1D21" >4  Nombre</text>
+<text x="16" y="1328.84" font-size="12" font-weight="400" fill="#1A1D21" >5  Correo</text>
+<text x="16" y="1345.84" font-size="12" font-weight="400" fill="#1A1D21" >6  Contraseña inicial</text>
+<text x="16" y="1362.84" font-size="12" font-weight="400" fill="#1A1D21" >7  Rol (grupo, flechas)</text>
+<text x="16" y="1379.84" font-size="12" font-weight="400" fill="#1A1D21" >8  Nivel de acceso</text>
+<text x="16" y="1396.84" font-size="12" font-weight="400" fill="#1A1D21" >9  Cancelar</text>
+<text x="16" y="1413.84" font-size="12" font-weight="400" fill="#1A1D21" >10  Crear cuenta</text>
+<text x="16" y="1456.84" font-size="12" font-weight="700" fill="#4338CA" >Regiones / landmarks ARIA</text>
+<text x="16" y="1474.84" font-size="12" font-weight="400" fill="#1A1D21" >banner</text>
+<text x="16" y="1491.84" font-size="12" font-weight="400" fill="#1A1D21" >form: Nueva cuenta</text>
+<text x="16" y="1508.84" font-size="12" font-weight="400" fill="#1A1D21" >main</text>
+<text x="16" y="1525.84" font-size="12" font-weight="400" fill="#1A1D21" >navigation</text>
+<text x="16" y="1562.84" font-size="12" font-weight="700" fill="#4338CA" >Componentes</text>
+<text x="16" y="1580.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-02 Campo de texto y de contraseña</text>
+<text x="16" y="1597.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-03 Controles de selección</text>
+<text x="16" y="1614.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-13 Declaración de mayoría de edad (18+)</text>
+<text x="16" y="1631.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-21 Navegación</text>
+<text x="16" y="1648.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-29 Indicador de nivel de administración</text>
+<text x="16" y="1686.84" font-size="12" font-weight="700" fill="#4338CA" >Endpoints (OpenAPI)</text>
+<text x="16" y="1704.84" font-size="12" font-weight="400" fill="#1A1D21" >EP-044</text>
+<text x="16" y="1738.84" font-size="12" font-weight="700" fill="#4338CA" >Navegación (acción → destino)</text>
+<text x="16" y="1756.84" font-size="12" font-weight="400" fill="#1A1D21" >Cancelar → PAN-031 Cuentas: listado</text>
+<text x="16" y="1773.84" font-size="12" font-weight="400" fill="#1A1D21" >Crear cuenta → PAN-032 Cuenta: detalle</text>
+<text x="16" y="1808.84" font-size="12" font-weight="700" fill="#4338CA" >Estados diseñados</text>
+<text x="16" y="1826.84" font-size="12" font-weight="400" fill="#1A1D21" >CAR: Cargando</text>
+<text x="16" y="1843.84" font-size="12" font-weight="400" fill="#1A1D21" >VAL: Validación (422)</text>
+<text x="16" y="1860.84" font-size="12" font-weight="400" fill="#1A1D21" >CONF: Conflicto (409)</text>
+<text x="16" y="1877.84" font-size="12" font-weight="400" fill="#1A1D21" >ERR: Error recuperable</text>
+<text x="16" y="1894.84" font-size="12" font-weight="400" fill="#1A1D21" >OFF: Sin conexión</text>
+<text x="16" y="1911.84" font-size="12" font-weight="400" fill="#1A1D21" >OK: Éxito</text>
+<text x="16" y="1928.84" font-size="12" font-weight="400" fill="#1A1D21" >PERM: Sin permiso (403/404)</text>
+<text x="16" y="1945.84" font-size="12" font-weight="400" fill="#1A1D21" >Ver PAN-033_cuentas-crear_estados.svg</text>
+<text x="16" y="1986.84" font-size="12" font-weight="700" fill="#4338CA" >Notas de diseño</text>
+<text x="16" y="2004.84" font-size="12" font-weight="400" fill="#1A1D21" >Moderador: la opción «Administrador» no aparece.</text>
+<text x="16" y="2041.2" font-size="10" font-weight="400" fill="#4B5563" >Leyenda: círculo índigo = orden de foco · recuadro punteado =</text>
+<text x="16" y="2055.2" font-size="10" font-weight="400" fill="#4B5563" >landmark ARIA · etiqueta gris = componente · → PAN =</text>
+<text x="16" y="2069.2" font-size="10" font-weight="400" fill="#4B5563" >navegación</text>
+</svg>

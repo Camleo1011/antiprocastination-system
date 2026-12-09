@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="1544" viewBox="0 0 375 1544" role="img" aria-labelledby="t d" data-pan="PAN-048" data-viewport="movil" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-048 Error 403: sin permiso — wireframe movil</title>
+<desc id="d">Wireframe de baja fidelidad de PAN-048 (Error 403: sin permiso), móvil 375 px. Ruta /sin-permiso, rol todos. CU CU-019, CU-020, CU-021, CU-030. Estructura, orden de foco numerado (2 elementos), regiones ARIA (banner, main), componentes COMP-16 y navegación hacia otras pantallas. Estados: PERM OFF.</desc>
+<rect width="375" height="1544" fill="#FFFFFF"/>
+<g id="pantalla" data-name="Pantalla PAN-048 movil">
+<rect x="0" y="0" width="375" height="812" fill="#F5F7FA" stroke="#8D97A8" stroke-width="1" />
+<rect x="0" y="0" width="375" height="24" fill="#E0E4FF" />
+<text x="10" y="14.02" font-size="11" font-weight="600" fill="#1A1D21" >Saltar al contenido principal (visible al recibir el foco)</text>
+<g class="foco" data-name="foco 1"><circle cx="359" cy="12" r="9" fill="#4338CA"/><text x="359" y="16" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text></g>
+<g id="header" data-name="Cabecera (banner)">
+<rect x="0" y="24" width="375" height="56" fill="#FFFFFF" stroke="#D7DDE8" stroke-width="1" />
+<text x="16" y="55.76" font-size="18" font-weight="700" fill="#4338CA" >FocusStrike</text>
+<text x="187" y="36.2" font-size="10" font-weight="600" fill="#4338CA" text-anchor="middle" >‹banner›</text>
+</g>
+<g id="main" data-name="Contenido principal">
+<text x="16" y="131.68" font-size="24" font-weight="700" fill="#1A1D21" >Error 403: sin permiso</text>
+<rect x="16" y="158" width="343" height="65" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" stroke-dasharray="6 3" />
+<rect x="16" y="158" width="6" height="65" fill="#4B5563" />
+<rect x="30" y="166" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="178.02" font-size="11" font-weight="600" fill="#1A1D21" >AVISO</text>
+<text x="351" y="176.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=alert</text>
+<text x="30" y="203.48" font-size="14" font-weight="400" fill="#1A1D21" >No tienes permiso para ver esto.</text>
+<rect x="310" y="150" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="159.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-16</text>
+<text x="16" y="250.48" font-size="14" font-weight="400" fill="#1A1D21" >Variantes por código:</text>
+<text x="16" y="285.48" font-size="14" font-weight="700" fill="#1A1D21" >•</text>
+<text x="32" y="285.48" font-size="14" font-weight="400" fill="#1A1D21" >ROL_NO_PERMITIDO: «Esta sección es solo</text>
+<text x="32" y="305.08" font-size="14" font-weight="400" fill="#1A1D21" >para administradores» / «Los</text>
+<text x="32" y="324.68" font-size="14" font-weight="400" fill="#1A1D21" >administradores no crean metas»</text>
+<text x="16" y="347.48" font-size="14" font-weight="700" fill="#1A1D21" >•</text>
+<text x="32" y="347.48" font-size="14" font-weight="400" fill="#1A1D21" >NIVEL_ADMIN_INSUFICIENTE: «Tu nivel no</text>
+<text x="32" y="367.08" font-size="14" font-weight="400" fill="#1A1D21" >permite esta acción»</text>
+<text x="16" y="390.48" font-size="14" font-weight="700" fill="#1A1D21" >•</text>
+<text x="32" y="390.48" font-size="14" font-weight="400" fill="#1A1D21" >ORIGEN_NO_PERMITIDO: «Recarga la página»</text>
+<text x="16" y="413.48" font-size="14" font-weight="700" fill="#1A1D21" >•</text>
+<text x="32" y="413.48" font-size="14" font-weight="400" fill="#1A1D21" >MAYORIA_EDAD_REQUERIDA: página autónoma</text>
+<text x="32" y="433.08" font-size="14" font-weight="400" fill="#1A1D21" >con botón a la declaración (PAN-005)</text>
+<text x="16" y="456.48" font-size="14" font-weight="700" fill="#1A1D21" >•</text>
+<text x="32" y="456.48" font-size="14" font-weight="400" fill="#1A1D21" >CUENTA_BLOQUEADA: solo en el inicio de</text>
+<text x="32" y="476.08" font-size="14" font-weight="400" fill="#1A1D21" >sesión</text>
+<rect x="16" y="500" width="343" height="44" fill="#4338CA" rx="8" />
+<text x="187.5" y="524.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Ir a mi inicio</text>
+<g class="foco" data-name="foco 2"><circle cx="18" cy="502" r="9" fill="#4338CA"/><text x="18" y="506" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text></g>
+<text x="16" y="556.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-006 / PAN-030</text>
+<rect x="8" y="104" width="359" height="462" fill="none" rx="6" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="12" y="98.2" font-size="10" font-weight="600" fill="#4338CA" >‹main›</text>
+</g>
+</g>
+<rect x="0" y="836" width="375" height="708" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1" />
+<text x="16" y="857.48" font-size="14" font-weight="700" fill="#1A1D21" >Anotaciones — PAN-048 (móvil 375 px)</text>
+<text x="16" y="883.84" font-size="12" font-weight="700" fill="#4338CA" >Ficha</text>
+<text x="16" y="901.84" font-size="12" font-weight="400" fill="#1A1D21" >PAN-048 · Error 403: sin permiso</text>
+<text x="16" y="918.84" font-size="12" font-weight="400" fill="#1A1D21" >Ruta: /sin-permiso · Rol: todos</text>
+<text x="16" y="935.84" font-size="12" font-weight="400" fill="#1A1D21" >CU: CU-019, CU-020, CU-021, CU-030</text>
+<text x="16" y="952.84" font-size="12" font-weight="400" fill="#1A1D21" >Layout: SYS</text>
+<text x="16" y="989.84" font-size="12" font-weight="700" fill="#4338CA" >Orden de foco (Tab)</text>
+<text x="16" y="1007.84" font-size="12" font-weight="400" fill="#1A1D21" >1  Saltar al contenido</text>
+<text x="16" y="1024.84" font-size="12" font-weight="400" fill="#1A1D21" >2  Ir a mi inicio</text>
+<text x="16" y="1059.84" font-size="12" font-weight="700" fill="#4338CA" >Regiones / landmarks ARIA</text>
+<text x="16" y="1077.84" font-size="12" font-weight="400" fill="#1A1D21" >banner</text>
+<text x="16" y="1094.84" font-size="12" font-weight="400" fill="#1A1D21" >main</text>
+<text x="16" y="1129.84" font-size="12" font-weight="700" fill="#4338CA" >Componentes</text>
+<text x="16" y="1147.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-16 Alerta en línea y resumen de errores</text>
+<text x="16" y="1181.84" font-size="12" font-weight="700" fill="#4338CA" >Endpoints (OpenAPI)</text>
+<text x="16" y="1199.84" font-size="12" font-weight="400" fill="#1A1D21" >EP-043, EP-052, EP-053, EP-006</text>
+<text x="16" y="1233.84" font-size="12" font-weight="700" fill="#4338CA" >Navegación (acción → destino)</text>
+<text x="16" y="1251.84" font-size="12" font-weight="400" fill="#1A1D21" >Ir a mi inicio → PAN-006 Inicio</text>
+<text x="16" y="1268.84" font-size="12" font-weight="400" fill="#1A1D21" >Ir a mi inicio → PAN-030 Panel de administración</text>
+<text x="16" y="1303.84" font-size="12" font-weight="700" fill="#4338CA" >Estados diseñados</text>
+<text x="16" y="1321.84" font-size="12" font-weight="400" fill="#1A1D21" >PERM: Sin permiso (403/404)</text>
+<text x="16" y="1338.84" font-size="12" font-weight="400" fill="#1A1D21" >OFF: Sin conexión</text>
+<text x="16" y="1355.84" font-size="12" font-weight="400" fill="#1A1D21" >Ver PAN-048_error-403_estados.svg</text>
+<text x="16" y="1391.84" font-size="12" font-weight="700" fill="#4338CA" >Notas de diseño</text>
+<text x="16" y="1409.84" font-size="12" font-weight="400" fill="#1A1D21" >CONSENTIMIENTO_IA_REQUERIDO abre PAN-028.</text>
+<text x="16" y="1425.8" font-size="12" font-weight="400" fill="#1A1D21" >MAYORIA_EDAD_REQUERIDA en mitad de una acción</text>
+<text x="16" y="1441.76" font-size="12" font-weight="400" fill="#1A1D21" >redirige DIRECTO a PAN-005 (D-77); su variante aquí</text>
+<text x="16" y="1457.72" font-size="12" font-weight="400" fill="#1A1D21" >es la página autónoma (URL directa o recarga).</text>
+<text x="16" y="1494.2" font-size="10" font-weight="400" fill="#4B5563" >Leyenda: círculo índigo = orden de foco · recuadro punteado =</text>
+<text x="16" y="1508.2" font-size="10" font-weight="400" fill="#4B5563" >landmark ARIA · etiqueta gris = componente · → PAN =</text>
+<text x="16" y="1522.2" font-size="10" font-weight="400" fill="#4B5563" >navegación</text>
+</svg>

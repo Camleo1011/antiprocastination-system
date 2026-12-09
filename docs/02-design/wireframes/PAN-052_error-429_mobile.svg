@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="1476" viewBox="0 0 375 1476" role="img" aria-labelledby="t d" data-pan="PAN-052" data-viewport="movil" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-052 Error 429: demasiados intentos o solicitudes — wireframe movil</title>
+<desc id="d">Wireframe de baja fidelidad de PAN-052 (Error 429: demasiados intentos o solicitudes), móvil 375 px. Ruta (estado en la página), rol todos. CU CU-002, CU-001, CU-003. Estructura, orden de foco numerado (3 elementos), regiones ARIA (banner, main), componentes COMP-30 y navegación hacia otras pantallas. Estados: LIM OFF.</desc>
+<rect width="375" height="1476" fill="#FFFFFF"/>
+<g id="pantalla" data-name="Pantalla PAN-052 movil">
+<rect x="0" y="0" width="375" height="812" fill="#F5F7FA" stroke="#8D97A8" stroke-width="1" />
+<rect x="0" y="0" width="375" height="24" fill="#E0E4FF" />
+<text x="10" y="14.02" font-size="11" font-weight="600" fill="#1A1D21" >Saltar al contenido principal (visible al recibir el foco)</text>
+<g class="foco" data-name="foco 1"><circle cx="359" cy="12" r="9" fill="#4338CA"/><text x="359" y="16" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text></g>
+<g id="header" data-name="Cabecera (banner)">
+<rect x="0" y="24" width="375" height="56" fill="#FFFFFF" stroke="#D7DDE8" stroke-width="1" />
+<text x="16" y="55.76" font-size="18" font-weight="700" fill="#4338CA" >FocusStrike</text>
+<text x="187" y="36.2" font-size="10" font-weight="600" fill="#4338CA" text-anchor="middle" >‹banner›</text>
+</g>
+<g id="main" data-name="Contenido principal">
+<text x="16" y="131.68" font-size="24" font-weight="700" fill="#1A1D21" >Error 429: demasiados</text>
+<text x="16" y="161.68" font-size="24" font-weight="700" fill="#1A1D21" >intentos o solicitudes</text>
+<rect x="16" y="188" width="343" height="144" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" stroke-dasharray="6 3" />
+<rect x="16" y="188" width="6" height="144" fill="#4B5563" />
+<rect x="30" y="196" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="208.02" font-size="11" font-weight="600" fill="#1A1D21" >AVISO</text>
+<text x="351" y="206.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=status</text>
+<text x="30" y="233.48" font-size="14" font-weight="400" fill="#1A1D21" >Tu cuenta quedó bloqueada 15 minutos por</text>
+<text x="30" y="253.08" font-size="14" font-weight="400" fill="#1A1D21" >intentos fallidos. Te enviamos un</text>
+<text x="30" y="272.68" font-size="14" font-weight="400" fill="#1A1D21" >correo. Tiempo restante: 14:32</text>
+<text x="30" y="292.28" font-size="14" font-weight="400" fill="#1A1D21" >(Retry-After; se anuncia cada 30 s y al</text>
+<text x="30" y="311.88" font-size="14" font-weight="400" fill="#1A1D21" >final).</text>
+<rect x="310" y="180" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="189.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-30</text>
+<rect x="16" y="348" width="343" height="85" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" stroke-dasharray="6 3" />
+<rect x="16" y="348" width="6" height="85" fill="#4B5563" />
+<rect x="30" y="356" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="37" y="368.02" font-size="11" font-weight="600" fill="#1A1D21" >AVISO</text>
+<text x="351" y="366.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=status</text>
+<text x="30" y="393.48" font-size="14" font-weight="400" fill="#1A1D21" >LIMITE_DE_TASA: Demasiadas solicitudes;</text>
+<text x="30" y="413.08" font-size="14" font-weight="400" fill="#1A1D21" >espera 30 segundos.</text>
+<rect x="310" y="340" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="349.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-30</text>
+<rect x="16" y="449" width="343" height="44" fill="#B9C2D3" rx="8" />
+<text x="187.5" y="473.48" font-size="14" font-weight="600" fill="#4B5563" text-anchor="middle" >Reintentar</text>
+<g class="foco" data-name="foco 2"><circle cx="18" cy="451" r="9" fill="#4338CA"/><text x="18" y="455" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text></g>
+<text x="34" y="532.48" font-size="14" font-weight="600" fill="#4338CA" >Recuperar contraseña</text>
+<line x1="34" y1="539" x2="204" y2="539" stroke="#4338CA"/>
+<g class="foco" data-name="foco 3"><circle cx="24" cy="530" r="9" fill="#4338CA"/><text x="24" y="534" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text></g>
+<text x="34" y="552.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-003</text>
+<text x="16" y="592.84" font-size="12" font-weight="400" fill="#4B5563" >Al terminar la espera se habilita el botón y el</text>
+<text x="16" y="609.64" font-size="12" font-weight="400" fill="#4B5563" >foco pasa al campo.</text>
+<rect x="8" y="104" width="359" height="520" fill="none" rx="6" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="12" y="98.2" font-size="10" font-weight="600" fill="#4338CA" >‹main›</text>
+</g>
+</g>
+<rect x="0" y="836" width="375" height="640" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1" />
+<text x="16" y="857.48" font-size="14" font-weight="700" fill="#1A1D21" >Anotaciones — PAN-052 (móvil 375 px)</text>
+<text x="16" y="883.84" font-size="12" font-weight="700" fill="#4338CA" >Ficha</text>
+<text x="16" y="901.84" font-size="12" font-weight="400" fill="#1A1D21" >PAN-052 · Error 429: demasiados intentos o</text>
+<text x="16" y="917.8" font-size="12" font-weight="400" fill="#1A1D21" >solicitudes</text>
+<text x="16" y="934.84" font-size="12" font-weight="400" fill="#1A1D21" >Ruta: (estado en la página) · Rol: todos</text>
+<text x="16" y="951.84" font-size="12" font-weight="400" fill="#1A1D21" >CU: CU-002, CU-001, CU-003</text>
+<text x="16" y="968.84" font-size="12" font-weight="400" fill="#1A1D21" >Layout: SYS</text>
+<text x="16" y="1005.84" font-size="12" font-weight="700" fill="#4338CA" >Orden de foco (Tab)</text>
+<text x="16" y="1023.84" font-size="12" font-weight="400" fill="#1A1D21" >1  Saltar al contenido</text>
+<text x="16" y="1040.84" font-size="12" font-weight="400" fill="#1A1D21" >2  Reintentar (deshabilitado)</text>
+<text x="16" y="1057.84" font-size="12" font-weight="400" fill="#1A1D21" >3  Recuperar contraseña</text>
+<text x="16" y="1093.84" font-size="12" font-weight="700" fill="#4338CA" >Regiones / landmarks ARIA</text>
+<text x="16" y="1111.84" font-size="12" font-weight="400" fill="#1A1D21" >banner</text>
+<text x="16" y="1128.84" font-size="12" font-weight="400" fill="#1A1D21" >main</text>
+<text x="16" y="1163.84" font-size="12" font-weight="700" fill="#4338CA" >Componentes</text>
+<text x="16" y="1181.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-30 Banner de conexión y de límite (429)</text>
+<text x="16" y="1215.84" font-size="12" font-weight="700" fill="#4338CA" >Endpoints (OpenAPI)</text>
+<text x="16" y="1233.84" font-size="12" font-weight="400" fill="#1A1D21" >EP-004, EP-003, EP-007, EP-008</text>
+<text x="16" y="1267.84" font-size="12" font-weight="700" fill="#4338CA" >Navegación (acción → destino)</text>
+<text x="16" y="1285.84" font-size="12" font-weight="400" fill="#1A1D21" >Recuperar contraseña → PAN-003 Recuperar</text>
+<text x="16" y="1301.8" font-size="12" font-weight="400" fill="#1A1D21" >contraseña: solicitar código</text>
+<text x="16" y="1335.84" font-size="12" font-weight="700" fill="#4338CA" >Estados diseñados</text>
+<text x="16" y="1353.84" font-size="12" font-weight="400" fill="#1A1D21" >LIM: Límite (429)</text>
+<text x="16" y="1370.84" font-size="12" font-weight="400" fill="#1A1D21" >OFF: Sin conexión</text>
+<text x="16" y="1387.84" font-size="12" font-weight="400" fill="#1A1D21" >Ver PAN-052_error-429_estados.svg</text>
+<text x="16" y="1426.2" font-size="10" font-weight="400" fill="#4B5563" >Leyenda: círculo índigo = orden de foco · recuadro punteado =</text>
+<text x="16" y="1440.2" font-size="10" font-weight="400" fill="#4B5563" >landmark ARIA · etiqueta gris = componente · → PAN =</text>
+<text x="16" y="1454.2" font-size="10" font-weight="400" fill="#4B5563" >navegación</text>
+</svg>

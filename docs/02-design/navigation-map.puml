@@ -1,0 +1,432 @@
+@startuml mapa-navegacion
+' FocusStrike - Mapa de navegación (fase 4, parte 1) - versión 0.1 - 2026-11-01
+' Vista general: puntos de entrada, guardas de sesión/rol/mayoría de edad y destinos por rol.
+' Los demás diagramas de este archivo (mapa-navegacion-*) detallan cada zona.
+' Control de versiones: 0.1 | 2026-11-01 | disenador-ui-ux | Versión inicial
+left to right direction
+skinparam shadowing false
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 13
+skinparam roundCorner 12
+skinparam ArrowFontSize 11
+skinparam nodesep 40
+skinparam ranksep 60
+skinparam rectangle {
+  BorderColor #374151
+  FontColor #1A1D21
+}
+skinparam rectangle<<vis>> {
+  BackgroundColor #EBEEF3
+}
+skinparam rectangle<<cli>> {
+  BackgroundColor #E0E4FF
+}
+skinparam rectangle<<adm>> {
+  BackgroundColor #CDEBD9
+}
+skinparam rectangle<<err>> {
+  BackgroundColor #F9D3CF
+}
+skinparam rectangle<<guard>> {
+  BackgroundColor #FFF4DB
+  BorderColor #8A4B00
+}
+skinparam rectangle<<ent>> {
+  BackgroundColor #FFFFFF
+  BorderStyle dashed
+}
+title Mapa de navegación general - FocusStrike (pantallas PAN-001 a PAN-054)
+
+rectangle "**Entradas**\nURL de la app / PWA instalada\nEnlace de notificación push\nCorreo de recuperación" as ENT <<ent>>
+rectangle "**¿Sesión válida?**\n(EP-006)" as G1 <<guard>>
+rectangle "**¿Rol?**\ncliente / administrador" as G2 <<guard>>
+rectangle "**¿Declaró 18+?**\nmayoria_edad_pendiente" as G3 <<guard>>
+
+package "Visitante (LAY-PUB)" {
+  rectangle "**PAN-002**\nInicio de sesión" as P002 <<vis>>
+  rectangle "**PAN-001**\nRegistro (con 18+)" as P001 <<vis>>
+  rectangle "**PAN-003**\nRecuperar: pedir código" as P003 <<vis>>
+  rectangle "**PAN-004**\nRecuperar: restablecer" as P004 <<vis>>
+}
+
+package "Cliente (LAY-APP)" {
+  rectangle "**PAN-005**\nDeclaración 18+ pendiente" as P005 <<cli>>
+  rectangle "**PAN-006**\nInicio" as P006 <<cli>>
+  rectangle "**PAN-007**\nAgenda" as P007 <<cli>>
+  rectangle "**PAN-008**\nMis metas\n(asistente, detalle,\nsubmetas, evidencia)" as P008 <<cli>>
+  rectangle "**PAN-026**\nRanking global" as P026 <<cli>>
+  rectangle "**PAN-023**\nPerfil\n(actividad, logros,\npreferencias)" as P023 <<cli>>
+  rectangle "**PAN-022**\nPomodoro" as P022 <<cli>>
+}
+
+package "Administración (LAY-ADM)" {
+  rectangle "**PAN-030**\nPanel de administración" as P030 <<adm>>
+  rectangle "**PAN-031**\nCuentas\n(soporte+ lectura)" as P031 <<adm>>
+  rectangle "**PAN-041**\nEvidencias\n(soporte+)" as P041 <<adm>>
+  rectangle "**PAN-043**\nRanking admin\n(soporte+)" as P043 <<adm>>
+  rectangle "**PAN-039**\nMétricas de la app\n(moderador+)" as P039 <<adm>>
+  rectangle "**PAN-044**\nError persistente\n(moderador+)" as P044 <<adm>>
+  rectangle "**PAN-040**\nMétricas del LLM\n(solo super)" as P040 <<adm>>
+}
+
+package "Errores y sistema (todas las zonas)" {
+  rectangle "**PAN-047**\nSesión cerrada/expirada (401)" as P047 <<err>>
+  rectangle "**PAN-048 / 049**\n403 sin permiso / 404" as P048 <<err>>
+  rectangle "**PAN-050 / 051 / 052**\n409 conflicto / 422 / 429" as P050 <<err>>
+  rectangle "**PAN-053 / 054**\n5xx / sin conexión" as P053 <<err>>
+}
+
+ENT --> G1
+G1 --> P002 : no
+G1 --> G2 : sí
+P002 --> P001 : Crear cuenta
+P001 --> P002 : cuenta creada (201)
+P002 --> P003 : Olvidé mi contraseña
+P003 --> P004 : código enviado
+P004 --> P002 : contraseña actualizada
+P002 --> G2 : login 200
+G2 --> G3 : cliente
+G2 --> P030 : administrador
+G3 --> P005 : pendiente\n(cuenta creada por admin)
+G3 --> P006 : declarada
+P005 --> P006 : declara (EP-059)\nsesión reemitida
+
+P006 <--> P007 : barra de\nnavegación
+P006 <--> P008
+P006 <--> P026
+P006 <--> P023
+P023 --> P026 : Ver ranking
+P023 --> P022 : menú de usuario
+P008 --> P007 : tras guardar
+
+P030 --> P031
+P030 --> P041
+P030 --> P043
+P030 --> P039 : moderador+
+P030 --> P044 : moderador+
+P030 --> P040 : super
+
+note bottom of G3
+  Cliente con declaración pendiente:
+  toda ruta de cliente -> PAN-005
+  (403 MAYORIA_EDAD_REQUERIDA)
+end note
+note right of P030
+  La interfaz oculta las acciones y
+  secciones que el nivel no permite
+  (BR-021, D-68).
+end note
+
+P006 ..> P047 : 401
+P030 ..> P048 : 403 por nivel
+P008 ..> P048 : 404 / 403
+P008 ..> P050 : 409 / 422 / 429
+P008 ..> P053 : 5xx / offline
+legend right
+  | Color | Zona |
+  | gris | Visitante |
+  | índigo | Cliente |
+  | verde | Administración |
+  | rojo | Errores |
+  | ámbar | Guardas |
+endlegend
+@enduml
+
+@startuml mapa-navegacion-cliente-metas
+' Cliente: metas, asistente de creación, submetas, evidencia y evaluación.
+top to bottom direction
+skinparam shadowing false
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 13
+skinparam roundCorner 12
+skinparam ArrowFontSize 11
+skinparam nodesep 35
+skinparam ranksep 55
+skinparam rectangle {
+  BorderColor #374151
+  FontColor #1A1D21
+}
+skinparam rectangle<<cli>> {
+  BackgroundColor #E0E4FF
+}
+skinparam rectangle<<mod>> {
+  BackgroundColor #FFFFFF
+  BorderStyle dashed
+}
+skinparam rectangle<<guard>> {
+  BackgroundColor #FFF4DB
+  BorderColor #8A4B00
+}
+skinparam rectangle<<err>> {
+  BackgroundColor #F9D3CF
+}
+title Cliente: metas, submetas y evidencia
+
+rectangle "**PAN-008**\nMis metas" as P008 <<cli>>
+rectangle "**PAN-009**\nDetalle de meta" as P009 <<cli>>
+rectangle "**PAN-007**\nAgenda" as P007 <<cli>>
+rectangle "**PAN-006**\nInicio" as P006 <<cli>>
+
+package "Asistente: crear meta" {
+  rectangle "**PAN-010**\nPaso 1: datos" as P010 <<cli>>
+  rectangle "**PAN-011**\nPaso 2: fechas\n(sugerir con IA)" as P011 <<cli>>
+  rectangle "**PAN-012**\nRecomendación IA\n(> 12 h por día,\nnunca bloquea)" as P012 <<cli>>
+  rectangle "**PAN-013**\nTipo de desglose\n(multidía)" as P013 <<cli>>
+  rectangle "**PAN-014**\nDesglose manual" as P014 <<cli>>
+  rectangle "**PAN-015**\nResumen y guardar" as P015 <<cli>>
+  rectangle "**PAN-016**\nDesglose por IA\nespera / resultado / fallo" as P016 <<cli>>
+}
+rectangle "**PAN-017**\nEditar meta" as P017 <<cli>>
+rectangle "**PAN-029**\nConfirmar eliminar\n(confirmar=true)" as P029 <<mod>>
+rectangle "**PAN-028**\nConsentimiento de IA" as P028 <<mod>>
+
+package "Submeta y evidencia" {
+  rectangle "**PAN-018**\nDetalle de submeta\n(iniciar manual, reloj)" as P018 <<cli>>
+  rectangle "**PAN-019**\nCargar evidencia\n(1.º y 2.º envío)" as P019 <<cli>>
+  rectangle "**PAN-020**\nEstado de la evaluación\n/ reintentar" as P020 <<cli>>
+  rectangle "**PAN-021**\nResultado y puntaje" as P021 <<cli>>
+  rectangle "**PAN-022**\nPomodoro" as P022 <<cli>>
+}
+rectangle "**¿Multidía?**" as GM <<guard>>
+rectangle "**¿Promedio > 12 h/día?**" as GH <<guard>>
+rectangle "**¿Hay consentimiento de IA?**" as GC <<guard>>
+
+P008 --> P010 : Nueva meta
+P006 --> P010 : CTA sin submetas
+P010 --> P011
+P011 --> GH
+GH --> P012 : sí
+GH --> GM : no
+P012 --> GM : continuar (siempre)
+GM --> P015 : un día
+GM --> P013 : sí
+P013 --> P014 : manual
+P013 --> GC : IA
+GC --> P015 : sí
+GC --> P028 : no
+P028 --> P015 : acepta
+P028 --> P014 : rechaza\n(sin evidencia)
+P014 --> P015
+P015 --> P009 : un día / manual\n(EP-023, 201)
+P015 --> P016 : desglose IA\n(EP-023 y luego EP-027)
+P016 --> P009 : resultado
+P016 --> P014 : falla IA:\nArmar manualmente
+P016 --> P016 : Reintentar
+P010 ..> P028 : activa evidencia\nsin consentimiento
+P011 ..> P028 : sugerir fechas IA
+P012 ..> P028 : ver recomendaciones
+P008 --> P009
+P007 --> P018 : elegir submeta
+P006 --> P018 : próxima submeta
+P009 --> P018 : submeta
+P009 --> P017 : Editar
+P009 --> P029 : Eliminar
+P029 --> P008 : eliminada
+P009 --> P016 : desglose pendiente:\nReintentar
+P009 --> P014 : desglose pendiente:\nmanual
+P017 --> P009 : guardado
+P018 --> P019 : desde el 80 %
+P019 ..> P028 : primer envío sin consentimiento
+P019 --> P020 : 202
+P020 --> P020 : Reintentar (Error)
+P020 --> P019 : 2.º envío\n(Incoherente / Inválida)
+P020 --> P021 : Excelente / cierre
+P018 --> P021 : finalizada
+P018 --> P022 : Pomodoro
+P021 --> P007 : volver
+@enduml
+
+@startuml mapa-navegacion-cliente-perfil
+' Cliente: perfil, actividad, logros, ranking y preferencias.
+left to right direction
+skinparam shadowing false
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 13
+skinparam roundCorner 12
+skinparam ArrowFontSize 11
+skinparam rectangle {
+  BorderColor #374151
+  FontColor #1A1D21
+}
+skinparam rectangle<<cli>> {
+  BackgroundColor #E0E4FF
+}
+skinparam rectangle<<mod>> {
+  BackgroundColor #FFFFFF
+  BorderStyle dashed
+}
+title Cliente: perfil, actividad, logros, ranking y preferencias
+
+rectangle "**Menú de usuario**\n(todas las pantallas)" as MU <<mod>>
+rectangle "**PAN-023**\nPerfil" as P023 <<cli>>
+rectangle "**PAN-024**\nCalendario de actividad:\ndetalle y tabla" as P024 <<cli>>
+rectangle "**PAN-025**\nLogros" as P025 <<cli>>
+rectangle "**PAN-026**\nRanking global" as P026 <<cli>>
+rectangle "**PAN-027**\nPreferencias\n(zona horaria, push, IA)" as P027 <<cli>>
+rectangle "**PAN-028**\nConsentimiento de IA" as P028 <<mod>>
+rectangle "**PAN-022**\nPomodoro" as P022 <<cli>>
+rectangle "**PAN-002**\nInicio de sesión\n(cierre de sesión, EP-005)" as P002 <<cli>>
+rectangle "**PAN-006**\nInicio" as P006 <<cli>>
+
+P006 --> P023 : barra de navegación
+P006 --> P026 : barra de navegación
+MU --> P023
+MU --> P027 : Preferencias
+MU --> P022 : Pomodoro
+MU --> P002 : Cerrar sesión
+P023 --> P024 : Ver como tabla
+P024 --> P023 : volver
+P023 --> P025 : Ver logros
+P023 --> P026 : Ver ranking
+P026 --> P023 : volver
+P027 --> P028 : revisar / aceptar IA
+P006 ..> P025 : aviso de logro nuevo\n(toast / push)
+@enduml
+
+@startuml mapa-navegacion-admin
+' Administración por nivel. soporte < moderador < super (herencia); la interfaz oculta lo que el nivel no permite.
+left to right direction
+skinparam shadowing false
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 13
+skinparam roundCorner 12
+skinparam ArrowFontSize 11
+skinparam nodesep 35
+skinparam ranksep 55
+skinparam rectangle {
+  BorderColor #374151
+  FontColor #1A1D21
+}
+skinparam rectangle<<adm>> {
+  BackgroundColor #CDEBD9
+}
+skinparam rectangle<<mod>> {
+  BackgroundColor #FFFFFF
+  BorderStyle dashed
+}
+skinparam rectangle<<guard>> {
+  BackgroundColor #FFF4DB
+  BorderColor #8A4B00
+}
+title Administración por nivel (soporte / moderador / super)
+
+rectangle "**PAN-030**\nPanel de administración\n(soporte+)" as P030 <<adm>>
+package "Cuentas" {
+  rectangle "**PAN-031**\nListado (soporte+)" as P031 <<adm>>
+  rectangle "**PAN-032**\nDetalle (soporte+,\nacciones según nivel)" as P032 <<adm>>
+  rectangle "**PAN-033**\nCrear cuenta\n(moderador+: cliente;\nsuper: también admin)" as P033 <<adm>>
+  rectangle "**PAN-034**\nEditar (moderador+:\nsolo clientes)" as P034 <<adm>>
+  rectangle "**PAN-035**\nBloquear / desbloquear\n(moderador+: solo clientes)" as P035 <<mod>>
+  rectangle "**PAN-036**\nCambiar rol (super,\nsolo sin datos)" as P036 <<mod>>
+  rectangle "**PAN-037**\nCambiar nivel (super)" as P037 <<mod>>
+  rectangle "**PAN-038**\nEliminar cuenta (super,\nconfirmar=true)" as P038 <<mod>>
+}
+package "Consultas" {
+  rectangle "**PAN-039**\nMétricas de la app\n(moderador+)" as P039 <<adm>>
+  rectangle "**PAN-040**\nMétricas del LLM\n(solo super)" as P040 <<adm>>
+  rectangle "**PAN-041**\nEvidencias (soporte+)" as P041 <<adm>>
+  rectangle "**PAN-042**\nEvidencia: detalle\ny archivo (soporte+)" as P042 <<adm>>
+  rectangle "**PAN-043**\nRanking admin\n(soporte+)" as P043 <<adm>>
+}
+package "Error persistente (CU-030)" {
+  rectangle "**PAN-044**\nEvaluaciones en Error\n48 h (moderador+)" as P044 <<adm>>
+  rectangle "**PAN-045**\nDetalle de la submeta\n(moderador+)" as P045 <<adm>>
+  rectangle "**PAN-046**\nConfirmar cierre\n(confirmar=true)" as P046 <<mod>>
+}
+rectangle "**PAN-048**\n403 sin permiso" as P048 <<guard>>
+rectangle "**PAN-002**\nInicio de sesión" as P002 <<mod>>
+
+P002 --> P030 : login de administrador
+P030 --> P031
+P030 --> P041
+P030 --> P043
+P030 --> P039 : moderador+
+P030 --> P040 : super
+P030 --> P044 : moderador+
+P031 --> P032 : elegir cuenta
+P031 --> P033 : Crear cuenta
+P032 --> P034 : Editar
+P032 --> P035 : Bloquear / desbloquear
+P032 --> P036 : Cambiar rol (super)
+P032 --> P037 : Cambiar nivel (super)
+P032 --> P038 : Eliminar (super)
+P033 --> P032 : creada
+P034 --> P032 : guardado
+P038 --> P031 : eliminada
+P041 --> P042
+P044 --> P045
+P045 --> P046 : Cerrar con puntaje provisional
+P046 --> P044 : cerrada
+P039 ..> P048 : soporte (403)
+P040 ..> P048 : moderador / soporte (403)
+P044 ..> P048 : soporte (403)
+@enduml
+
+@startuml mapa-navegacion-errores
+' Qué pantalla o patrón muestra cada error de la API (códigos del OpenAPI).
+left to right direction
+skinparam shadowing false
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 13
+skinparam roundCorner 12
+skinparam ArrowFontSize 11
+skinparam nodesep 25
+skinparam ranksep 70
+skinparam rectangle {
+  BorderColor #374151
+  FontColor #1A1D21
+}
+skinparam rectangle<<err>> {
+  BackgroundColor #F9D3CF
+}
+skinparam rectangle<<src>> {
+  BackgroundColor #FFFFFF
+}
+skinparam rectangle<<dest>> {
+  BackgroundColor #E0E4FF
+}
+title Errores de la API y su destino en la interfaz
+
+package "Respuesta de la API" {
+  rectangle "401 NO_AUTENTICADO" as E401 <<src>>
+  rectangle "403 ROL_NO_PERMITIDO\n403 NIVEL_ADMIN_INSUFICIENTE\n403 ORIGEN_NO_PERMITIDO" as E403 <<src>>
+  rectangle "403 MAYORIA_EDAD_REQUERIDA" as E18 <<src>>
+  rectangle "403 CONSENTIMIENTO_IA_REQUERIDO" as EIA <<src>>
+  rectangle "403 CUENTA_BLOQUEADA" as EBL <<src>>
+  rectangle "404 RECURSO_NO_ENCONTRADO" as E404 <<src>>
+  rectangle "409 (códigos de conflicto)" as E409 <<src>>
+  rectangle "413 / 415 / 422 de archivo" as EARC <<src>>
+  rectangle "422 (validación)" as E422 <<src>>
+  rectangle "429 DEMASIADOS_INTENTOS\n429 LIMITE_DE_TASA" as E429 <<src>>
+  rectangle "500 / 503 SERVICIO_NO_DISPONIBLE" as E5 <<src>>
+  rectangle "502 / 503 / 504 de IA" as EIAx <<src>>
+  rectangle "Sin red (fetch falla)" as EOFF <<src>>
+}
+package "Destino" {
+  rectangle "**PAN-047** Sesión expirada\n(reingreso en diálogo)" as P047 <<dest>>
+  rectangle "**PAN-048** 403 sin permiso" as P048 <<dest>>
+  rectangle "**PAN-005** Declaración 18+" as P005 <<dest>>
+  rectangle "**PAN-028** Consentimiento de IA" as P028 <<dest>>
+  rectangle "**PAN-002** Inicio de sesión\n(aviso de cuenta bloqueada)" as P002 <<dest>>
+  rectangle "**PAN-049** 404 no encontrado" as P049 <<dest>>
+  rectangle "**PAN-050** Conflicto 409\n(alerta en línea)" as P050 <<dest>>
+  rectangle "**PAN-019** estados de rechazo\nde archivo (sin consumir envío)" as P019 <<dest>>
+  rectangle "**PAN-051** Errores de formulario" as P051 <<dest>>
+  rectangle "**PAN-052** Espera por límite" as P052 <<dest>>
+  rectangle "**PAN-053** Fallo del servidor\no IA no disponible" as P053 <<dest>>
+  rectangle "**PAN-054** Sin conexión" as P054 <<dest>>
+}
+E401 --> P047
+E403 --> P048
+E18 --> P005
+EIA --> P028
+EBL --> P002
+E404 --> P049
+E409 --> P050
+EARC --> P019
+E422 --> P051
+E429 --> P052
+E5 --> P053
+EIAx --> P053
+EOFF --> P054
+@enduml

@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="2278" viewBox="0 0 375 2278" role="img" aria-labelledby="t d" data-pan="PAN-030" data-viewport="movil" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-030 Panel de administración — wireframe movil</title>
+<desc id="d">Wireframe de baja fidelidad de PAN-030 (Panel de administración), móvil 375 px. Ruta /admin, rol soporte+. CU CU-002, CU-021, CU-019, CU-030. Estructura, orden de foco numerado (8 elementos), regiones ARIA (banner, main, navigation), componentes COMP-21, COMP-29 y navegación hacia otras pantallas. Estados: CAR VAC ERR OFF PERM.</desc>
+<rect width="375" height="2278" fill="#FFFFFF"/>
+<g id="pantalla" data-name="Pantalla PAN-030 movil">
+<rect x="0" y="0" width="375" height="1244" fill="#F5F7FA" stroke="#8D97A8" stroke-width="1" />
+<rect x="0" y="0" width="375" height="24" fill="#E0E4FF" />
+<text x="10" y="14.02" font-size="11" font-weight="600" fill="#1A1D21" >Saltar al contenido principal (visible al recibir el foco)</text>
+<g class="foco" data-name="foco 1"><circle cx="359" cy="12" r="9" fill="#4338CA"/><text x="359" y="16" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text></g>
+<g id="header" data-name="Cabecera (banner)">
+<rect x="0" y="24" width="375" height="56" fill="#FFFFFF" />
+<line x1="0" y1="80" x2="375" y2="80" stroke="#D7DDE8" stroke-width="1"/>
+<text x="16" y="55.76" font-size="18" font-weight="700" fill="#4338CA" >FocusStrike</text>
+<rect x="262" y="30" width="97" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="310.5" y="54.48" font-size="14" font-weight="600" fill="#1A1D21" text-anchor="middle" >Cuenta ▾</text>
+<g class="foco" data-name="foco 2"><circle cx="264" cy="32" r="9" fill="#4338CA"/><text x="264" y="36" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text></g>
+<rect x="310" y="20" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="314" y="29.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-21</text>
+<rect x="0" y="24" width="375" height="56" fill="none" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="110" y="36.2" font-size="10" font-weight="600" fill="#4338CA" text-anchor="middle" >‹banner›</text>
+</g>
+<g id="nav" data-name="Navegación de administración">
+<rect x="0" y="80" width="375" height="52" fill="#EBEEF3" />
+<rect x="16" y="96" width="116" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="23" y="108.84" font-size="12" font-weight="600" fill="#1A1D21" >Nivel: Soporte</text>
+<rect x="235" y="84" width="124" height="44" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" />
+<text x="297" y="107.66" font-size="13" font-weight="600" fill="#1A1D21" text-anchor="middle" >☰ Secciones</text>
+<g class="foco" data-name="foco 3"><circle cx="237" cy="86" r="9" fill="#4338CA"/><text x="237" y="90" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text></g>
+<rect x="264" y="76" width="105" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="268" y="85.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-21 + COMP-29</text>
+</g>
+<g id="main" data-name="Contenido principal (main)">
+<text x="16" y="175.68" font-size="24" font-weight="700" fill="#1A1D21" >Panel de administración</text>
+<text x="16" y="213.48" font-size="14" font-weight="400" fill="#1A1D21" >Tu nivel de acceso: Moderador (texto, no</text>
+<text x="16" y="233.08" font-size="14" font-weight="400" fill="#1A1D21" >solo color).</text>
+<rect x="16" y="257" width="163.5" height="92" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="30" y="293.6" font-size="30" font-weight="700" fill="#1A1D21" >128</text>
+<text x="30" y="323.66" font-size="13" font-weight="400" fill="#4B5563" >Usuarios</text>
+<rect x="195.5" y="257" width="163.5" height="92" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="209.5" y="293.6" font-size="30" font-weight="700" fill="#1A1D21" >412</text>
+<text x="209.5" y="323.66" font-size="13" font-weight="400" fill="#4B5563" >Metas</text>
+<rect x="16" y="365" width="163.5" height="92" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="30" y="401.6" font-size="30" font-weight="700" fill="#1A1D21" >905</text>
+<text x="30" y="431.66" font-size="13" font-weight="400" fill="#4B5563" >Evidencias</text>
+<text x="30" y="449.86" font-size="13" font-weight="400" fill="#4B5563" >evaluadas</text>
+<rect x="195.5" y="365" width="163.5" height="92" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="209.5" y="401.6" font-size="30" font-weight="700" fill="#1A1D21" >2</text>
+<text x="209.5" y="431.66" font-size="13" font-weight="400" fill="#4B5563" >En Error</text>
+<text x="209.5" y="449.86" font-size="13" font-weight="400" fill="#4B5563" >persistente</text>
+<rect x="16" y="473" width="343" height="135" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="30" y="498.12" font-size="16" font-weight="700" fill="#1A1D21" >Cuentas</text>
+<text x="30" y="522.48" font-size="14" font-weight="400" fill="#1A1D21" >Ver y gestionar</text>
+<rect x="30" y="538" width="120" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="90" y="562.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Abrir</text>
+<g class="foco" data-name="foco 4"><circle cx="32" cy="540" r="9" fill="#4338CA"/><text x="32" y="544" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text></g>
+<text x="30" y="594.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-031</text>
+<rect x="16" y="624" width="343" height="135" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="30" y="649.12" font-size="16" font-weight="700" fill="#1A1D21" >Evidencias</text>
+<text x="30" y="673.48" font-size="14" font-weight="400" fill="#1A1D21" >Revisión</text>
+<rect x="30" y="689" width="120" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="90" y="713.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Abrir</text>
+<g class="foco" data-name="foco 5"><circle cx="32" cy="691" r="9" fill="#4338CA"/><text x="32" y="695" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text></g>
+<text x="30" y="745.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-041</text>
+<rect x="16" y="775" width="343" height="135" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="30" y="800.12" font-size="16" font-weight="700" fill="#1A1D21" >Ranking</text>
+<text x="30" y="824.48" font-size="14" font-weight="400" fill="#1A1D21" >Todas las cuentas cliente</text>
+<rect x="30" y="840" width="120" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="90" y="864.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Abrir</text>
+<g class="foco" data-name="foco 6"><circle cx="32" cy="842" r="9" fill="#4338CA"/><text x="32" y="846" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text></g>
+<text x="30" y="896.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-043</text>
+<rect x="16" y="926" width="343" height="135" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="30" y="951.12" font-size="16" font-weight="700" fill="#1A1D21" >Error persistente</text>
+<text x="30" y="975.48" font-size="14" font-weight="400" fill="#1A1D21" >2 evaluaciones</text>
+<rect x="30" y="991" width="120" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="90" y="1015.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Abrir</text>
+<g class="foco" data-name="foco 7"><circle cx="32" cy="993" r="9" fill="#4338CA"/><text x="32" y="997" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text></g>
+<text x="30" y="1047.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-044</text>
+<rect x="16" y="1077" width="343" height="135" fill="#FFFFFF" rx="12" stroke="#8D97A8" stroke-width="1.5" />
+<text x="30" y="1102.12" font-size="16" font-weight="700" fill="#1A1D21" >Métricas</text>
+<text x="30" y="1126.48" font-size="14" font-weight="400" fill="#1A1D21" >Aplicación</text>
+<rect x="30" y="1142" width="120" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="90" y="1166.48" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Abrir</text>
+<g class="foco" data-name="foco 8"><circle cx="32" cy="1144" r="9" fill="#4338CA"/><text x="32" y="1148" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">8</text></g>
+<text x="30" y="1198.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-039</text>
+<rect x="8" y="144" width="359" height="1086" fill="none" rx="4" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="12" y="139.2" font-size="10" font-weight="600" fill="#4338CA" >‹main›</text>
+</g>
+</g>
+<rect x="0" y="1268" width="375" height="1010" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1" />
+<text x="16" y="1289.48" font-size="14" font-weight="700" fill="#1A1D21" >Anotaciones — PAN-030 (móvil 375 px)</text>
+<text x="16" y="1315.84" font-size="12" font-weight="700" fill="#4338CA" >Ficha</text>
+<text x="16" y="1333.84" font-size="12" font-weight="400" fill="#1A1D21" >PAN-030 · Panel de administración</text>
+<text x="16" y="1350.84" font-size="12" font-weight="400" fill="#1A1D21" >Ruta: /admin · Rol: soporte+</text>
+<text x="16" y="1367.84" font-size="12" font-weight="400" fill="#1A1D21" >CU: CU-002, CU-021, CU-019, CU-030</text>
+<text x="16" y="1384.84" font-size="12" font-weight="400" fill="#1A1D21" >Layout: ADM</text>
+<text x="16" y="1421.84" font-size="12" font-weight="700" fill="#4338CA" >Orden de foco (Tab)</text>
+<text x="16" y="1439.84" font-size="12" font-weight="400" fill="#1A1D21" >1  Saltar al contenido</text>
+<text x="16" y="1456.84" font-size="12" font-weight="400" fill="#1A1D21" >2  Menú de usuario (Cerrar sesión, Pomodoro,</text>
+<text x="16" y="1472.8" font-size="12" font-weight="400" fill="#1A1D21" >Preferencias)</text>
+<text x="16" y="1489.84" font-size="12" font-weight="400" fill="#1A1D21" >3  Abrir cajón de secciones (Panel, Cuentas,</text>
+<text x="16" y="1505.8" font-size="12" font-weight="400" fill="#1A1D21" >Evidencias…)</text>
+<text x="16" y="1522.84" font-size="12" font-weight="400" fill="#1A1D21" >4  Abrir</text>
+<text x="16" y="1539.84" font-size="12" font-weight="400" fill="#1A1D21" >5  Abrir</text>
+<text x="16" y="1556.84" font-size="12" font-weight="400" fill="#1A1D21" >6  Abrir</text>
+<text x="16" y="1573.84" font-size="12" font-weight="400" fill="#1A1D21" >7  Abrir</text>
+<text x="16" y="1590.84" font-size="12" font-weight="400" fill="#1A1D21" >8  Abrir</text>
+<text x="16" y="1631.84" font-size="12" font-weight="700" fill="#4338CA" >Regiones / landmarks ARIA</text>
+<text x="16" y="1649.84" font-size="12" font-weight="400" fill="#1A1D21" >banner</text>
+<text x="16" y="1666.84" font-size="12" font-weight="400" fill="#1A1D21" >main</text>
+<text x="16" y="1683.84" font-size="12" font-weight="400" fill="#1A1D21" >navigation</text>
+<text x="16" y="1719.84" font-size="12" font-weight="700" fill="#4338CA" >Componentes</text>
+<text x="16" y="1737.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-21 Navegación</text>
+<text x="16" y="1754.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-29 Indicador de nivel de administración</text>
+<text x="16" y="1789.84" font-size="12" font-weight="700" fill="#4338CA" >Endpoints (OpenAPI)</text>
+<text x="16" y="1807.84" font-size="12" font-weight="400" fill="#1A1D21" >EP-006, EP-052, EP-056</text>
+<text x="16" y="1841.84" font-size="12" font-weight="700" fill="#4338CA" >Navegación (acción → destino)</text>
+<text x="16" y="1859.84" font-size="12" font-weight="400" fill="#1A1D21" >Abrir → PAN-031 Cuentas: listado</text>
+<text x="16" y="1876.84" font-size="12" font-weight="400" fill="#1A1D21" >Abrir → PAN-041 Evidencias: listado</text>
+<text x="16" y="1893.84" font-size="12" font-weight="400" fill="#1A1D21" >Abrir → PAN-043 Ranking de administración</text>
+<text x="16" y="1910.84" font-size="12" font-weight="400" fill="#1A1D21" >Abrir → PAN-044 Evaluaciones en Error persistente</text>
+<text x="16" y="1927.84" font-size="12" font-weight="400" fill="#1A1D21" >Abrir → PAN-039 Métricas de la aplicación</text>
+<text x="16" y="1965.84" font-size="12" font-weight="700" fill="#4338CA" >Estados diseñados</text>
+<text x="16" y="1983.84" font-size="12" font-weight="400" fill="#1A1D21" >CAR: Cargando</text>
+<text x="16" y="2000.84" font-size="12" font-weight="400" fill="#1A1D21" >VAC: Vacío</text>
+<text x="16" y="2017.84" font-size="12" font-weight="400" fill="#1A1D21" >ERR: Error recuperable</text>
+<text x="16" y="2034.84" font-size="12" font-weight="400" fill="#1A1D21" >OFF: Sin conexión</text>
+<text x="16" y="2051.84" font-size="12" font-weight="400" fill="#1A1D21" >PERM: Sin permiso (403/404)</text>
+<text x="16" y="2068.84" font-size="12" font-weight="400" fill="#1A1D21" >Ver PAN-030_panel-admin_estados.svg</text>
+<text x="16" y="2107.84" font-size="12" font-weight="700" fill="#4338CA" >Notas de diseño</text>
+<text x="16" y="2125.84" font-size="12" font-weight="400" fill="#1A1D21" >Soporte: sin tarjetas de métricas ni contador de</text>
+<text x="16" y="2141.8" font-size="12" font-weight="400" fill="#1A1D21" >errores (BR-021). Moderador: + métricas y Error</text>
+<text x="16" y="2157.76" font-size="12" font-weight="400" fill="#1A1D21" >persistente. Super: + métricas del LLM.</text>
+<text x="16" y="2174.84" font-size="12" font-weight="400" fill="#1A1D21" >La interfaz OCULTA lo que el nivel no puede hacer</text>
+<text x="16" y="2190.8" font-size="12" font-weight="400" fill="#1A1D21" >(D-68).</text>
+<text x="16" y="2228.2" font-size="10" font-weight="400" fill="#4B5563" >Leyenda: círculo índigo = orden de foco · recuadro punteado =</text>
+<text x="16" y="2242.2" font-size="10" font-weight="400" fill="#4B5563" >landmark ARIA · etiqueta gris = componente · → PAN =</text>
+<text x="16" y="2256.2" font-size="10" font-weight="400" fill="#4B5563" >navegación</text>
+</svg>

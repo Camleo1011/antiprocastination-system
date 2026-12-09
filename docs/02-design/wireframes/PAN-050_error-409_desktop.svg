@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1106" viewBox="0 0 1280 1106" role="img" aria-labelledby="t d" data-pan="PAN-050" data-viewport="desktop" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-050 Error 409: conflicto — wireframe desktop</title>
+<desc id="d">Wireframe de baja fidelidad de PAN-050 (Error 409: conflicto), escritorio 1280 px. Ruta (panel o pantalla), rol todos. CU CU-005, CU-008a, CU-009, CU-013, CU-019, CU-020, CU-023, CU-030. Estructura, orden de foco numerado (3 elementos), regiones ARIA (banner, main), componentes COMP-16 y navegación hacia otras pantallas. Estados: CONF OFF.</desc>
+<rect width="1280" height="1106" fill="#FFFFFF"/>
+<g id="pantalla" data-name="Pantalla PAN-050 desktop">
+<rect x="0" y="0" width="1280" height="800" fill="#F5F7FA" stroke="#8D97A8" stroke-width="1" />
+<rect x="0" y="0" width="1280" height="24" fill="#E0E4FF" />
+<text x="10" y="14.02" font-size="11" font-weight="600" fill="#1A1D21" >Saltar al contenido principal (visible al recibir el foco)</text>
+<g class="foco" data-name="foco 1"><circle cx="1264" cy="12" r="9" fill="#4338CA"/><text x="1264" y="16" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text></g>
+<g id="header" data-name="Cabecera (banner)">
+<rect x="0" y="24" width="1280" height="56" fill="#FFFFFF" stroke="#D7DDE8" stroke-width="1" />
+<text x="24" y="55.76" font-size="18" font-weight="700" fill="#4338CA" >FocusStrike</text>
+<text x="640" y="36.2" font-size="10" font-weight="600" fill="#4338CA" text-anchor="middle" >‹banner›</text>
+</g>
+<g id="main" data-name="Contenido principal">
+<text x="360" y="136.6" font-size="30" font-weight="700" fill="#1A1D21" >Error 409: conflicto</text>
+<text x="360" y="176.48" font-size="14" font-weight="400" fill="#1A1D21" >Catálogo de conflictos: qué pasó, por qué y qué hacer. Tras un 409 se</text>
+<text x="360" y="196.08" font-size="14" font-weight="400" fill="#1A1D21" >refresca el recurso afectado.</text>
+<rect x="871" y="208" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="875" y="217.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-16</text>
+<rect x="360" y="220" width="560" height="40" fill="#EBEEF3" rx="8" stroke="#8D97A8" stroke-width="1" />
+<text x="370" y="241.66" font-size="13" font-weight="700" fill="#1A1D21" >Código</text>
+<text x="580" y="241.66" font-size="13" font-weight="700" fill="#1A1D21" >Mensaje</text>
+<text x="790" y="241.66" font-size="13" font-weight="700" fill="#1A1D21" >Salida</text>
+<text x="370" y="282.66" font-size="13" font-weight="400" fill="#1A1D21" >CORREO_DUPLICADO</text>
+<text x="580" y="282.66" font-size="13" font-weight="400" fill="#1A1D21" >Ese correo ya está regist…</text>
+<text x="790" y="282.66" font-size="13" font-weight="400" fill="#1A1D21" >Iniciar sesión</text>
+<line x1="360" y1="304" x2="920" y2="304" stroke="#D7DDE8" stroke-width="1"/>
+<text x="370" y="326.66" font-size="13" font-weight="400" fill="#1A1D21" >META_CON_SUBMETAS_INICIAD…</text>
+<text x="580" y="326.66" font-size="13" font-weight="400" fill="#1A1D21" >Ya no es posible regenerar</text>
+<text x="790" y="326.66" font-size="13" font-weight="400" fill="#1A1D21" >Volver a la meta</text>
+<line x1="360" y1="348" x2="920" y2="348" stroke="#D7DDE8" stroke-width="1"/>
+<text x="370" y="370.66" font-size="13" font-weight="400" fill="#1A1D21" >INICIO_FUERA_DE_FECHA</text>
+<text x="580" y="370.66" font-size="13" font-weight="400" fill="#1A1D21" >Podrás iniciarla el dd/mm</text>
+<text x="790" y="370.66" font-size="13" font-weight="400" fill="#1A1D21" >Ver agenda</text>
+<line x1="360" y1="392" x2="920" y2="392" stroke="#D7DDE8" stroke-width="1"/>
+<text x="370" y="414.66" font-size="13" font-weight="400" fill="#1A1D21" >EVIDENCIA_FUERA_DE_PLAZO</text>
+<text x="580" y="414.66" font-size="13" font-weight="400" fill="#1A1D21" >La gracia terminó</text>
+<text x="790" y="414.66" font-size="13" font-weight="400" fill="#1A1D21" >Ver resultado</text>
+<line x1="360" y1="436" x2="920" y2="436" stroke="#D7DDE8" stroke-width="1"/>
+<text x="370" y="458.66" font-size="13" font-weight="400" fill="#1A1D21" >EVALUACION_NO_REINTENTABLE</text>
+<text x="580" y="458.66" font-size="13" font-weight="400" fill="#1A1D21" >Cerrada por un administra…</text>
+<text x="790" y="458.66" font-size="13" font-weight="400" fill="#1A1D21" >Ver detalle</text>
+<line x1="360" y1="480" x2="920" y2="480" stroke="#D7DDE8" stroke-width="1"/>
+<text x="370" y="502.66" font-size="13" font-weight="400" fill="#1A1D21" >EVIDENCIA_MAXIMO_ENVIOS</text>
+<text x="580" y="502.66" font-size="13" font-weight="400" fill="#1A1D21" >Ya usaste tus 2 envíos</text>
+<text x="790" y="502.66" font-size="13" font-weight="400" fill="#1A1D21" >Ver evaluación</text>
+<line x1="360" y1="524" x2="920" y2="524" stroke="#D7DDE8" stroke-width="1"/>
+<text x="370" y="546.66" font-size="13" font-weight="400" fill="#1A1D21" >CIERRE_ADMIN_NO_PROCEDE</text>
+<text x="580" y="546.66" font-size="13" font-weight="400" fill="#1A1D21" >Ya se resolvió</text>
+<text x="790" y="546.66" font-size="13" font-weight="400" fill="#1A1D21" >Refrescar</text>
+<line x1="360" y1="568" x2="920" y2="568" stroke="#D7DDE8" stroke-width="1"/>
+<g class="foco" data-name="foco 2"><circle cx="362" cy="222" r="9" fill="#4338CA"/><text x="362" y="226" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text></g>
+<rect x="360" y="584" width="560" height="85" fill="#FFFFFF" rx="8" stroke="#8D97A8" stroke-width="1.5" stroke-dasharray="6 3" />
+<rect x="360" y="584" width="6" height="85" fill="#4B5563" />
+<rect x="374" y="592" width="49" height="20" fill="#FFFFFF" rx="10" stroke="#4B5563" stroke-width="1" />
+<text x="381" y="604.02" font-size="11" font-weight="600" fill="#1A1D21" >AVISO</text>
+<text x="912" y="602.2" font-size="10" font-weight="400" fill="#4B5563" text-anchor="end" >role=alert</text>
+<text x="374" y="629.48" font-size="14" font-weight="400" fill="#1A1D21" >Ejemplo en contexto: 409 META_CON_SUBMETAS_INICIADAS. Ya no es</text>
+<text x="374" y="649.08" font-size="14" font-weight="400" fill="#1A1D21" >posible regenerar el desglose de esta meta.</text>
+<rect x="871" y="576" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="875" y="585.2" font-size="10" font-weight="600" fill="#1A1D21" >COMP-16</text>
+<rect x="360" y="685" width="172" height="44" fill="#4338CA" rx="8" />
+<text x="446" y="709.48" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Volver a la meta</text>
+<g class="foco" data-name="foco 3"><circle cx="362" cy="687" r="9" fill="#4338CA"/><text x="362" y="691" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text></g>
+<text x="360" y="741.02" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-009</text>
+<rect x="352" y="104" width="576" height="647" fill="none" rx="6" stroke="#4338CA" stroke-width="1" stroke-dasharray="5 3" />
+<text x="356" y="98.2" font-size="10" font-weight="600" fill="#4338CA" >‹main›</text>
+</g>
+</g>
+<rect x="0" y="824" width="1280" height="282" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1" />
+<text x="24" y="845.48" font-size="14" font-weight="700" fill="#1A1D21" >Anotaciones — PAN-050 (escritorio 1280 px)</text>
+<text x="24" y="871.84" font-size="12" font-weight="700" fill="#4338CA" >Ficha</text>
+<text x="24" y="889.84" font-size="12" font-weight="400" fill="#1A1D21" >PAN-050 · Error 409: conflicto</text>
+<text x="24" y="906.84" font-size="12" font-weight="400" fill="#1A1D21" >Ruta: (panel o pantalla) · Rol: todos</text>
+<text x="24" y="923.84" font-size="12" font-weight="400" fill="#1A1D21" >CU: CU-005, CU-008a, CU-009, CU-013, CU-019, CU-020,</text>
+<text x="24" y="939.8" font-size="12" font-weight="400" fill="#1A1D21" >CU-023, CU-030</text>
+<text x="24" y="956.84" font-size="12" font-weight="400" fill="#1A1D21" >Layout: SYS</text>
+<text x="442.667" y="871.84" font-size="12" font-weight="700" fill="#4338CA" >Orden de foco (Tab)</text>
+<text x="442.667" y="889.84" font-size="12" font-weight="400" fill="#1A1D21" >1  Saltar al contenido</text>
+<text x="442.667" y="906.84" font-size="12" font-weight="400" fill="#1A1D21" >2  Tabla: encabezados &lt;th scope=col&gt;; orden por columna</text>
+<text x="442.667" y="923.84" font-size="12" font-weight="400" fill="#1A1D21" >3  Volver a la meta</text>
+<text x="861.333" y="871.84" font-size="12" font-weight="700" fill="#4338CA" >Regiones / landmarks ARIA</text>
+<text x="861.333" y="889.84" font-size="12" font-weight="400" fill="#1A1D21" >banner</text>
+<text x="861.333" y="906.84" font-size="12" font-weight="400" fill="#1A1D21" >main</text>
+<text x="861.333" y="941.84" font-size="12" font-weight="700" fill="#4338CA" >Componentes</text>
+<text x="861.333" y="959.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-16 Alerta en línea y resumen de errores</text>
+<text x="442.667" y="959.84" font-size="12" font-weight="700" fill="#4338CA" >Endpoints (OpenAPI)</text>
+<text x="442.667" y="977.84" font-size="12" font-weight="400" fill="#1A1D21" >EP-025, EP-032, EP-036, EP-041, EP-047, EP-048, EP-050,</text>
+<text x="442.667" y="993.8" font-size="12" font-weight="400" fill="#1A1D21" >EP-058</text>
+<text x="24" y="993.84" font-size="12" font-weight="700" fill="#4338CA" >Navegación (acción → destino)</text>
+<text x="24" y="1011.84" font-size="12" font-weight="400" fill="#1A1D21" >Volver a la meta → PAN-009 Detalle de meta</text>
+<text x="861.333" y="993.84" font-size="12" font-weight="700" fill="#4338CA" >Estados diseñados</text>
+<text x="861.333" y="1011.84" font-size="12" font-weight="400" fill="#1A1D21" >CONF: Conflicto (409)</text>
+<text x="861.333" y="1028.84" font-size="12" font-weight="400" fill="#1A1D21" >OFF: Sin conexión</text>
+<text x="861.333" y="1045.84" font-size="12" font-weight="400" fill="#1A1D21" >Ver PAN-050_error-409_estados.svg</text>
+<text x="24" y="1084.2" font-size="10" font-weight="400" fill="#4B5563" >Leyenda: círculo índigo = orden de foco · recuadro punteado = landmark ARIA · etiqueta gris = componente · → PAN = navegación</text>
+</svg>

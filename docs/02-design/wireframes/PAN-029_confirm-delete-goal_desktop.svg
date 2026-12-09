@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1162" viewBox="0 0 1280 1162" role="img" aria-labelledby="t d" data-pan="PAN-029" data-viewport="desktop" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title id="t">PAN-029 Confirmar eliminación de meta — wireframe desktop</title>
+<desc id="d">Wireframe de baja fidelidad de PAN-029 (Confirmar eliminación de meta), escritorio 1280 px. Ruta (modal), rol cliente. CU CU-008b. Estructura, orden de foco numerado (3 elementos), regiones ARIA (dialog), componentes COMP-11 y navegación hacia otras pantallas. Estados: CAR CONF ERR OFF PERM 18+.</desc>
+<rect width="1280" height="1162" fill="#FFFFFF"/>
+<g id="pantalla" data-name="Pantalla PAN-029 desktop">
+<rect x="0" y="0" width="1280" height="800" fill="#D7DDE8" stroke="#8D97A8" stroke-width="1" />
+<rect x="0" y="0" width="1280" height="80" fill="#FFFFFF" opacity="0.5"/>
+<rect x="24" y="110" width="768" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="180" width="768" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="250" width="768" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="320" width="768" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="390" width="768" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<rect x="24" y="460" width="768" height="14" fill="#FFFFFF" rx="4" opacity="0.5"/>
+<text x="640" y="37.02" font-size="11" font-weight="400" fill="#4B5563" text-anchor="middle" >(página de fondo inerte: aria-hidden / inert)</text>
+<g id="dialog" data-name="Diálogo (role=dialog, aria-modal=true)">
+<rect x="380" y="214.5" width="520" height="371" fill="#FFFFFF" rx="16" stroke="#1A1D21" stroke-width="2" />
+<text x="400" y="250.9" font-size="20" font-weight="600" fill="#1A1D21" >Confirmar eliminación de meta</text>
+<text x="400" y="286.98" font-size="14" font-weight="400" fill="#1A1D21" >¿Eliminar la meta «Aprender cálculo»?</text>
+<text x="400" y="321.98" font-size="14" font-weight="700" fill="#1A1D21" >Se borra:</text>
+<text x="400" y="343.98" font-size="14" font-weight="700" fill="#1A1D21" >•</text>
+<text x="416" y="343.98" font-size="14" font-weight="400" fill="#1A1D21" >Sus submetas</text>
+<text x="400" y="366.98" font-size="14" font-weight="700" fill="#1A1D21" >•</text>
+<text x="416" y="366.98" font-size="14" font-weight="400" fill="#1A1D21" >Sus evidencias y evaluaciones</text>
+<text x="400" y="389.98" font-size="14" font-weight="700" fill="#1A1D21" >•</text>
+<text x="416" y="389.98" font-size="14" font-weight="400" fill="#1A1D21" >Los archivos de las evidencias</text>
+<text x="400" y="424.16" font-size="13" font-weight="400" fill="#4B5563" >Tu puntaje acumulado no cambia. No se puede deshacer.</text>
+<rect x="400" y="457.5" width="24" height="24" fill="#FFFFFF" rx="4" stroke="#8D97A8" stroke-width="1.5" />
+<text x="436" y="461.98" font-size="14" font-weight="400" fill="#1A1D21" >Entiendo que no se puede deshacer (confirmar=true)</text>
+<g class="foco" data-name="foco 1"><circle cx="402" cy="459.5" r="9" fill="#4338CA"/><text x="402" y="463.5" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text></g>
+<rect x="831" y="443.5" width="49" height="14" fill="#B9C2D3" rx="3" opacity="0.55"/>
+<text x="835" y="452.7" font-size="10" font-weight="600" fill="#1A1D21" >COMP-11</text>
+<rect x="400" y="507.5" width="120" height="44" fill="#FFFFFF" rx="8" stroke="#4338CA" stroke-width="2" />
+<text x="460" y="531.98" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle" >Cancelar</text>
+<g class="foco" data-name="foco 2"><circle cx="402" cy="509.5" r="9" fill="#4338CA"/><text x="402" y="513.5" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text></g>
+<text x="400" y="563.52" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-009</text>
+<rect x="532" y="507.5" width="147" height="44" fill="#1A1D21" rx="8" />
+<text x="605.5" y="531.98" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle" >Eliminar meta</text>
+<g class="foco" data-name="foco 3"><circle cx="534" cy="509.5" r="9" fill="#4338CA"/><text x="534" y="513.5" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text></g>
+<text x="532" y="563.52" font-size="11" font-weight="600" fill="#4338CA" >→ PAN-008</text>
+<text x="388" y="206.7" font-size="10" font-weight="600" fill="#4338CA" >‹dialog aria-modal, aria-labelledby›</text>
+<text x="388" y="599.7" font-size="10" font-weight="400" fill="#4B5563" >Foco atrapado · Escape cierra · el foco vuelve al elemento que lo abrió</text>
+</g>
+</g>
+<rect x="0" y="824" width="1280" height="338" fill="#FFFFFF" stroke="#8D97A8" stroke-width="1" />
+<text x="24" y="845.48" font-size="14" font-weight="700" fill="#1A1D21" >Anotaciones — PAN-029 (escritorio 1280 px)</text>
+<text x="24" y="871.84" font-size="12" font-weight="700" fill="#4338CA" >Ficha</text>
+<text x="24" y="889.84" font-size="12" font-weight="400" fill="#1A1D21" >PAN-029 · Confirmar eliminación de meta</text>
+<text x="24" y="906.84" font-size="12" font-weight="400" fill="#1A1D21" >Ruta: (modal) · Rol: cliente</text>
+<text x="24" y="923.84" font-size="12" font-weight="400" fill="#1A1D21" >CU: CU-008b</text>
+<text x="24" y="940.84" font-size="12" font-weight="400" fill="#1A1D21" >Layout: MODAL</text>
+<text x="442.667" y="871.84" font-size="12" font-weight="700" fill="#4338CA" >Orden de foco (Tab)</text>
+<text x="442.667" y="889.84" font-size="12" font-weight="400" fill="#1A1D21" >1  Entiendo que no se puede deshacer (confirmar=true)</text>
+<text x="442.667" y="906.84" font-size="12" font-weight="400" fill="#1A1D21" >2  Cancelar</text>
+<text x="442.667" y="923.84" font-size="12" font-weight="400" fill="#1A1D21" >3  Eliminar meta</text>
+<text x="861.333" y="871.84" font-size="12" font-weight="700" fill="#4338CA" >Regiones / landmarks ARIA</text>
+<text x="861.333" y="889.84" font-size="12" font-weight="400" fill="#1A1D21" >dialog</text>
+<text x="861.333" y="923.84" font-size="12" font-weight="700" fill="#4338CA" >Componentes</text>
+<text x="861.333" y="941.84" font-size="12" font-weight="400" fill="#1A1D21" >COMP-11 Modal de confirmación (`confirmar=true`)</text>
+<text x="442.667" y="959.84" font-size="12" font-weight="700" fill="#4338CA" >Endpoints (OpenAPI)</text>
+<text x="442.667" y="977.84" font-size="12" font-weight="400" fill="#1A1D21" >EP-026</text>
+<text x="861.333" y="975.84" font-size="12" font-weight="700" fill="#4338CA" >Navegación (acción → destino)</text>
+<text x="861.333" y="993.84" font-size="12" font-weight="400" fill="#1A1D21" >Cancelar → PAN-009 Detalle de meta</text>
+<text x="861.333" y="1010.84" font-size="12" font-weight="400" fill="#1A1D21" >Eliminar meta → PAN-008 Mis metas</text>
+<text x="24" y="977.84" font-size="12" font-weight="700" fill="#4338CA" >Estados diseñados</text>
+<text x="24" y="995.84" font-size="12" font-weight="400" fill="#1A1D21" >CAR: Cargando</text>
+<text x="24" y="1012.84" font-size="12" font-weight="400" fill="#1A1D21" >CONF: Conflicto (409)</text>
+<text x="24" y="1029.84" font-size="12" font-weight="400" fill="#1A1D21" >ERR: Error recuperable</text>
+<text x="24" y="1046.84" font-size="12" font-weight="400" fill="#1A1D21" >OFF: Sin conexión</text>
+<text x="24" y="1063.84" font-size="12" font-weight="400" fill="#1A1D21" >PERM: Sin permiso (403/404)</text>
+<text x="24" y="1080.84" font-size="12" font-weight="400" fill="#1A1D21" >18+: 18+ pendiente</text>
+<text x="24" y="1097.84" font-size="12" font-weight="400" fill="#1A1D21" >Ver PAN-029_confirmar-eliminar-meta_estados.svg</text>
+<text x="24" y="1140.2" font-size="10" font-weight="400" fill="#4B5563" >Leyenda: círculo índigo = orden de foco · recuadro punteado = landmark ARIA · etiqueta gris = componente · → PAN = navegación</text>
+</svg>
