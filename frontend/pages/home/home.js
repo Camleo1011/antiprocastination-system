@@ -1,3 +1,4 @@
+import { showServiceError } from '../../components/service-error/service-error.js'
 import {
   clockMinutes,
   listGoals,
@@ -126,7 +127,7 @@ function renderHome() {
   today.textContent = dayLabel[0].toUpperCase() + dayLabel.slice(1)
 
   if (preview) {
-    document.querySelector('h1').textContent = 'Hola, Ana'
+    document.querySelector('#home-content h1').textContent = 'Hola, Ana'
     document.querySelector('.account-name').textContent = 'Ana Gómez'
     document.querySelector('.avatar').textContent = 'A'
     document.querySelector('#score').textContent = number.format(1150)
@@ -153,4 +154,24 @@ function renderHome() {
   renderTasks(tasks, now.getHours() * 60 + now.getMinutes())
 }
 
-renderHome()
+const url = new URL(location.href)
+const serviceStatus = Number(url.searchParams.get('service-error'))
+if (serviceStatus === 500 || serviceStatus === 503) {
+  const content = document.querySelector('#home-content')
+  content.hidden = true
+  showServiceError(document.querySelector('#home-service'), {
+    status: serviceStatus,
+    reference: 'req-7f3a9c',
+    retry() {
+      url.searchParams.delete('service-error')
+      history.replaceState(null, '', url)
+      content.hidden = false
+      renderHome()
+      document.querySelector('#main').focus()
+      return true
+    },
+    checkStatus() {
+      return 'Vista previa: el estado del servicio no está conectado.'
+    },
+  })
+} else renderHome()
