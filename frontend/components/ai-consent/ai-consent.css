@@ -1,0 +1,51 @@
+.ai-consent {
+  width: min(540px, calc(100% - 32px));
+  max-height: calc(100% - 32px);
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--text);
+}
+
+.ai-consent::backdrop {
+  background: rgb(0 0 0 / 52%);
+}
+
+.ai-consent form {
+  margin: 0;
+}
+
+.ai-consent h2 {
+  margin: 0 0 12px;
+  font-size: 1.25rem;
+}
+
+.ai-consent p {
+  margin: 0 0 10px;
+}
+
+.ai-consent-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.ai-consent-actions button {
+  flex: 1 1 170px;
+  min-height: 44px;
+  padding: 6px 12px;
+  border: 1px solid var(--field-border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--accent);
+  font-weight: 650;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .ai-consent {
+    padding: 16px;
+  }
+}

@@ -1,0 +1,26 @@
+<dialog
+  class="ai-consent"
+  role="alertdialog"
+  aria-labelledby="ai-consent-title"
+  aria-describedby="ai-consent-intro ai-consent-alternative"
+>
+  <form method="dialog">
+    <h2 id="ai-consent-title">Uso de un servicio externo de IA</h2>
+    <p id="ai-consent-intro">
+      Para evaluar tu evidencia y armar tu plan usamos un servicio externo de
+      IA.
+    </p>
+    <p>
+      <strong>Se envía</strong> la descripción de la meta y los archivos de
+      evidencia sin metadatos de imagen.
+    </p>
+    <p><strong>No se envía</strong> tu nombre, correo ni identificadores.</p>
+    <p id="ai-consent-alternative">
+      Puedes continuar sin IA con metas sin evidencia y planificación manual.
+    </p>
+    <div class="ai-consent-actions">
+      <button type="submit" value="decline" autofocus>Ahora no</button>
+      <button type="submit" value="accept">Acepto el uso de IA</button>
+    </div>
+  </form>
+</dialog>

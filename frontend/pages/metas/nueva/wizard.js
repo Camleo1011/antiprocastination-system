@@ -44,7 +44,7 @@ const pageTitle = query('#wizard-title')
 const evidence = query('#requiere_evidencia')
 const editError = query('#edit-error')
 const unavailableConsent =
-  'Para usar esta función se requiere aceptar el aviso de IA. El aviso no está disponible en esta versión.'
+  'Para usar esta función se requiere aceptar el aviso de IA.'
 let record
 let locked = false
 let pending = false
@@ -187,6 +187,15 @@ evidence.checked =
   Boolean(draft.data?.requiere_evidencia) &&
   (Boolean(record?.meta.requiere_evidencia) || goalAi.hasConsent())
 dateField.value = draft.pendingDate ?? ''
+
+if (new URLSearchParams(location.search).get('consent') === 'preview') {
+  const review = document.createElement('button')
+  review.className = 'secondary-button'
+  review.type = 'button'
+  review.textContent = 'Revisar y aceptar el uso de IA'
+  review.addEventListener('click', goalAi.reviewConsent)
+  query('#wizard-title').after(review)
+}
 
 if (record) {
   const { meta } = record
