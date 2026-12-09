@@ -85,60 +85,65 @@
     </header>
 
     <main id="main" class="shell home" tabindex="-1">
-      <h1>Hola</h1>
-      <p class="day-line">
-        <time id="today"></time>
-        <span class="preview-label" hidden>Datos de ejemplo</span>
-      </p>
+      <div id="home-service"></div>
+      <div id="home-content">
+        <h1>Hola</h1>
+        <p class="day-line">
+          <time id="today"></time>
+          <span class="preview-label" hidden>Datos de ejemplo</span>
+        </p>
 
-      <div class="home-grid">
-        <section class="card current" aria-labelledby="current-title" hidden>
-          <h2 id="current-title">Ahora</h2>
-          <div id="current-subgoal"></div>
-          <p class="current-note" hidden></p>
-          <button class="primary-button" type="button" disabled>
-            Abrir submeta
-          </button>
-        </section>
-
-        <dl class="metrics" aria-label="Resumen de actividad">
-          <div class="card metric">
-            <dt>
-              <span>Puntaje<span class="desktop-label"> acumulado</span></span>
-              <svg aria-hidden="true"><use href="#icon-star" /></svg>
-            </dt>
-            <dd><strong id="score">—</strong><span>puntos</span></dd>
-          </div>
-          <div class="card metric">
-            <dt>
-              <span>Racha<span class="desktop-label"> actual</span></span>
-              <svg aria-hidden="true"><use href="#icon-fire" /></svg>
-            </dt>
-            <dd><strong id="streak">—</strong><span>días seguidos</span></dd>
-          </div>
-          <div class="card metric">
-            <dt>
-              <span class="desktop-label">Posición</span>
-              <span class="mobile-label">Puesto</span>
-              <svg aria-hidden="true"><use href="#icon-ranking" /></svg>
-            </dt>
-            <dd><strong id="rank">—</strong><span>en el ranking</span></dd>
-          </div>
-        </dl>
-
-        <section class="card agenda" aria-labelledby="agenda-title">
-          <h2 id="agenda-title">Agenda de hoy</h2>
-          <p id="agenda-empty">No tienes submetas programadas para hoy.</p>
-          <ul id="agenda-items" class="agenda-items" hidden></ul>
-          <div class="agenda-actions">
-            <button class="outline-button" type="button" disabled>
-              Ver agenda
+        <div class="home-grid">
+          <section class="card current" aria-labelledby="current-title" hidden>
+            <h2 id="current-title">Ahora</h2>
+            <div id="current-subgoal"></div>
+            <p class="current-note" hidden></p>
+            <button class="primary-button" type="button" disabled>
+              Abrir submeta
             </button>
-            <button class="outline-button" type="button" disabled>
-              Crear meta
-            </button>
-          </div>
-        </section>
+          </section>
+
+          <dl class="metrics" aria-label="Resumen de actividad">
+            <div class="card metric">
+              <dt>
+                <span
+                  >Puntaje<span class="desktop-label"> acumulado</span></span
+                >
+                <svg aria-hidden="true"><use href="#icon-star" /></svg>
+              </dt>
+              <dd><strong id="score">—</strong><span>puntos</span></dd>
+            </div>
+            <div class="card metric">
+              <dt>
+                <span>Racha<span class="desktop-label"> actual</span></span>
+                <svg aria-hidden="true"><use href="#icon-fire" /></svg>
+              </dt>
+              <dd><strong id="streak">—</strong><span>días seguidos</span></dd>
+            </div>
+            <div class="card metric">
+              <dt>
+                <span class="desktop-label">Posición</span>
+                <span class="mobile-label">Puesto</span>
+                <svg aria-hidden="true"><use href="#icon-ranking" /></svg>
+              </dt>
+              <dd><strong id="rank">—</strong><span>en el ranking</span></dd>
+            </div>
+          </dl>
+
+          <section class="card agenda" aria-labelledby="agenda-title">
+            <h2 id="agenda-title">Agenda de hoy</h2>
+            <p id="agenda-empty">No tienes submetas programadas para hoy.</p>
+            <ul id="agenda-items" class="agenda-items" hidden></ul>
+            <div class="agenda-actions">
+              <button class="outline-button" type="button" disabled>
+                Ver agenda
+              </button>
+              <button class="outline-button" type="button" disabled>
+                Crear meta
+              </button>
+            </div>
+          </section>
+        </div>
       </div>
     </main>
 
