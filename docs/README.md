@@ -10,7 +10,7 @@ Versión 0.1.
 | Análisis | Completa | `01-analysis/` |
 | Modelado | Completa | `02-design/uml/`, `02-design/database/` y `../database/schema.sql` |
 | Planificación | Parcial: diagramas de arquitectura y de clases publicados; contrato de la API y decisiones de arquitectura pendientes de publicar | `02-design/architecture/`, `02-design/uml/classes/`, `03-planning/` |
-| Diseño UI/UX | Wireframes y mockups de las 54 pantallas. Enlace de Figma pendiente. | [Wireframes](02-design/wireframes/README.md) y [mockups](02-design/mockups/README.md) |
+| Diseño UI/UX | Wireframes y mockups de las 54 PAN. Los 220 SVG de mockups aplican la paleta, los fondos y las superficies del frontend vigente. Enlace de Figma pendiente. | [Wireframes](02-design/wireframes/README.md) y [mockups](02-design/mockups/README.md) |
 | Frontend | Demo navegable en Vite con portada pública y pantallas de cliente y administración. La integración de la API sigue pendiente. | `../frontend/` |
 | Backend | Pendiente | `../backend/` |
 

@@ -2,6 +2,7 @@
 
 | Versión | Fecha | Autor | Cambio |
 |---|---|---|---|
+| 0.3 | 2026-12-10 | Equipo FocusStrike | Fondos, paleta y superficies sincronizados en las 220 variantes. Cabeceras, acceso a la demo y actividad anual actualizados. |
 | 0.2 | 2026-12-09 | Equipo FocusStrike | Portada y cabecera de Inicio sincronizadas con el frontend vigente. |
 | 0.1 | 2026-11-11 | Equipo FocusStrike | Línea base |
 
@@ -9,7 +10,9 @@
 
 Mockups de alta fidelidad de las **54 pantallas** (PAN-001 a PAN-054) de la interfaz de FocusStrike: pantallas del visitante y del cliente, administración, modales y estados de sistema (errores, sesión expirada, sin conexión). Cada pantalla se entrega en escritorio y móvil, en tema claro y oscuro: **54 × 4 = 216 archivos SVG**.
 
-La revisión 0.2 sincroniza los cuatro `landing-page_{desktop,mobile}_{light,dark}.svg` y la cabecera de los cuatro `PAN-006_home_{desktop,mobile}_{light,dark}.svg`. El contenido de Inicio conserva el ejemplo de diseño. Los 212 SVG de las otras 53 PAN siguen como referencia de la línea base, incluidos los encabezados, las rutas y los estados que ilustraban.
+La revisión 0.3 aplica el acabado del frontend del commit `8ead13e` a los 216 SVG de las PAN y a los cuatro de la portada. Los SVG conservan sus escenas de ejemplo y representan estados de diseño. Se actualizaron las cabeceras de cliente y administración, las entradas a la demo de Login y Registro y el calendario anual de Perfil.
+
+Las 54 PAN cubren 31 entradas de Vite, 21 estados o diálogos que se presentan dentro de esas entradas y dos componentes aislados, PAN-047 y PAN-048. La portada es la entrada 32 y queda fuera de la numeración PAN. El comportamiento del frontend incluye validaciones y persistencia local. Los estados que requieren una API siguen siendo referencias de diseño. [Entradas de Vite](../../../frontend/vite.config.js)
 
 Los SVG son editables: el texto es real (`<text>`), cada componente es un grupo `<g>` con `id` y `data-name`, y los íconos son trazos. Cada mockup muestra el estado más representativo de su pantalla; el detalle está en el `<desc>` de cada SVG. Los datos de ejemplo (personas, metas, puntajes) son ficticios.
 
@@ -19,10 +22,10 @@ Los SVG son editables: el texto es real (`<text>`), cada componente es un grupo 
 
 - `PAN-nnn`: identificador de la pantalla.
 - `nombre`: nombre corto de la pantalla en minúsculas y con guiones.
-- `desktop` (artboard de 1280 px de ancho) o `mobile` (375 px).
+- `desktop` (artboard de 1280 px de ancho) o `mobile` (375 px). La portada usa 1440 y 390 px.
 - `light` (tema claro) o `dark` (tema oscuro).
 
-Cada pantalla tiene una carpeta numerada. La portada se agrupa en `000-landing-page/`. Cada carpeta contiene sus cuatro variantes. [Ejemplo de registro](001-register/PAN-001_register_desktop_light.svg)
+Cada pantalla tiene una carpeta con su número y nombre, de `001-register/` a `054-offline/`. La portada se agrupa en `000-landing-page/`. Cada carpeta contiene sus cuatro variantes. [Ejemplo de registro](001-register/PAN-001_register_desktop_light.svg)
 
 ## Cómo abrirlos
 
@@ -43,9 +46,9 @@ Cada pantalla tiene una carpeta numerada. La portada se agrupa en `000-landing-p
 | Región | Control | Destino y comportamiento |
 |---|---|---|
 | Cabecera | Marca FocusStrike | `/`. |
-| Cabecera | Selector de tema | Luna en claro y sol en oscuro. El icono indica el tema que se aplicará al activar el botón. |
 | Cabecera | Dejar una opinión | Abre el formulario externo de Google Forms en la misma pestaña. El envío y su confirmación se gestionan allí. |
 | Cabecera | Comenzar | `/login/` (PAN-002). Visible por encima de 700 px. |
+| Cabecera | Selector de tema | Al extremo derecho. Luna en claro y sol en oscuro. El icono indica el tema que se aplicará al activar el botón. |
 | Hero | Comienza ahora | Acción primaria con relleno que lleva a `/login/` en ambos tamaños. |
 | Hero | Explorar funciones | Acción secundaria con contorno que lleva a `#funciones` en ambos tamaños. |
 | Cierre | Crear una cuenta | `/register/` (PAN-001). |
@@ -68,7 +71,7 @@ La cabecera compartida usa los mismos cinco enlaces en ambas disposiciones. Se m
 | Avatar | Acceso directo a `/preferences/`, con nombre accesible «Preferencias de cuenta» | PAN-027 |
 | Selector | Cambia entre claro y oscuro en la propia página | Global |
 
-El recorrido de la demo empieza en «Probar demo» de PAN-002 y abre `/home/?preview=1`. El avatar muestra «A» y la cabecera de cliente se presenta sin «Admin» ni «Salir». La navegación a Agenda añade `?demo=1` en demo. Desde la vista previa de Inicio, Ranking y Perfil reciben `?preview=1`.
+El recorrido de la demo empieza en «Probar demo» de Registro o Login y abre `/home/`. La sesión del navegador conserva el modo durante la navegación y el almacenamiento local guarda las metas, las sesiones de Pomodoro y las preferencias de la demo. El avatar «A» identifica la cuenta ficticia en los mockups de cliente. [Entrada a la demo](../../../frontend/pages/shared/demo-entry.js)
 
 El selector está disponible en la portada, las pantallas de cliente, administración y las vistas de sistema que lo integran. Inicio de sesión, registro y las dos vistas de recuperación aplican el tema global y omiten el selector. El módulo usa la preferencia del sistema como valor inicial y conserva el cambio explícito en el navegador con `focusstrike-landing-theme`. Si el almacenamiento está bloqueado, el cambio se aplica durante la visita a esa página.
 
@@ -76,12 +79,12 @@ Referencia visual de la cabecera de Inicio. [Escritorio claro](006-home/PAN-006_
 
 Fuentes del frontend. [Plantilla](../../../frontend/pages/shared/client-header.html) · [enlaces y estado actual](../../../frontend/pages/shared/client-header.js) · [estilos](../../../frontend/pages/shared/client-header.css) · [selector global](../../../frontend/pages/shared/theme.js).
 
-### Accesibilidad de la revisión
+## Paleta y comprobación
 
-- Los SVG de portada representan áreas de 44 px de alto para el selector, el enlace de opinión y las acciones principales. Los mockups de Inicio representan áreas de 44 × 44 px para el selector y el avatar. Los rótulos se conservan como texto editable.
-- En los seis SVG de portada, el contraste mínimo de los rótulos de opinión y de los dos botones del hero fue 7,90:1. El contorno de «Explorar funciones» alcanzó como mínimo 3,12:1 sobre el degradado en su posición, en el mockup móvil claro. En Inicio, el texto de la sección actual alcanzó como mínimo 6,98:1 y el contorno del selector, 4,76:1. Las medidas corresponden a los colores de los SVG en reposo.
-- En la portada, el orden del HTML empieza con el enlace de salto, la marca, el selector, la opinión y «Comenzar» cuando está visible. Siguen las acciones del hero. En cliente, tras el enlace de salto en las vistas que lo ofrecen, el DOM recorre el logo, los cinco enlaces, el selector y el avatar. En móvil, los enlaces mantienen su posición en el DOM aunque se dibujen abajo.
-- En Chrome a 320 px se verificaron el reflujo de la portada y de Inicio, el foco visible y sin obstrucciones en la barra de la demo, la activación del selector con la barra espaciadora, la actualización de su nombre accesible y el traslado del foco a `#funciones`. Referencia de requisitos. [RNF-009 y RNF-010](../../01-analysis/SRS.md).
+- La aplicación usa `--canvas`. El valor base es `#F5F7FA` en claro y `#161A20` en oscuro, con una cuadrícula de 32 px y un destello que se funde con el color de página. La portada tiene sus propios efectos locales. PAN-048 conserva la superficie móvil de su componente aislado.
+- Las tarjetas, cabeceras y acciones primarias representan `--card-background`, `--feature-background`, `--chrome-background` y `--accent-action` con degradados SVG editables. Los campos conservan `--surface` y `--field-border`. [Tokens base](../../../frontend/pages/shared/base.css)
+- En PAN-023 y PAN-024, el calendario anual muestra los años a la derecha y el detalle diario fuera de la cuadrícula. PAN-023 conserva «Ver logros». Los 365 días del año ilustrado tienen grupos editables y el día seleccionado representa la única parada de tabulación de la cuadrícula. [Calendario de actividad](../../../frontend/components/activity-calendar/calendar.js)
+- Se validaron los 220 SVG como XML, sus identificadores y referencias internas y su renderizado en claro y oscuro. Los mockups documentan la apariencia y las áreas de los controles. [RNF-009 y RNF-010](../../01-analysis/SRS.md)
 
 ## Índice de pantallas (54)
 

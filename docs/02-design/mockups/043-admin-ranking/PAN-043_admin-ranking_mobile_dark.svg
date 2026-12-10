@@ -1,33 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="375" height="1409" viewBox="0 0 375 1409" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" data-pan="PAN-043" data-dispositivo="movil" data-tema="oscuro" aria-labelledby="t d">
 <title id="t">PAN-043 — Ranking de administración (móvil 375 px, tema oscuro)</title>
-<desc id="d">Mockup de alta fidelidad de Ranking de administración. Ruta /admin/ranking; rol soporte+; CU CU-021, CU-018; EP EP-055. Estado mostrado: sesión soporte (solo lectura): ranking con empates y una cuenta bloqueada marcada con texto e ícono. Colores, tipografía (Inter), espaciado y radios del sistema de diseño (tema oscuro); texto editable. Por eso la posición de Ana Gómez es 13 aquí y 12 en el ranking de clientes (PAN-026): la cuenta bloqueada sí cuenta. Regiones ARIA: banner, navigation, main. Orden de foco con Tab (coincide con el orden visual y del DOM): Enlace de salto «Saltar al contenido principal» (visible solo al recibir el foco). 1 Abrir menú de administración; 2 Botón: Anterior; 3 Botón: Siguiente.</desc>
-<defs><pattern id="rayas-gracia" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#2A323D"/><rect width="3" height="6" fill="#F5B93A"/></pattern></defs>
-<rect id="fondo-pagina" width="375" height="1409" fill="#161A20"/>
+<desc id="d">Mockup de alta fidelidad de Ranking de administración. Ruta del frontend /admin/ranking/; rol soporte+; CU CU-021, CU-018; EP EP-055. Estado mostrado: sesión soporte (solo lectura): ranking con empates y una cuenta bloqueada marcada con texto e ícono. Colores, tipografía (Inter), espaciado y radios del sistema de diseño (tema oscuro); texto editable. Por eso la posición de Ana Gómez es 13 aquí y 12 en el ranking de clientes (PAN-026): la cuenta bloqueada sí cuenta. Regiones ARIA: banner, navigation, main. La cabecera de administración muestra el nivel de acceso como etiqueta, el selector de tema y el avatar.</desc>
+<defs><pattern id="rayas-gracia" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#2A323D"/><rect width="3" height="6" fill="#F5B93A"/></pattern>
+<pattern id="tema-cuadricula" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0.5 32V0.5H32" fill="none" stroke="#A5B4FC" stroke-opacity="0.05"/></pattern>
+<radialGradient id="tema-destello" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(187.5 0) scale(337.5 440)"><stop offset="0" stop-color="#A5B4FC" stop-opacity="0.14"/><stop offset="80%" stop-color="#A5B4FC" stop-opacity="0"/></radialGradient>
+<linearGradient id="tema-desvanecido" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="520"><stop offset="0" stop-color="#161A20" stop-opacity="0"/><stop offset="1" stop-color="#161A20" stop-opacity="1"/></linearGradient>
+<linearGradient id="tema-tarjeta" x1="13%" y1="0%" x2="87%" y2="100%"><stop offset="0" stop-color="#232833" stop-opacity="1"/><stop offset="72%" stop-color="#1C2128" stop-opacity="1"/></linearGradient>
+<radialGradient id="tema-tarjeta-destacada" cx="100%" cy="0%" r="120%"><stop offset="0" stop-color="#33394B" stop-opacity="1"/><stop offset="74%" stop-color="#232833" stop-opacity="1"/><stop offset="1" stop-color="#1C2128" stop-opacity="1"/></radialGradient>
+<linearGradient id="tema-cabecera" x1="0%" y1="0%" x2="100%" y2="25%"><stop offset="0" stop-color="#232833" stop-opacity="1"/><stop offset="70%" stop-color="#1C2128" stop-opacity="1"/></linearGradient>
+<linearGradient id="tema-accion" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0" stop-color="#ACBAFC" stop-opacity="1"/><stop offset="100%" stop-color="#A5B4FC" stop-opacity="1"/></linearGradient>
+<filter id="tema-sombra" x="-30%" y="-50%" width="160%" height="220%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<rect id="fondo-pagina" width="375" height="1409" fill="#161A20"/><g id="tratamiento-fondo" data-name="Cuadrícula y destello del tema" aria-hidden="true"><rect width="375" height="1409" fill="url(#tema-cuadricula)"/><rect width="375" height="1409" fill="url(#tema-destello)"/><rect width="375" height="1409" fill="url(#tema-desvanecido)"/></g>
+
 <g id="barra-superior" data-name="Barra superior de administración" role="banner">
-<rect x="0" y="0" width="375" height="56" fill="#1C2128"/>
+<rect x="0" y="0" width="375" height="56" fill="url(#tema-cabecera)"/>
 <line x1="0" y1="56" x2="375" y2="56" stroke="#2A323D" stroke-width="1"/>
 <g id="navegacion-admin" data-name="Navegación de administración (cajón)" role="navigation" aria-label="Administración">
 <g id="boton-menu" data-name="Abrir menú de administración" data-interactive="button" data-orden-foco="1">
-<rect x="4" y="6" width="44" height="44" fill="none" data-hit="1"/>
-<g transform="translate(14 16) scale(1)" fill="none" stroke="#F1F3F7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></g>
+
+
+<rect x="16" y="6" width="84" height="44" rx="8" fill="#1C2128" stroke="#8D97A8" data-hit="1"/><text x="58" y="33" font-size="15" text-anchor="middle" fill="#F1F3F7" font-weight="600">☰  Menú</text></g>
 </g>
-</g>
-<g id="logo-12" data-name="Logotipo FocusStrike" data-exempt="logo">
-<rect x="56" y="12" width="32" height="32" rx="8" fill="#A5B4FC"/>
-<g transform="translate(62.4 18.4) scale(0.8)" fill="none" stroke="#1E1B4B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 100 18 9 9 0 000-18z"/><path d="M12 8a4 4 0 100 8 4 4 0 000-8z"/><path d="M12 12v.1"/></g>
-</g>
-<g id="insignia-13" data-name="Insignia: Nivel soporte">
-<rect x="226.18" y="14" width="132.82" height="28" rx="14" fill="#23264A"/>
-<g transform="translate(236.18 20) scale(0.67)" fill="none" stroke="#C7CDFE" stroke-width="2.62" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.5-3.2 8-7.5 9.5-4.3-1.5-7.5-5-7.5-9.5V6z"/></g>
-<text x="258.18" y="32.9" font-size="14" fill="#C7CDFE" font-weight="600">Nivel soporte</text>
-</g>
+
+
+<g id="nivel-acceso-admin" data-name="Nivel soporte"><rect x="127" y="14" width="124" height="28" rx="14" fill="#23264A"/><text x="189" y="33" font-size="13" fill="#C7CDFE" font-weight="600" text-anchor="middle">Nivel soporte</text></g>
+<g id="selector-tema" data-name="Cambiar a tema claro" data-interactive="button" data-orden-foco="2"><rect x="263.0" y="6" width="44" height="44" rx="8" fill="none" data-hit="1"/><rect x="263.5" y="6.5" width="43" height="43" rx="8" fill="none" stroke="#8D97A8"/><svg x="276.0" y="19" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#F1F3F7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg></g>
+<g id="identidad-admin" data-name="Cuenta de administración" role="img" aria-label="Cuenta de administración"><circle cx="337.0" cy="28" r="22" fill="#A5B4FC"/><text x="337.0" y="34" font-size="16" fill="#1E1B4B" text-anchor="middle" font-weight="700">A</text></g>
 </g>
 <g id="contenido-principal" data-name="Contenido principal (main)" role="main">
 <text x="16" y="99.4" font-size="24" fill="#F1F3F7" font-weight="600">Ranking de administración</text>
 <g id="tabla-1" data-name="Ranking de administración" role="table">
 <g id="tarjeta-2" data-name="Tarjeta">
-<rect x="16.5" y="114.5" width="342" height="145" rx="12" fill="#1C2128" stroke="#2A323D" stroke-width="1"/>
+<rect x="16.5" y="114.5" width="342" height="145" rx="16" fill="#000000" fill-opacity=".20" filter="url(#tema-sombra)" transform="translate(0 6)"/><rect x="16.5" y="114.5" width="342" height="145" rx="16" fill="url(#tema-tarjeta)" stroke="#2A323D" stroke-width="1"/>
 <text x="32" y="147.6" font-size="16" fill="#F1F3F7" font-weight="700">1</text>
 <text x="32" y="175.4" font-size="14" fill="#C3CAD6">Nombre</text>
 <text x="156.4" y="177.6" font-size="16" fill="#F1F3F7">Camila Ortiz</text>
@@ -37,7 +43,7 @@
 <text x="156.4" y="233.6" font-size="16" fill="#F1F3F7">—</text>
 </g>
 <g id="tarjeta-3" data-name="Tarjeta">
-<rect x="16.5" y="272.5" width="342" height="145" rx="12" fill="#1C2128" stroke="#2A323D" stroke-width="1"/>
+<rect x="16.5" y="272.5" width="342" height="145" rx="16" fill="#000000" fill-opacity=".20" filter="url(#tema-sombra)" transform="translate(0 6)"/><rect x="16.5" y="272.5" width="342" height="145" rx="16" fill="url(#tema-tarjeta)" stroke="#2A323D" stroke-width="1"/>
 <text x="32" y="305.6" font-size="16" fill="#F1F3F7" font-weight="700">2</text>
 <text x="32" y="333.4" font-size="14" fill="#C3CAD6">Nombre</text>
 <text x="156.4" y="335.6" font-size="16" fill="#F1F3F7">Daniel Rojas</text>
@@ -47,7 +53,7 @@
 <text x="156.4" y="391.6" font-size="16" fill="#F1F3F7">—</text>
 </g>
 <g id="tarjeta-4" data-name="Tarjeta">
-<rect x="16.5" y="430.5" width="342" height="145" rx="12" fill="#1C2128" stroke="#2A323D" stroke-width="1"/>
+<rect x="16.5" y="430.5" width="342" height="145" rx="16" fill="#000000" fill-opacity=".20" filter="url(#tema-sombra)" transform="translate(0 6)"/><rect x="16.5" y="430.5" width="342" height="145" rx="16" fill="url(#tema-tarjeta)" stroke="#2A323D" stroke-width="1"/>
 <text x="32" y="463.6" font-size="16" fill="#F1F3F7" font-weight="700">2</text>
 <text x="32" y="491.4" font-size="14" fill="#C3CAD6">Nombre</text>
 <text x="156.4" y="493.6" font-size="16" fill="#F1F3F7">Elena Mora</text>
@@ -57,7 +63,7 @@
 <text x="156.4" y="549.6" font-size="16" fill="#F1F3F7">—</text>
 </g>
 <g id="tarjeta-5" data-name="Tarjeta">
-<rect x="16.5" y="588.5" width="342" height="145" rx="12" fill="#1C2128" stroke="#2A323D" stroke-width="1"/>
+<rect x="16.5" y="588.5" width="342" height="145" rx="16" fill="#000000" fill-opacity=".20" filter="url(#tema-sombra)" transform="translate(0 6)"/><rect x="16.5" y="588.5" width="342" height="145" rx="16" fill="url(#tema-tarjeta)" stroke="#2A323D" stroke-width="1"/>
 <text x="32" y="621.6" font-size="16" fill="#F1F3F7" font-weight="700">4</text>
 <text x="32" y="649.4" font-size="14" fill="#C3CAD6">Nombre</text>
 <text x="156.4" y="651.6" font-size="16" fill="#F1F3F7">Felipe Arias</text>
@@ -67,7 +73,7 @@
 <text x="156.4" y="707.6" font-size="16" fill="#F1F3F7">—</text>
 </g>
 <g id="tarjeta-6" data-name="Tarjeta">
-<rect x="16.5" y="746.5" width="342" height="151" rx="12" fill="#1C2128" stroke="#2A323D" stroke-width="1"/>
+<rect x="16.5" y="746.5" width="342" height="151" rx="16" fill="#000000" fill-opacity=".20" filter="url(#tema-sombra)" transform="translate(0 6)"/><rect x="16.5" y="746.5" width="342" height="151" rx="16" fill="url(#tema-tarjeta)" stroke="#2A323D" stroke-width="1"/>
 <text x="32" y="779.6" font-size="16" fill="#F1F3F7" font-weight="700">4</text>
 <text x="32" y="807.4" font-size="14" fill="#C3CAD6">Nombre</text>
 <text x="156.4" y="809.6" font-size="16" fill="#F1F3F7">Pedro Ruiz</text>
@@ -81,7 +87,7 @@
 </g>
 </g>
 <g id="tarjeta-8" data-name="Tarjeta">
-<rect x="16.5" y="910.5" width="342" height="145" rx="12" fill="#1C2128" stroke="#2A323D" stroke-width="1"/>
+<rect x="16.5" y="910.5" width="342" height="145" rx="16" fill="#000000" fill-opacity=".20" filter="url(#tema-sombra)" transform="translate(0 6)"/><rect x="16.5" y="910.5" width="342" height="145" rx="16" fill="url(#tema-tarjeta)" stroke="#2A323D" stroke-width="1"/>
 <text x="32" y="943.6" font-size="16" fill="#F1F3F7" font-weight="700">6</text>
 <text x="32" y="971.4" font-size="14" fill="#C3CAD6">Nombre</text>
 <text x="156.4" y="973.6" font-size="16" fill="#F1F3F7">Gabriela León</text>
@@ -91,7 +97,7 @@
 <text x="156.4" y="1029.6" font-size="16" fill="#F1F3F7">—</text>
 </g>
 <g id="tarjeta-9" data-name="Tarjeta">
-<rect x="16.5" y="1068.5" width="342" height="145" rx="12" fill="#1C2128" stroke="#2A323D" stroke-width="1"/>
+<rect x="16.5" y="1068.5" width="342" height="145" rx="16" fill="#000000" fill-opacity=".20" filter="url(#tema-sombra)" transform="translate(0 6)"/><rect x="16.5" y="1068.5" width="342" height="145" rx="16" fill="url(#tema-tarjeta)" stroke="#2A323D" stroke-width="1"/>
 <text x="32" y="1101.6" font-size="16" fill="#F1F3F7" font-weight="700">13</text>
 <text x="32" y="1129.4" font-size="14" fill="#C3CAD6">Nombre</text>
 <text x="156.4" y="1131.6" font-size="16" fill="#F1F3F7">Ana Gómez</text>
@@ -101,12 +107,12 @@
 <text x="156.4" y="1187.6" font-size="16" fill="#F1F3F7">—</text>
 </g>
 </g>
-<g id="boton-10" data-name="Botón: Anterior" data-interactive="button" data-orden-foco="2">
+<g id="boton-10" data-name="Botón: Anterior" data-interactive="button" data-orden-foco="3">
 <rect x="16" y="1230" width="165.5" height="44" fill="none" data-hit="1"/>
 <rect x="17" y="1231" width="163.5" height="42" rx="8" fill="#1C2128" stroke="#A5B4FC" stroke-width="2"/>
 <text x="98.75" y="1257.6" font-size="16" fill="#A5B4FC" font-weight="600" text-anchor="middle">Anterior</text>
 </g>
-<g id="boton-11" data-name="Botón: Siguiente" data-interactive="button" data-orden-foco="3">
+<g id="boton-11" data-name="Botón: Siguiente" data-interactive="button" data-orden-foco="4">
 <rect x="193.5" y="1230" width="165.5" height="44" fill="none" data-hit="1"/>
 <rect x="194.5" y="1231" width="163.5" height="42" rx="8" fill="#1C2128" stroke="#A5B4FC" stroke-width="2"/>
 <text x="276.25" y="1257.6" font-size="16" fill="#A5B4FC" font-weight="600" text-anchor="middle">Siguiente</text>
