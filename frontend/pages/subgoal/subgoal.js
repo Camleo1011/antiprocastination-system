@@ -8,16 +8,23 @@ import {
 } from '../evidence-flow/evidence-model.js'
 import { consentMessage, evidenceService, serviceMessage, unavailableMessage } from '../evidence-flow/evidence-service.js'
 import { listGoals, localToday, statuses } from '../metas/goal-store.js'
+import { demoGoals, demoPreviewTime } from '../agenda/agenda-demo.js'
 import { mountClientHeader } from '../shared/client-header.js'
 
 const STORE_PREFIX = 'focusstrike:goals:v1:'
 const GOAL_COLORS = 6
 const params = new URLSearchParams(location.search)
 const id = params.get('id')
-const evidenceView = params.get('evidence')
-mountClientHeader({ root: '../', current: 'agenda' })
+const preview = params.get('preview') === '1'
+const evidenceView = preview ? null : params.get('evidence')
+mountClientHeader({ root: '../', current: 'agenda', preview })
 const container = document.querySelector('#subgoal')
 const pageStatus = document.querySelector('#page-status')
+if (preview) {
+  const back = document.querySelector('#detail-back')
+  back.href = '../home/?preview=1'
+  back.textContent = '‹ Volver a Inicio'
+}
 const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone
 const timeFormat = new Intl.DateTimeFormat('es-CO', {
   hour: '2-digit',
@@ -109,7 +116,8 @@ function scheduledStart(subgoal) {
 }
 
 function findSubgoal() {
-  for (const entry of listGoals()) {
+  const goals = preview ? demoGoals(demoPreviewTime) : listGoals()
+  for (const entry of goals) {
     const subgoal = (entry.submetas ?? []).find(
       (item) => String(item.id_submeta) === String(id),
     )
@@ -201,7 +209,7 @@ function buildWindow(meta, subgoal) {
   const end = new Date(start.getTime() + total * 60000)
   const graceEnd = new Date(end.getTime() + total * 6000)
   const evidenceFrom = new Date(start.getTime() + total * 60000 * 0.8)
-  const now = new Date()
+  const now = preview ? demoPreviewTime : new Date()
   let phase
   let remainingMs
   let elapsed
@@ -339,7 +347,7 @@ function render() {
     return
   }
 
-  if (applyAutomaticStart(entry)) {
+  if (!preview && applyAutomaticStart(entry)) {
     render()
     return
   }
@@ -390,6 +398,7 @@ function render() {
           <span class="badge badge--goal">${escapeHtml(meta.nombre)}</span>
         </div>
         <h1>${escapeHtml(title)}</h1>
+        ${preview ? '<p class="muted">Datos de ejemplo</p>' : ''}
         <dl class="facts">
           <dt>Programada</dt>
           <dd>${formatDate(subgoal.fecha_programada)} · ${formatClock(subgoal.horario_inicio)}–${formatClock(subgoal.horario_fin)}</dd>
@@ -433,7 +442,7 @@ function render() {
         <p class="muted" id="window-explanation">${escapeHtml(win.explanation)}</p>
       </section>
 
-      <section class="card shipments-card" ${meta.requiere_evidencia ? '' : 'hidden'}>
+      <section class="card shipments-card" ${meta.requiere_evidencia && !preview ? '' : 'hidden'}>
         <h2>Envíos</h2>
         <div class="shipment">
           <div>
@@ -451,7 +460,7 @@ function render() {
         </div>
       </section>
 
-      <section class="card actions-card">
+      <section class="card actions-card" ${preview ? 'hidden' : ''}>
         <h2>Acciones</h2>
         <div class="actions">
           ${
@@ -472,6 +481,8 @@ function render() {
         ${reason ? `<p class="reason">${escapeHtml(reason)}</p>` : ''}
       </section>
     </section>`
+
+  if (preview) return
 
   container.querySelector('#start')?.addEventListener('click', () => {
     const current = findSubgoal()

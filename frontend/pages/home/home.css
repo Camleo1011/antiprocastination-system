@@ -265,6 +265,14 @@ h2 {
   gap: 8px 12px;
 }
 
+.current .primary-button,
+.agenda-actions .outline-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
 .outline-button {
   min-height: 44px;
   padding: 6px 18px;

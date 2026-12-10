@@ -47,9 +47,7 @@
             <h2 id="current-title">Ahora</h2>
             <div id="current-subgoal"></div>
             <p class="current-note" hidden></p>
-            <button class="primary-button" type="button" disabled>
-              Abrir submeta
-            </button>
+            <a class="primary-button" id="open-subgoal">Abrir submeta</a>
           </section>
 
           <dl class="metrics" aria-label="Resumen de actividad">
@@ -84,12 +82,10 @@
             <p id="agenda-empty">No tienes submetas programadas para hoy.</p>
             <ul id="agenda-items" class="agenda-items" hidden></ul>
             <div class="agenda-actions">
-              <button class="outline-button" type="button" disabled>
+              <a class="outline-button" id="view-agenda" href="../agenda/">
                 Ver agenda
-              </button>
-              <button class="outline-button" type="button" disabled>
-                Crear meta
-              </button>
+              </a>
+              <a class="outline-button" href="../metas/nueva/">Crear meta</a>
             </div>
           </section>
         </div>
