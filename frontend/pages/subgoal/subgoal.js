@@ -8,14 +8,14 @@ import {
 } from '../evidence-flow/evidence-model.js'
 import { consentMessage, evidenceService, serviceMessage, unavailableMessage } from '../evidence-flow/evidence-service.js'
 import { listGoals, localToday, statuses } from '../metas/goal-store.js'
-import { mountDemoLinks } from '../shared/demo-mode.js'
+import { mountClientHeader } from '../shared/client-header.js'
 
 const STORE_PREFIX = 'focusstrike:goals:v1:'
 const GOAL_COLORS = 6
 const params = new URLSearchParams(location.search)
 const id = params.get('id')
 const evidenceView = params.get('evidence')
-mountDemoLinks(document.querySelector('.app-nav'), '../')
+mountClientHeader({ root: '../', current: 'agenda' })
 const container = document.querySelector('#subgoal')
 const pageStatus = document.querySelector('#page-status')
 const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone

@@ -484,6 +484,10 @@
     padding-block: 24px 40px;
   }
 
+  #client-header + .page {
+    padding-bottom: calc(88px + env(safe-area-inset-bottom));
+  }
+
   .filters {
     grid-template-columns: 1fr;
   }

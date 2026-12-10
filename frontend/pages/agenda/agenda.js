@@ -1,6 +1,6 @@
 import { listGoals, localToday, statuses } from '../metas/goal-store.js'
 
-import { mountAgendaHeader } from './agenda-header.js'
+import { mountClientHeader } from '../shared/client-header.js'
 import {
   readTasks,
   sortedTasks,
@@ -10,7 +10,11 @@ import {
 } from './agenda-tasks.js'
 import { enableOfflineContingency } from '../shared/offline-navigation.js'
 
-mountAgendaHeader()
+mountClientHeader({
+  root: '../',
+  current: 'agenda',
+  preview: new URLSearchParams(location.search).get('demo') === '1',
+})
 enableOfflineContingency('../', 'agenda')
 
 const STORE_PREFIX = 'focusstrike:goals:v1:'

@@ -1,55 +1,59 @@
-<svg class="icon-definitions" aria-hidden="true">
-  <symbol id="icon-home" viewBox="0 0 24 24">
+<svg hidden aria-hidden="true">
+  <symbol id="client-icon-home" viewBox="0 0 24 24">
     <path d="m3 11 9-8 9 8M6 10v10h12V10" />
   </symbol>
-  <symbol id="icon-calendar" viewBox="0 0 24 24">
+  <symbol id="client-icon-calendar" viewBox="0 0 24 24">
     <path d="M4 6h16v14H4zM4 10h16M8 3v5m8-5v5" />
   </symbol>
-  <symbol id="icon-target" viewBox="0 0 24 24">
+  <symbol id="client-icon-target" viewBox="0 0 24 24">
     <circle cx="12" cy="12" r="9" />
     <circle cx="12" cy="12" r="4" />
     <path d="M12 12h.01" />
   </symbol>
-  <symbol id="icon-ranking" viewBox="0 0 24 24">
+  <symbol id="client-icon-ranking" viewBox="0 0 24 24">
     <path
       d="M8 4h8v7a4 4 0 0 1-8 0V4Zm0 2H4v2c0 2.3 1.8 4 4 4m8-6h4v2c0 2.3-1.8 4-4 4m-4 3v5m-4 0h8"
     />
   </symbol>
-  <symbol id="icon-profile" viewBox="0 0 24 24">
+  <symbol id="client-icon-profile" viewBox="0 0 24 24">
     <circle cx="12" cy="8" r="4" />
     <path d="M4 21a8 8 0 0 1 16 0" />
   </symbol>
 </svg>
 
-<header class="site-header">
-  <div class="shell header-inner">
-    <span class="brand">
+<header class="client-header">
+  <div class="header-inner">
+    <a class="brand" aria-label="FocusStrike, Inicio">
       <span class="brand-mark" aria-hidden="true">
-        <svg><use href="#icon-target" /></svg>
+        <svg><use href="#client-icon-target" /></svg>
       </span>
       FocusStrike
-    </span>
+    </a>
     <nav class="main-nav" aria-label="Principal">
       <a data-section="home"
-        ><svg aria-hidden="true"><use href="#icon-home" /></svg> Inicio</a
+        ><svg aria-hidden="true"><use href="#client-icon-home" /></svg>
+        Inicio</a
       >
       <a data-section="agenda"
-        ><svg aria-hidden="true"><use href="#icon-calendar" /></svg> Agenda</a
+        ><svg aria-hidden="true"><use href="#client-icon-calendar" /></svg>
+        Agenda</a
       >
       <a data-section="metas"
-        ><svg aria-hidden="true"><use href="#icon-target" /></svg> Metas</a
+        ><svg aria-hidden="true"><use href="#client-icon-target" /></svg>
+        Metas</a
       >
       <a data-section="ranking"
-        ><svg aria-hidden="true"><use href="#icon-ranking" /></svg> Ranking</a
+        ><svg aria-hidden="true"><use href="#client-icon-ranking" /></svg>
+        Ranking</a
       >
       <a data-section="profile"
-        ><svg aria-hidden="true"><use href="#icon-profile" /></svg> Perfil</a
+        ><svg aria-hidden="true"><use href="#client-icon-profile" /></svg>
+        Perfil</a
       >
     </nav>
     <a class="account" data-preferences aria-label="Preferencias de cuenta">
-      <span class="account-name"></span>
       <span class="avatar" aria-hidden="true">
-        <svg><use href="#icon-profile" /></svg>
+        <svg><use href="#client-icon-profile" /></svg>
       </span>
     </a>
   </div>

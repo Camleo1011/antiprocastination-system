@@ -7,7 +7,7 @@ import {
 } from '../metas/goal-store.js'
 
 import { enableOfflineContingency } from '../shared/offline-navigation.js'
-import { isDemo, mountDemoLinks } from '../shared/demo-mode.js'
+import { mountClientHeader } from '../shared/client-header.js'
 
 enableOfflineContingency('../')
 
@@ -54,20 +54,7 @@ const empty = document.querySelector('#agenda-empty')
 const current = document.querySelector('.current')
 const params = new URLSearchParams(location.search)
 const preview = params.get('preview') === '1'
-const nav = document.querySelector('.main-nav')
-
-if (isDemo()) {
-  const agendaLink = nav.querySelector('a[href="../agenda/"]')
-  if (agendaLink) agendaLink.href = '../agenda/?demo=1'
-  mountDemoLinks(nav, '../')
-}
-
-if (preview) {
-  const rankingLink = nav.querySelector('a[href="../ranking/"]')
-  if (rankingLink) rankingLink.href = '../ranking/?preview=1'
-  const profileLink = nav.querySelector('a[href="../profile/"]')
-  if (profileLink) profileLink.href = '../profile/?preview=1'
-}
+mountClientHeader({ root: '../', current: 'home', preview })
 
 function todayTasks(day) {
   return listGoals()
@@ -144,8 +131,6 @@ function renderHome() {
 
   if (preview) {
     document.querySelector('#home-content h1').textContent = 'Hola, Ana'
-    document.querySelector('.account-name').textContent = 'Ana Gómez'
-    document.querySelector('.avatar').textContent = 'A'
     document.querySelector('#score').textContent = number.format(1150)
     document.querySelector('#streak').textContent = '5'
     document.querySelector('#rank').textContent = '13'

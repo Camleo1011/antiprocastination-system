@@ -1,15 +1,11 @@
 :root {
   --clock-track: #e3e8ef;
-  --nav-selected-bg: #eef0ff;
-  --nav-selected-text: #3730a3;
   --badge-neutral: #ebeef3;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
     --clock-track: var(--border);
-    --nav-selected-bg: #23264a;
-    --nav-selected-text: #c7cdfe;
     --badge-neutral: var(--surface);
   }
 }
@@ -27,59 +23,6 @@
   transform: none;
 }
 
-.pomodoro-header {
-  background: var(--surface);
-  border-bottom: 1px solid var(--border);
-}
-
-.header-inner,
-.pomodoro-main {
-  width: min(100% - 80px, 1200px);
-  margin-inline: auto;
-}
-
-.header-inner,
-.brand,
-.client-nav,
-.client-nav > *,
-.brand-mark,
-.account-mark {
-  display: flex;
-  align-items: center;
-}
-
-.header-inner {
-  min-height: 64px;
-  column-gap: clamp(16px, 4vw, 52px);
-}
-
-.brand {
-  gap: 10px;
-  min-height: 44px;
-  color: var(--text);
-  font-size: 1.125rem;
-  font-weight: 700;
-  text-decoration: none;
-}
-
-.brand-mark,
-.account-mark {
-  flex: none;
-  justify-content: center;
-  width: 32px;
-  height: 32px;
-  border-radius: 8px;
-  background: var(--accent);
-  color: var(--on-accent);
-}
-
-.account-mark {
-  margin-inline-start: auto;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-}
-
 .icon {
   width: 20px;
   height: 20px;
@@ -91,32 +34,9 @@
   stroke-linejoin: round;
 }
 
-.client-nav {
-  gap: 4px;
-}
-
-.client-nav > * {
-  gap: 8px;
-  justify-content: center;
-  min-height: 44px;
-  padding-inline: 12px;
-  border-radius: 8px;
-  color: var(--muted);
-  font-weight: 600;
-  text-decoration: none;
-}
-
-.client-nav a:hover {
-  text-decoration: underline;
-}
-
-.client-nav .nav-active {
-  color: var(--nav-selected-text);
-  background: var(--nav-selected-bg);
-  font-weight: 700;
-}
-
 .pomodoro-main {
+  width: min(100% - 80px, 1200px);
+  margin-inline: auto;
   padding-block: 28px 24px;
 }
 
@@ -368,52 +288,8 @@ dialog::backdrop {
 }
 
 @media (max-width: 900px) {
-  .header-inner,
   .pomodoro-main {
     width: calc(100% - 32px);
-  }
-
-  .header-inner {
-    min-height: 56px;
-  }
-
-  .client-nav {
-    position: fixed;
-    z-index: 1;
-    inset: auto 0 0;
-    display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 0;
-    padding-bottom: env(safe-area-inset-bottom);
-    border-top: 1px solid var(--border);
-    background: var(--surface);
-  }
-
-  .client-nav > * {
-    flex-direction: column;
-    gap: 3px;
-    min-height: 64px;
-    padding-inline: 0;
-    border-radius: 0;
-    font-size: clamp(0.6875rem, 3.75vw, 0.875rem);
-  }
-
-  .client-nav .icon {
-    width: 24px;
-    height: 24px;
-  }
-
-  .client-nav .nav-active {
-    min-height: 56px;
-    margin: 4px 6px;
-    border-radius: 8px;
-  }
-
-  .client-nav a:focus-visible {
-    outline-offset: -3px;
-  }
-
-  .pomodoro-main {
     padding-block: 20px calc(88px + env(safe-area-inset-bottom));
   }
 

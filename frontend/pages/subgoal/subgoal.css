@@ -56,105 +56,6 @@
   top: 8px;
 }
 
-.app-header {
-  border-bottom: 1px solid var(--border);
-  background: var(--surface);
-}
-
-.app-header-inner {
-  display: flex;
-  align-items: center;
-  gap: 32px;
-  width: min(100% - 80px, 1200px);
-  min-height: 64px;
-  margin-inline: auto;
-}
-
-.brand,
-.brand-mark,
-.app-nav,
-.app-nav a,
-.app-nav .nav-disabled,
-.account {
-  display: flex;
-  align-items: center;
-}
-
-.brand {
-  gap: 10px;
-  color: var(--text);
-  font-size: 1.125rem;
-  font-weight: 700;
-  text-decoration: none;
-  white-space: nowrap;
-}
-
-.brand-mark {
-  justify-content: center;
-  width: 32px;
-  height: 32px;
-  border-radius: 8px;
-  background: var(--accent);
-  color: var(--on-accent);
-}
-
-.app-nav {
-  gap: 4px;
-  margin-inline: auto;
-}
-
-.app-nav a,
-.app-nav .nav-disabled {
-  gap: 8px;
-  min-height: 44px;
-  padding: 8px 12px;
-  border-radius: 8px;
-  color: var(--muted);
-  font-size: 0.9375rem;
-  font-weight: 600;
-  text-decoration: none;
-  white-space: nowrap;
-}
-
-.app-nav a:hover {
-  background: var(--page);
-  color: var(--text);
-}
-
-.app-nav a[aria-current='page'] {
-  background: var(--selected);
-  color: var(--selected-text);
-  font-weight: 700;
-}
-
-.app-nav .nav-disabled {
-  opacity: 0.6;
-  cursor: not-allowed;
-}
-
-.app-nav svg {
-  flex: none;
-}
-
-.account {
-  gap: 10px;
-  color: var(--muted);
-  font-size: 0.875rem;
-  font-weight: 600;
-  white-space: nowrap;
-}
-
-.avatar {
-  display: grid;
-  place-items: center;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  background: var(--accent);
-  color: var(--on-accent);
-  font-weight: 700;
-}
-
 .page {
   width: min(100% - 80px, 1200px);
   margin-inline: auto;
@@ -493,50 +394,9 @@
 }
 
 @media (max-width: 900px) {
-  .app-header-inner {
-    flex-wrap: wrap;
-    gap: 8px 16px;
-    width: calc(100% - 32px);
-    padding-block: 8px;
-  }
-
-  .brand {
-    order: 1;
-  }
-
-  .account {
-    order: 2;
-    margin-left: auto;
-  }
-
-  .account-name {
-    display: none;
-  }
-
-  .avatar {
-    width: 32px;
-    height: 32px;
-  }
-
-  .app-nav {
-    order: 3;
-    width: 100%;
-    justify-content: space-between;
-    gap: 0;
-  }
-
-  .app-nav a,
-  .app-nav .nav-disabled {
-    flex-direction: column;
-    justify-content: center;
-    gap: 2px;
-    padding: 4px 6px;
-    font-size: 0.6875rem;
-  }
-
   .page {
     width: calc(100% - 32px);
-    padding-block: 24px 40px;
+    padding-block: 24px calc(88px + env(safe-area-inset-bottom));
   }
 
   .detail-layout {
