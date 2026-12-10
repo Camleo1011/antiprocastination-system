@@ -8,16 +8,12 @@
   --client-nav-current: #262749;
 }
 
-.client-header .header-inner {
-  width: min(100% - 80px, 1200px);
-  min-height: 64px;
-  margin-inline: auto;
-  display: flex;
-  align-items: center;
+.client-header .header-frame {
   gap: clamp(12px, 3vw, 48px);
 }
 
-.client-header a {
+.client-header .brand,
+.client-header .main-nav a {
   display: flex;
   align-items: center;
   min-height: 44px;
@@ -32,8 +28,7 @@
   white-space: nowrap;
 }
 
-.client-header .brand-mark,
-.client-header .avatar {
+.client-header .brand-mark {
   display: grid;
   flex: none;
   place-items: center;
@@ -44,7 +39,9 @@
   color: var(--on-accent);
 }
 
-.client-header svg {
+.client-header .brand svg,
+.client-header .main-nav svg,
+.client-header .header-avatar svg {
   flex: none;
   width: 20px;
   height: 20px;
@@ -80,8 +77,7 @@
   }
 }
 
-.client-header .main-nav a:not([aria-current]):is(:hover, :focus-visible),
-.client-header .account:is(:hover, :focus-visible) {
+.client-header .main-nav a:not([aria-current]):is(:hover, :focus-visible) {
   background: var(--page);
   color: var(--text);
 }
@@ -92,31 +88,26 @@
   font-weight: 700;
 }
 
-.client-header-actions {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin-inline-start: auto;
-}
-
-.client-header .account {
-  flex: none;
-  justify-content: center;
-  width: 44px;
-  border-radius: 50%;
-}
-
-.client-header .avatar {
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  font-weight: 700;
+.client-header .header-avatar {
+  text-decoration: none;
 }
 
 @media (max-width: 900px) {
-  .client-header .header-inner {
-    width: calc(100% - 32px);
-    min-height: 56px;
+  .client-header .header-frame {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: var(--header-control-gap);
+  }
+
+  .client-header .brand {
+    justify-self: start;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .client-header .brand-name {
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   .client-header .main-nav {

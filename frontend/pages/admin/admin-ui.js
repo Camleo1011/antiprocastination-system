@@ -282,8 +282,10 @@ export function mountAdminLayout({ active, base: explicitBase }) {
                 .join('')}
             </select>
           </label>
-          <theme-switch></theme-switch>
-          <span class="admin-avatar" aria-label="Cuenta de administración">A</span>
+          <div class="header-actions">
+            <theme-switch></theme-switch>
+            <span class="header-avatar" role="img" aria-label="Cuenta de administración">A</span>
+          </div>
         </header>
         <main id="admin-main" class="admin-main" tabindex="-1"></main>
       </div>

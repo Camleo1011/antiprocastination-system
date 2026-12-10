@@ -1,13 +1,48 @@
+:root {
+  --header-control-size: 44px;
+  --header-control-gap: 8px;
+  --header-content-width: 1200px;
+  --header-gutter: 40px;
+  --header-height: 64px;
+}
+
+@media (max-width: 900px) {
+  :root {
+    --header-gutter: 16px;
+    --header-height: 56px;
+  }
+}
+
+.header-frame {
+  width: min(100% - 2 * var(--header-gutter), var(--header-content-width));
+  min-height: var(--header-height);
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--header-control-gap);
+  margin-inline-start: auto;
+}
+
 theme-switch {
   display: inline-flex;
   flex: none;
 }
 
-.theme-switch-button {
+.theme-switch-button,
+.header-avatar {
   display: grid;
   place-items: center;
-  width: 44px;
-  height: 44px;
+  flex: none;
+  width: var(--header-control-size);
+  height: var(--header-control-size);
+}
+
+.theme-switch-button {
   padding: 0;
   border: 1px solid var(--field-border);
   border-radius: 8px;
@@ -30,18 +65,18 @@ theme-switch {
   stroke-linejoin: round;
 }
 
-.site-header theme-switch {
-  align-self: center;
-  margin-inline-start: 12px;
+.header-avatar {
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 700;
 }
 
-.offline-screen .app-header-inner theme-switch,
-.admin-topbar theme-switch {
-  margin-inline-start: auto;
+a.header-avatar:is(:hover, :focus-visible) {
+  filter: brightness(0.92);
 }
 
-@media (max-width: 900px) {
-  .app-header-inner theme-switch {
-    order: 2;
-  }
+.header-avatar svg {
+  width: 20px;
+  height: 20px;
 }

@@ -22,12 +22,12 @@
 </svg>
 
 <header class="client-header">
-  <div class="header-inner">
+  <div class="header-frame">
     <a class="brand" aria-label="FocusStrike, Inicio">
       <span class="brand-mark" aria-hidden="true">
         <svg><use href="#client-icon-target" /></svg>
       </span>
-      FocusStrike
+      <span class="brand-name">FocusStrike</span>
     </a>
     <nav class="main-nav" aria-label="Principal">
       <a data-section="home"
@@ -51,12 +51,14 @@
         Perfil</a
       >
     </nav>
-    <div class="client-header-actions">
+    <div class="header-actions">
       <theme-switch></theme-switch>
-      <a class="account" data-preferences aria-label="Preferencias de cuenta">
-        <span class="avatar" aria-hidden="true">
-          <svg><use href="#client-icon-profile" /></svg>
-        </span>
+      <a
+        class="header-avatar"
+        data-preferences
+        aria-label="Preferencias de cuenta"
+      >
+        <svg aria-hidden="true"><use href="#client-icon-profile" /></svg>
       </a>
     </div>
   </div>

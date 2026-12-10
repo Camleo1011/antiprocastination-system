@@ -24,5 +24,5 @@ export function mountClientHeader({ root, current, preview = false }) {
     if (section === current) link.setAttribute('aria-current', 'page')
   }
 
-  if (preview || demo) header.querySelector('.avatar').textContent = 'A'
+  if (preview || demo) header.querySelector('[data-preferences]').textContent = 'A'
 }

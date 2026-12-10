@@ -47,21 +47,15 @@
   background: var(--chrome-background);
 }
 
-.app-header-inner {
-  display: flex;
-  align-items: center;
-  gap: 32px;
-  width: min(100% - 80px, 1200px);
-  min-height: 64px;
-  margin-inline: auto;
+.app-header .header-frame {
+  gap: clamp(12px, 3vw, 32px);
 }
 
 .brand,
 .brand-mark,
 .app-nav,
 .app-nav a,
-.app-nav .nav-disabled,
-.account {
+.app-nav .nav-disabled {
   display: flex;
   align-items: center;
 }
@@ -120,25 +114,6 @@
 
 .app-nav svg {
   flex: none;
-}
-
-.account {
-  gap: 10px;
-  color: var(--muted);
-  font-size: 0.875rem;
-  font-weight: 600;
-  white-space: nowrap;
-}
-
-.avatar {
-  display: grid;
-  place-items: center;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  background: var(--accent);
-  color: var(--on-accent);
-  font-weight: 700;
 }
 
 .page {
@@ -362,33 +337,18 @@
 }
 
 @media (max-width: 900px) {
-  .app-header-inner {
+  .app-header .header-frame {
     flex-wrap: wrap;
-    gap: 8px 16px;
-    width: calc(100% - 32px);
-    padding-block: 8px;
+    gap: 0 8px;
   }
 
-  .brand {
-    order: 1;
-  }
-
-  .account {
-    order: 2;
-    margin-left: auto;
-  }
-
-  .account-name {
-    display: none;
-  }
-
-  .avatar {
-    width: 32px;
-    height: 32px;
+  .app-header .brand,
+  .app-header .header-actions {
+    min-height: var(--header-height);
   }
 
   .app-nav {
-    order: 3;
+    order: 1;
     width: 100%;
     justify-content: space-between;
     gap: 0;

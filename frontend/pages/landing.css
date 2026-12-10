@@ -27,13 +27,7 @@
   border-bottom: 1px solid var(--border);
 }
 .fs-nav {
-  min-height: 76px;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  padding-block: 10px;
+  gap: var(--header-control-gap);
 }
 .fs-brand {
   min-height: 44px;
@@ -54,11 +48,6 @@
   height: 32px;
   border-radius: 8px;
   flex: none;
-}
-.fs-nav-actions {
-  display: flex;
-  align-items: center;
-  gap: 12px;
 }
 .fs-footer a:hover {
   color: var(--accent);
@@ -416,10 +405,6 @@
   .fs-shell {
     width: calc(100% - 40px);
   }
-  .fs-nav {
-    min-height: 70px;
-    gap: 10px;
-  }
   .fs-brand {
     font-size: 17px;
     gap: 7px;
@@ -428,9 +413,9 @@
     width: 28px;
     height: 28px;
   }
-  .fs-nav-actions {
-    gap: 8px;
-    margin-left: auto;
+  .fs-nav .fs-outline {
+    padding: 4px 6px;
+    text-align: center;
   }
   .fs-nav-cta {
     display: none;

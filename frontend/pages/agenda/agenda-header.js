@@ -20,5 +20,4 @@ export function mountAgendaHeader() {
     }
     link.replaceWith(label)
   }
-  container.querySelector('.account').remove()
 }
