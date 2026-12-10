@@ -1,9 +1,22 @@
+import { isDemo, scopedStorageKey } from '../shared/demo-mode.js'
 import { listGoals } from '../metas/goal-store.js'
 import { mountClientHeader } from '../shared/client-header.js'
 
 const minute = 60_000
-const historyPrefix = 'focusstrike:pomodoro:v1:'
+const historyPrefix = scopedStorageKey('focusstrike:pomodoro:v1:')
+const timesKey = scopedStorageKey('focusstrike:pomodoro-times:v1')
 const durations = { focus: 25, break: 5 }
+if (isDemo()) {
+  try {
+    const saved = JSON.parse(localStorage.getItem(timesKey))
+    for (const phase of ['focus', 'break']) {
+      if (Number.isInteger(saved?.[phase]) && saved[phase] > 0)
+        durations[phase] = saved[phase]
+    }
+  } catch {
+    // Use the default durations when the demo settings are unavailable.
+  }
+}
 const timeFormat = new Intl.DateTimeFormat('es', {
   hour: '2-digit',
   minute: '2-digit',
@@ -316,6 +329,13 @@ timesForm.addEventListener('submit', (event) => {
   durations.break = breakInput.valueAsNumber
   timesDialog.close()
   notice.textContent = 'Tiempos actualizados.'
+  if (isDemo()) {
+    try {
+      localStorage.setItem(timesKey, JSON.stringify(durations))
+    } catch {
+      notice.textContent = 'Tiempos actualizados para esta página. No se pudieron guardar.'
+    }
+  }
   renderControls(performance.now())
 })
 

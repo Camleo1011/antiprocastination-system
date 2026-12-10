@@ -1,11 +1,12 @@
+import { isDemo, scopedStorageKey } from '../shared/demo-mode.js'
 import {
   getAiConsent,
   showAiConsent,
 } from '../../components/ai-consent/ai-consent.js'
 import { mountClientHeader } from '../shared/client-header.js'
 
-const preview = new URLSearchParams(location.search).get('preview') === '1'
-const key = 'focusstrike:preferences:v1'
+const demo = isDemo()
+const key = scopedStorageKey('focusstrike:preferences:v1')
 const form = document.querySelector('#preferences-form')
 const timezone = document.querySelector('#timezone')
 const timezoneError = document.querySelector('#timezone-error')
@@ -15,10 +16,11 @@ const savedStatus = document.querySelector('#preferences-status')
 const systemZone = Intl.DateTimeFormat().resolvedOptions().timeZone
 const consentDate = new Intl.DateTimeFormat('es-CO', { dateStyle: 'short' })
 
-mountClientHeader({ root: '../', preview })
-if (preview)
-  document.querySelector('#preferences-preview').textContent =
-    'Vista previa de permisos'
+mountClientHeader({ root: '../' })
+if (demo) {
+  document.querySelector('#push-description').textContent =
+    'La preferencia se guarda en la demo. El navegador no enviará notificaciones.'
+}
 for (const zone of Intl.supportedValuesOf?.('timeZone') ?? [systemZone]) {
   const option = document.createElement('option')
   option.value = zone
@@ -38,7 +40,7 @@ document
   .prepend(`Tu navegador indica ${systemZone}. `)
 
 function permission() {
-  if (preview) return 'denied'
+  if (demo) return 'granted'
   return globalThis.Notification?.permission ?? 'unsupported'
 }
 
@@ -116,10 +118,7 @@ form.addEventListener('submit', (event) => {
       key,
       JSON.stringify({
         zone,
-        push:
-          preview ?
-            Boolean(saved.push)
-          : push.checked && permission() === 'granted',
+        push: push.checked && permission() === 'granted',
       }),
     )
     savedStatus.textContent = 'Preferencias guardadas en este navegador.'

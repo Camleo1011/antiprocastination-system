@@ -1,3 +1,4 @@
+import { scopedStorageKey } from '../../shared/demo-mode.js'
 import { mountClientHeader } from '../../shared/client-header.js'
 import {
   showConflict,
@@ -34,7 +35,7 @@ import { mountManualBreakdown } from './manual-breakdown.js'
 
 mountClientHeader({ root: '../../', current: 'metas' })
 
-const draftKey = 'focusstrike:goal-draft:v1'
+const draftKey = scopedStorageKey('focusstrike:goal-draft:v1')
 const params = new URLSearchParams(location.search)
 const editId = params.get('id')
 const query = (selector) => document.querySelector(selector)

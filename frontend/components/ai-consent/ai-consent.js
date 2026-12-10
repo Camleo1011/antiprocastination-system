@@ -1,7 +1,8 @@
+import { scopedStorageKey } from '../../pages/shared/demo-mode.js'
 import markup from './ai-consent.html?raw'
 import './ai-consent.css'
 
-const key = 'focusstrike:ai-consent:preview:v1'
+const key = scopedStorageKey('focusstrike:ai-consent:preview:v1')
 let acceptedAt = null
 let pending
 

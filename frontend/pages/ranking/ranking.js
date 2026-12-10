@@ -1,36 +1,14 @@
+import { demoRanking } from '../shared/demo-ranking.js'
+import { isDemo } from '../shared/demo-mode.js'
 import { mountClientHeader } from '../shared/client-header.js'
 
-const preview = new URLSearchParams(location.search).get('preview') === '1'
-mountClientHeader({ root: '../', current: 'ranking', preview })
+const preview = isDemo()
+mountClientHeader({ root: '../', current: 'ranking' })
 if (preview) renderPreview()
 
 function renderPreview() {
-  const sample = [
-    ['Camila Ortiz', 3420],
-    ['Daniel Rojas', 2980],
-    ['Elena Mora', 2980],
-    ['Felipe Arias', 2710],
-    ['Gabriela León', 2455],
-    ['Lucía Paz', 2190],
-    ['Lina Silva', 2120],
-    ['Julián Pinto', 1990],
-    ['Carlos Peña', 1720],
-    ['Mariana Franco', 1410],
-    ['Hugo Salas', 1310],
-    ['Ana Gómez', 1240, true],
-    ['Iván Peña', 1205],
-    ['Erika Rivera', 1100],
-    ['Luis Torres', 1090],
-    ['Sara Vera', 980],
-    ['Andrés Gil', 970],
-    ['Laura Ocampo', 810],
-  ]
   const number = new Intl.NumberFormat('es-CO', { minimumGroupingDigits: 1 })
-  let position = 0
-  const records = sample.map(([name, score, own], index) => {
-    if (sample[index - 1]?.[1] !== score) position = index + 1
-    return { name, score, own, position }
-  })
+  const records = demoRanking()
   const target = records.findIndex((item) => item.own)
   const own = records[target]
   const size = 5
@@ -66,7 +44,7 @@ function renderPreview() {
 
   document.querySelector('#own-place').textContent = own.position
   document.querySelector('#own-score').textContent = number.format(own.score)
-  document.querySelector('#ranking-mode').textContent = 'Datos de ejemplo'
+  document.querySelector('#ranking-mode').hidden = false
   document.querySelector('.ranking-layout nav').hidden = false
   jump.disabled = false
   previous.addEventListener('click', () => {

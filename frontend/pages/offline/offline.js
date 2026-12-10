@@ -20,7 +20,7 @@ function renderAgenda() {
   try {
     const today = localToday()
     const tasks = sortedTasks(
-      readTasks({ includeDemo: false }).filter(
+      readTasks().filter(
         (task) => task.fecha_programada === today,
       ),
     )

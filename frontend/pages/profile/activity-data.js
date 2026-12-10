@@ -1,6 +1,5 @@
 import { listGoals } from '../metas/goal-store.js'
 
-export const previewDay = '2026-11-02'
 export const previewAccountCreatedOn = '2025-01-12'
 export const dateLabel = new Intl.DateTimeFormat('es-CO', {
   dateStyle: 'short',
@@ -27,13 +26,12 @@ export function localDay(date = new Date()) {
 }
 
 export function activityRecords(preview) {
-  if (preview) {
-    return new Map(
-      previewRecords.map(([day, starts, evidence]) => [day, { starts, evidence }]),
-    )
-  }
-
-  const records = new Map()
+  const records = new Map(
+    preview ? previewRecords.map(([day, starts, evidence]) => [
+      day,
+      { starts, evidence },
+    ]) : [],
+  )
   function addActivity(dateValue, kind) {
     const date = new Date(dateValue)
     if (!Number.isFinite(date.getTime())) return

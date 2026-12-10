@@ -1,3 +1,5 @@
+import { mountDemoEntry } from '../shared/demo-entry.js'
+
 const form = document.querySelector('.register form')
 const submitButton = form.querySelector("button[type='submit']")
 const notice = document.querySelector('.notice')
@@ -81,3 +83,5 @@ toggle.addEventListener('click', () => {
 
 form.noValidate = true
 submitButton.disabled = false
+
+mountDemoEntry()

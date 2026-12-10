@@ -1,6 +1,5 @@
-import { listGoals, localToday, statuses } from '../metas/goal-store.js'
+import { localToday, statuses } from '../metas/goal-store.js'
 
-import { demoGoals } from './agenda-demo.js'
 import { mountClientHeader } from '../shared/client-header.js'
 import {
   readTasks,
@@ -14,11 +13,9 @@ import { enableOfflineContingency } from '../shared/offline-navigation.js'
 mountClientHeader({
   root: '../',
   current: 'agenda',
-  preview: new URLSearchParams(location.search).get('demo') === '1',
 })
 enableOfflineContingency('../', 'agenda')
 
-const STORE_PREFIX = 'focusstrike:goals:v1:'
 const month = document.querySelector('#month')
 const state = document.querySelector('#state')
 const goal = document.querySelector('#goal')
@@ -26,7 +23,6 @@ const calendar = document.querySelector('#calendar')
 const list = document.querySelector('#list')
 const empty = document.querySelector('#empty')
 const toggle = document.querySelector('#toggle')
-const params = new URLSearchParams(location.search)
 
 const statusClass = {
   pendiente: 'state-pending',
@@ -42,18 +38,6 @@ const dateLabel = new Intl.DateTimeFormat('es-CO', {
 })
 
 let view = matchMedia('(max-width: 900px)').matches ? 'list' : 'calendar'
-
-function seedDemo() {
-  if (listGoals().length) return
-  for (const record of demoGoals()) {
-    localStorage.setItem(
-      `${STORE_PREFIX}${record.meta.id_meta}`,
-      JSON.stringify(record),
-    )
-  }
-}
-
-if (params.get('demo') === '1') seedDemo()
 
 function taskDate(task) {
   return new Date(`${task.fecha_programada}T00:00:00Z`)
@@ -114,14 +98,6 @@ function renderEmpty(hasTasks) {
     create.href = '../metas/nueva/'
     create.textContent = 'Crear mi primera meta'
     empty.append(heading, text, create)
-    if (params.get('demo') !== '1') {
-      const demo = document.createElement('a')
-      demo.className = 'btn'
-      demo.href = '?demo=1'
-      demo.textContent = 'Cargar datos de ejemplo'
-      demo.style.marginInlineStart = '8px'
-      empty.append(' ', demo)
-    }
     return
   }
 
