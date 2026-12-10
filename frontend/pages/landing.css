@@ -92,17 +92,19 @@
   background: var(--surface);
 }
 .fs-hero {
-  --hero-glow-strength: 16%;
+  --hero-glow-strength: 25%;
+  --hero-glow-fade: 80%;
   padding: 82px 0 64px;
   text-align: center;
   background: radial-gradient(
     ellipse at 50% 100%,
     color-mix(in srgb, var(--accent) var(--hero-glow-strength), transparent),
-    transparent 66%
+    transparent var(--hero-glow-fade)
   );
 }
 :root[data-theme='dark'] .fs-hero {
   --hero-glow-strength: 9%;
+  --hero-glow-fade: 66%;
 }
 .fs-kicker {
   margin: 0;
