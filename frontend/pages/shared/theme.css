@@ -29,3 +29,19 @@ theme-switch {
   stroke-linecap: round;
   stroke-linejoin: round;
 }
+
+.site-header theme-switch {
+  align-self: center;
+  margin-inline-start: 12px;
+}
+
+.offline-screen .app-header-inner theme-switch,
+.admin-topbar theme-switch {
+  margin-inline-start: auto;
+}
+
+@media (max-width: 900px) {
+  .app-header-inner theme-switch {
+    order: 2;
+  }
+}

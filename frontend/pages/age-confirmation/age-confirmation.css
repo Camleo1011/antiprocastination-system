@@ -205,6 +205,8 @@
   }
 
   .site-header {
+    flex-wrap: wrap;
+    gap: 6px;
     padding: 6px 16px;
     border-bottom: 1px solid var(--border);
   }
