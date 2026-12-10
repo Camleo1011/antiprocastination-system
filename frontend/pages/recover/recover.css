@@ -54,8 +54,8 @@
   margin: 40px auto;
   padding: 32px 31px 31px;
   border: 1px solid var(--border);
-  border-radius: 12px;
-  background: var(--surface);
+  border-radius: var(--card-radius);
+  background: var(--feature-background);
   box-shadow: var(--card-shadow);
 }
 
@@ -129,7 +129,7 @@
 
 @media (max-width: 600px) {
   .recovery-page {
-    background: var(--mobile-page);
+    background: var(--canvas);
   }
 
   .site-header {
@@ -139,12 +139,8 @@
   }
 
   .recovery {
-    width: auto;
-    margin: 20px 16px;
-    padding: 0;
-    border: 0;
-    background: transparent;
-    box-shadow: none;
+    margin-block: 20px;
+    padding: 20px 16px;
   }
 
   .recovery h1 {

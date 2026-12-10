@@ -70,8 +70,8 @@
   margin: 64px auto;
   padding: 31px;
   border: 1px solid var(--border);
-  border-radius: 12px;
-  background: var(--surface);
+  border-radius: var(--card-radius);
+  background: var(--card-background);
   box-shadow: var(--card-shadow);
   text-align: center;
 }
