@@ -2,7 +2,7 @@ import { mountClientHeader } from '../shared/client-header.js'
 
 const params = new URLSearchParams(location.search)
 const admin = params.get('area') === 'admin'
-mountClientHeader({ root: '../', preview: params.get('preview') === '1' })
+mountClientHeader({ root: '../' })
 const destination = document.querySelector('#destination')
 if (admin) {
   destination.href = '../admin/'

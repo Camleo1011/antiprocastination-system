@@ -1,8 +1,7 @@
 import { showRateLimit } from '../../components/rate-limit/rate-limit.js'
-import { startDemo } from '../shared/demo-mode.js'
+import { mountDemoEntry } from '../shared/demo-entry.js'
 
 const form = document.querySelector('.login form')
-const demoButton = document.querySelector('.demo-button')
 const submitButton = form.querySelector("button[type='submit']")
 const notice = document.querySelector('.notice')
 const password = document.querySelector('#password')
@@ -82,7 +81,7 @@ toggle.addEventListener('click', () => {
 form.noValidate = true
 submitButton.disabled = false
 
-demoButton?.addEventListener('click', startDemo)
+mountDemoEntry()
 
 const retry = new URLSearchParams(location.search).get('retry-after')
 const seconds = Number(retry)

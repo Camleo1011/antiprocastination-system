@@ -17,9 +17,7 @@
     <div id="client-header"></div>
     <main id="main" class="shell client-page" tabindex="-1">
       <h1>Perfil</h1>
-      <p class="client-muted" id="profile-mode">
-        <a href="?preview=1">Ver datos de ejemplo</a>
-      </p>
+      <p class="client-muted" id="profile-mode" hidden>Datos de ejemplo</p>
       <section class="profile-summary" aria-label="Datos del perfil">
         <dl class="client-card profile-identity">
           <div>
@@ -64,18 +62,12 @@
       </section>
       <section class="client-card" aria-labelledby="activity-title">
         <div class="profile-heading">
-          <h2 id="activity-title">Actividad de los últimos 12 meses</h2>
-          <div class="client-actions" id="profile-links">
-            <a id="activity-link" href="./activity/?view=table"
-              >Ver como tabla</a
-            >
+          <h2 id="activity-title">Actividad anual</h2>
+          <div class="client-actions">
             <a id="achievements-link" href="./achievements/">Ver logros</a>
           </div>
         </div>
         <div id="activity"></div>
-        <p class="client-muted">
-          Un día cuenta al iniciar manualmente una submeta o enviar evidencia.
-        </p>
       </section>
     </main>
   </body>

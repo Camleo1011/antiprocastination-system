@@ -1,8 +1,9 @@
+import { isDemo } from '../../shared/demo-mode.js'
 import { mountClientHeader } from '../../shared/client-header.js'
 import { dateLabel } from '../activity-data.js'
 
-const preview = new URLSearchParams(location.search).get('preview') === '1'
-mountClientHeader({ root: '../../', current: 'profile', preview })
+const preview = isDemo()
+mountClientHeader({ root: '../../', current: 'profile' })
 
 const catalog = [
   ['Primer paso', 'Inicia tu primera submeta.', '2026-10-20'],
@@ -48,7 +49,7 @@ for (const [name, condition, obtainedDate] of catalog) {
 }
 
 if (preview) {
-  document.querySelector('#achievement-mode').textContent = 'Datos de ejemplo'
+  document.querySelector('#achievement-mode').hidden = false
   document.querySelector('#achievement-count').textContent =
     '3 de 7 logros obtenidos'
   document.querySelector('#streak-value').textContent = '5 días'

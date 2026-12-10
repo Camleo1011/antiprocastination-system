@@ -9,7 +9,6 @@
     <link rel="stylesheet" href="../../shared/base.css" />
     <link rel="stylesheet" href="../../home/home.css" />
     <link rel="stylesheet" href="../../shared/client-pages.css" />
-    <link rel="stylesheet" href="./activity.css" />
     <script type="module" src="./activity.js"></script>
   </head>
   <body>
@@ -19,77 +18,11 @@
       <h1>Calendario de actividad</h1>
       <p class="client-muted" id="activity-mode" hidden>Datos de ejemplo</p>
       <section class="client-card">
-        <div
-          class="activity-tabs"
-          role="tablist"
-          aria-label="Vista de actividad"
-        >
-          <button
-            id="calendar-tab"
-            role="tab"
-            aria-controls="calendar-panel"
-            aria-selected="true"
-            type="button"
-          >
-            Calendario
-          </button>
-          <button
-            id="table-tab"
-            role="tab"
-            aria-controls="table-panel"
-            aria-selected="false"
-            tabindex="-1"
-            type="button"
-          >
-            Tabla
-          </button>
-        </div>
-        <p class="client-muted activity-explanation">
+        <div id="activity"></div>
+        <p class="client-muted">
           Un día es activo cuando inicias una submeta manualmente o envías una
           evidencia. El inicio automático y los cierres del sistema no cuentan.
         </p>
-        <div
-          id="calendar-panel"
-          role="tabpanel"
-          aria-labelledby="calendar-tab"
-        ></div>
-        <div
-          id="table-panel"
-          role="tabpanel"
-          aria-labelledby="table-tab"
-          hidden
-        >
-          <div
-            class="client-table-scroll"
-            tabindex="0"
-            role="region"
-            aria-label="Tabla de días activos"
-          >
-            <table class="client-table">
-              <thead>
-                <tr>
-                  <th scope="col">Fecha</th>
-                  <th scope="col">Submetas iniciadas</th>
-                  <th scope="col">Evidencias enviadas</th>
-                  <th scope="col">Nota</th>
-                </tr>
-              </thead>
-              <tbody id="activity-rows"></tbody>
-            </table>
-          </div>
-          <nav
-            class="client-actions activity-pagination"
-            aria-label="Paginación de actividad"
-          >
-            <button class="client-secondary" id="previous" type="button">
-              Anterior
-            </button>
-            <span id="activity-status" role="status"></span>
-            <button class="client-secondary" id="next" type="button">
-              Siguiente
-            </button>
-          </nav>
-        </div>
       </section>
     </main>
   </body>

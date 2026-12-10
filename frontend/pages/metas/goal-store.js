@@ -1,5 +1,20 @@
 // Persistencia local compartida con Agenda y el detalle de submetas.
-const prefix = 'focusstrike:goals:v1:'
+import { isDemo, scopedStorageKey } from '../shared/demo-mode.js'
+
+const prefix = scopedStorageKey('focusstrike:goals:v1:')
+const legacySampleNames = new Map([
+  [910001, 'Aprender inglés'],
+  [910002, 'Aprender cálculo'],
+  [910003, 'Leer 2 libros'],
+  [910004, 'Caminar a diario'],
+])
+
+function visibleGoal(record) {
+  return record && (isDemo() || (
+    !record.demo &&
+    legacySampleNames.get(record.meta.id_meta) !== record.meta.nombre
+  ))
+}
 
 export const categories = {
   estudio: 'Estudio',
@@ -132,10 +147,12 @@ export function listGoals() {
   return Object.keys(localStorage)
     .filter((key) => key.startsWith(prefix))
     .map((key) => JSON.parse(localStorage.getItem(key)))
+    .filter(visibleGoal)
 }
 
 export function getGoal(id) {
-  return JSON.parse(localStorage.getItem(`${prefix}${id}`))
+  const record = JSON.parse(localStorage.getItem(`${prefix}${id}`))
+  return visibleGoal(record) ? record : null
 }
 
 export function newGoalId() {
@@ -146,7 +163,7 @@ export function newGoalId() {
   return id
 }
 
-function saveRecord(id, record) {
+export function saveGoalRecord(id, record) {
   localStorage.setItem(`${prefix}${id}`, JSON.stringify(record))
   return record
 }
@@ -301,7 +318,7 @@ export function createGoal(
   plan.meta.id_meta = id
   plan.meta.fecha_creacion = new Date().toISOString()
   if (recommendation) plan.recomendaciones = [recommendation]
-  return saveRecord(id, plan)
+  return saveGoalRecord(id, plan)
 }
 
 export function updateGoal(
@@ -377,7 +394,7 @@ export function updateGoal(
   if (recommendation) {
     next.recomendaciones = [...(record.recomendaciones ?? []), recommendation]
   }
-  return saveRecord(id, next)
+  return saveGoalRecord(id, next)
 }
 
 export function deleteGoal(id, { confirmar } = {}) {

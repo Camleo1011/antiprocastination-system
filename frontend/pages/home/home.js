@@ -1,5 +1,5 @@
+import { demoRanking } from '../shared/demo-ranking.js'
 import { showServiceError } from '../../components/service-error/service-error.js'
-import { demoGoals, demoPreviewTime } from '../agenda/agenda-demo.js'
 import { clockMinutes, listGoals, statuses } from '../metas/goal-store.js'
 import { mountClientHeader } from '../shared/client-header.js'
 import { isDemo } from '../shared/demo-mode.js'
@@ -13,12 +13,8 @@ const rowTemplate = document.querySelector('#subgoal-row')
 const agenda = document.querySelector('#agenda-items')
 const empty = document.querySelector('#agenda-empty')
 const current = document.querySelector('.current')
-const params = new URLSearchParams(location.search)
-const preview = params.get('preview') === '1'
-mountClientHeader({ root: '../', current: 'home', preview })
-if (preview || isDemo()) {
-  document.querySelector('#view-agenda').href = '../agenda/?demo=1'
-}
+const demo = isDemo()
+mountClientHeader({ root: '../', current: 'home' })
 
 function todayTasks(records, day) {
   return records
@@ -82,36 +78,32 @@ function renderTasks(tasks, minute) {
       inProgress ? 'Ahora' : 'Próxima submeta'
     current.querySelector('#current-subgoal').append(renderRow(featured))
     const query = new URLSearchParams({ id: featured.id_submeta })
-    if (preview) query.set('preview', '1')
     document.querySelector('#open-subgoal').href = `../subgoal/index.html?${query}`
     current.hidden = false
   }
 }
 
 function renderHome() {
-  const now = preview ? demoPreviewTime : new Date()
+  const now = new Date()
   const day = now.toLocaleDateString('sv-SE')
   const dayLabel = date.format(new Date(`${day}T12:00:00`))
   const today = document.querySelector('#today')
   today.dateTime = day
   today.textContent = dayLabel[0].toUpperCase() + dayLabel.slice(1)
 
-  if (preview) {
+  if (demo) {
     document.querySelector('#home-content h1').textContent = 'Hola, Ana'
-    document.querySelector('#score').textContent = number.format(1150)
+    const own = demoRanking().find(({ own }) => own)
+    document.querySelector('#score').textContent = number.format(own.score)
     document.querySelector('#streak').textContent = '5'
-    document.querySelector('#rank').textContent = '13'
+    document.querySelector('#rank').textContent = own.position
     document.querySelector('.preview-label').hidden = false
-
-    const note = current.querySelector('.current-note')
-    note.textContent =
-      'Evidencia desde las 10:38 (80 %). Quedan 12 minutos de tiempo estipulado.'
-    note.hidden = false
+    document.querySelector('#demo-pomodoro').hidden = false
   }
 
   let tasks
   try {
-    tasks = todayTasks(preview ? demoGoals(now) : listGoals(), day)
+    tasks = todayTasks(listGoals(), day)
   } catch {
     empty.textContent =
       'No se pudo cargar la agenda guardada en este navegador.'

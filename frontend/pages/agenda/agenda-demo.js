@@ -1,5 +1,3 @@
-export const demoPreviewTime = new Date('2026-11-02T10:48:00')
-
 function localTime(hour, date) {
   const [year, monthNumber, day] = date.split('-').map(Number)
   return new Date(year, monthNumber - 1, day, hour).toISOString()
@@ -7,10 +5,7 @@ function localTime(hour, date) {
 
 export function demoGoals(now = new Date()) {
   const today = now.toLocaleDateString('sv-SE')
-  const dayStart = new Date(`${today}T00:00:00`).getTime()
-  const runningStart = new Date(
-    Math.max(dayStart, now.getTime() - 108 * 60000),
-  ).toISOString()
+  const runningStart = new Date(now.getTime() - 108 * 60_000).toISOString()
 
   const entries = [
     {
@@ -25,7 +20,7 @@ export function demoGoals(now = new Date()) {
       puntaje: 100,
       inicioReal: localTime(7, today),
       finReal: localTime(8, today),
-      evidencia: false,
+      evidencia: true,
     },
     {
       id: 910002,
@@ -72,23 +67,31 @@ export function demoGoals(now = new Date()) {
   ]
 
   return entries.map((entry) => {
+    const dates = [today]
+    if (entry.categoria === 'lectura') {
+      for (const offset of [1, 2]) {
+        const day = new Date(now)
+        day.setDate(day.getDate() + offset)
+        dates.push(day.toLocaleDateString('sv-SE'))
+      }
+    }
     const meta = {
       id_meta: entry.id,
       nombre: entry.nombre,
       categoria: entry.categoria,
       descripcion: null,
-      tiempo_total: entry.horas,
-      tipo: 'un_dia',
-      dias_destinados: 1,
+      tiempo_total: entry.horas * dates.length,
+      tipo: dates.length === 1 ? 'un_dia' : 'multidia',
+      dias_destinados: dates.length,
       fecha_inicio: today,
-      fecha_fin: today,
+      fecha_fin: dates.at(-1),
       horario_inicio: entry.inicio,
       horario_fin: entry.fin,
       modo_inicio: 'manual',
       modo_planificacion: 'fechas_usuario',
-      modo_desglose: null,
+      modo_desglose: dates.length > 1 ? 'manual' : null,
       requiere_evidencia: entry.evidencia,
-      estado: 'pendiente',
+      estado: entry.estado,
       fecha_creacion: now.toISOString(),
     }
     const submeta = {
@@ -102,7 +105,25 @@ export function demoGoals(now = new Date()) {
       hora_fin_real: entry.finReal,
       estado: entry.estado,
       puntaje_obtenido: entry.puntaje,
+      ...(entry.puntaje === 100 ? {
+        evidencias_demo: [{
+          id: 'example-vocabulary',
+          attempt: 1,
+          fileName: 'vocabulario.txt',
+          receivedAt: entry.finReal,
+          window: 'initial',
+          status: 'evaluated',
+          verdict: 'excellent',
+          justification: 'Ejemplo de una actividad de vocabulario completada.',
+        }],
+      } : {}),
     }
-    return { meta, submetas: [submeta], demo: true }
+    const laterReading = dates.slice(1).map((day, index) => ({
+      ...submeta,
+      id_submeta: entry.id + 200 + index,
+      nombre: `Leer capítulo ${index + 3}`,
+      fecha_programada: day,
+    }))
+    return { meta, submetas: [submeta, ...laterReading], demo: true }
   })
 }

@@ -213,13 +213,11 @@ h2 {
 }
 
 .subgoal-schedule,
-.current-note,
 #agenda-empty {
   color: var(--muted);
   font-size: 0.875rem;
 }
 
-.current-note,
 #agenda-empty {
   margin-top: 12px;
 }

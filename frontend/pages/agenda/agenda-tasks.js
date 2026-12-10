@@ -1,14 +1,6 @@
 import { listGoals, statuses } from '../metas/goal-store.js'
 
 const GOAL_COLORS = 6
-// Reconoce las metas de ejemplo guardadas antes de que tuvieran la marca demo.
-const legacyDemoGoals = new Map([
-  [910001, 'Aprender inglés'],
-  [910002, 'Aprender cálculo'],
-  [910003, 'Leer 2 libros'],
-  [910004, 'Caminar a diario'],
-])
-
 const badgeClass = {
   pendiente: 'badge--pending',
   en_curso: 'badge--active',
@@ -24,13 +16,8 @@ function goalColor(meta) {
   return `var(--goal-${(hash % GOAL_COLORS) + 1})`
 }
 
-export function readTasks({ includeDemo = true } = {}) {
+export function readTasks() {
   return listGoals()
-    .filter(
-      ({ meta, demo }) =>
-        includeDemo ||
-        (!demo && legacyDemoGoals.get(meta.id_meta) !== meta.nombre),
-    )
     .flatMap(({ meta, submetas = [] }) =>
       submetas.map((subgoal) => ({
         ...subgoal,

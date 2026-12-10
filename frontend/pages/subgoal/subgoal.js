@@ -7,24 +7,18 @@ import {
   verdictLabels,
 } from '../evidence-flow/evidence-model.js'
 import { consentMessage, evidenceService, serviceMessage, unavailableMessage } from '../evidence-flow/evidence-service.js'
-import { listGoals, localToday, statuses } from '../metas/goal-store.js'
-import { demoGoals, demoPreviewTime } from '../agenda/agenda-demo.js'
+import { listGoals, localToday, saveGoalRecord, statuses } from '../metas/goal-store.js'
+import { isDemo } from '../shared/demo-mode.js'
 import { mountClientHeader } from '../shared/client-header.js'
 
-const STORE_PREFIX = 'focusstrike:goals:v1:'
 const GOAL_COLORS = 6
 const params = new URLSearchParams(location.search)
 const id = params.get('id')
-const preview = params.get('preview') === '1'
-const evidenceView = preview ? null : params.get('evidence')
-mountClientHeader({ root: '../', current: 'agenda', preview })
+const evidenceView = params.get('evidence')
+const demo = isDemo()
+mountClientHeader({ root: '../', current: 'agenda' })
 const container = document.querySelector('#subgoal')
 const pageStatus = document.querySelector('#page-status')
-if (preview) {
-  const back = document.querySelector('#detail-back')
-  back.href = '../home/?preview=1'
-  back.textContent = '‹ Volver a Inicio'
-}
 const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone
 const timeFormat = new Intl.DateTimeFormat('es-CO', {
   hour: '2-digit',
@@ -116,8 +110,7 @@ function scheduledStart(subgoal) {
 }
 
 function findSubgoal() {
-  const goals = preview ? demoGoals(demoPreviewTime) : listGoals()
-  for (const entry of goals) {
+  for (const entry of listGoals()) {
     const subgoal = (entry.submetas ?? []).find(
       (item) => String(item.id_submeta) === String(id),
     )
@@ -127,10 +120,8 @@ function findSubgoal() {
 }
 
 function saveEntry(entry) {
-  localStorage.setItem(
-    `${STORE_PREFIX}${entry.meta.id_meta}`,
-    JSON.stringify({ meta: entry.meta, submetas: entry.submetas }),
-  )
+  const { subgoal, ...record } = entry
+  saveGoalRecord(record.meta.id_meta, record)
 }
 
 function showStatus(message) {
@@ -209,7 +200,7 @@ function buildWindow(meta, subgoal) {
   const end = new Date(start.getTime() + total * 60000)
   const graceEnd = new Date(end.getTime() + total * 6000)
   const evidenceFrom = new Date(start.getTime() + total * 60000 * 0.8)
-  const now = preview ? demoPreviewTime : new Date()
+  const now = new Date()
   let phase
   let remainingMs
   let elapsed
@@ -347,7 +338,7 @@ function render() {
     return
   }
 
-  if (!preview && applyAutomaticStart(entry)) {
+  if (applyAutomaticStart(entry)) {
     render()
     return
   }
@@ -377,6 +368,7 @@ function render() {
       title,
       goal: meta.nombre,
       required: Boolean(meta.requiere_evidencia),
+      demo,
       getWindow,
       clock: hms,
       escape: escapeHtml,
@@ -398,7 +390,7 @@ function render() {
           <span class="badge badge--goal">${escapeHtml(meta.nombre)}</span>
         </div>
         <h1>${escapeHtml(title)}</h1>
-        ${preview ? '<p class="muted">Datos de ejemplo</p>' : ''}
+        ${demo ? '<p class="muted">Demo · Los envíos se evalúan de forma simulada.</p>' : ''}
         <dl class="facts">
           <dt>Programada</dt>
           <dd>${formatDate(subgoal.fecha_programada)} · ${formatClock(subgoal.horario_inicio)}–${formatClock(subgoal.horario_fin)}</dd>
@@ -442,7 +434,7 @@ function render() {
         <p class="muted" id="window-explanation">${escapeHtml(win.explanation)}</p>
       </section>
 
-      <section class="card shipments-card" ${meta.requiere_evidencia && !preview ? '' : 'hidden'}>
+      <section class="card shipments-card" ${meta.requiere_evidencia ? '' : 'hidden'}>
         <h2>Envíos</h2>
         <div class="shipment">
           <div>
@@ -460,7 +452,7 @@ function render() {
         </div>
       </section>
 
-      <section class="card actions-card" ${preview ? 'hidden' : ''}>
+      <section class="card actions-card">
         <h2>Acciones</h2>
         <div class="actions">
           ${
@@ -473,16 +465,13 @@ function render() {
           <p class="reason" id="evidence-reason"></p>
           <a class="btn evidence-detail-action" href="${evidenceUrl(id, 'evaluacion')}" id="evidence-evaluation" hidden>Consultar evaluación</a>
           <a class="btn evidence-detail-action" href="${evidenceUrl(id, 'resultado')}" id="evidence-result" hidden>Ver resultado</a>
-          <button class="btn" type="button" disabled aria-describedby="pomodoro-reason">
-            Abrir Pomodoro
-          </button>
-          <p class="reason" id="pomodoro-reason">Disponible próximamente.</p>
+          ${demo ?
+            '<a class="btn" href="../pomodoro/">Abrir Pomodoro</a>'
+          : '<button class="btn" type="button" disabled aria-describedby="pomodoro-reason">Abrir Pomodoro</button><p class="reason" id="pomodoro-reason">Disponible próximamente.</p>'}
         </div>
         ${reason ? `<p class="reason">${escapeHtml(reason)}</p>` : ''}
       </section>
     </section>`
-
-  if (preview) return
 
   container.querySelector('#start')?.addEventListener('click', () => {
     const current = findSubgoal()

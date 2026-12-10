@@ -1,12 +1,23 @@
+import { demoRanking } from '../shared/demo-ranking.js'
+import { isDemo, scopedStorageKey } from '../shared/demo-mode.js'
 import { mountActivityCalendar } from '../../components/activity-calendar/calendar.js'
 import { mountClientHeader } from '../shared/client-header.js'
-import { activityRecords, localDay, previewDay } from './activity-data.js'
+import {
+  activityRecords,
+  localDay,
+  previewAccountCreatedOn,
+} from './activity-data.js'
 
-const preview = new URLSearchParams(location.search).get('preview') === '1'
-const today = preview ? previewDay : localDay()
+const preview = isDemo()
+const today = localDay()
 const records = activityRecords(preview)
-mountClientHeader({ root: '../', current: 'profile', preview })
-mountActivityCalendar(document.querySelector('#activity'), { records, today })
+mountClientHeader({ root: '../', current: 'profile' })
+mountActivityCalendar(document.querySelector('#activity'), {
+  records,
+  today,
+  accountCreatedOn: preview ? previewAccountCreatedOn : undefined,
+  hasEvidenceData: preview,
+})
 document.querySelector('#active').textContent = records.size
 document.querySelector('#zone').textContent =
   Intl.DateTimeFormat().resolvedOptions().timeZone
@@ -23,20 +34,23 @@ if (first) {
   ).format(first)
 }
 if (preview) {
-  document.querySelector('#achievements-link').href =
-    './achievements/?preview=1'
-  document.querySelector('#activity-link').href =
-    './activity/?view=table&preview=1'
+  const own = demoRanking().find(({ own }) => own)
+  let zone = 'America/Bogota'
+  try {
+    const key = scopedStorageKey('focusstrike:preferences:v1')
+    zone = JSON.parse(localStorage.getItem(key))?.zone ?? zone
+  } catch {
+    // Keep the demo's default if the saved preferences are unavailable.
+  }
   for (const [id, value] of Object.entries({
     name: 'Ana Gómez',
-    zone: 'America/Bogota',
-    first: '09:02',
-    points: '1.240',
-    position: '12',
+    zone,
+    points: new Intl.NumberFormat('es-CO', { minimumGroupingDigits: 1 }).format(own.score),
+    position: own.position,
     current: '5 días',
     best: '5 días',
     perfect: '2 días',
   }))
     document.getElementById(id).textContent = value
-  document.querySelector('#profile-mode').textContent = 'Datos de ejemplo'
+  document.querySelector('#profile-mode').hidden = false
 }
