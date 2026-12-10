@@ -18,15 +18,13 @@
   box-shadow: var(--expiry-shadow);
 }
 
-@media (prefers-color-scheme: dark) {
-  .session-expired {
-    --expiry-surface: #232a33;
-    --expiry-backdrop: rgb(15 17 20 / 60%);
-    --expiry-shadow: none;
-    --expiry-warning: #33260a;
-    --expiry-warning-border: #f5b93a;
-    --expiry-warning-icon: #fcd34d;
-  }
+:root[data-theme='dark'] .session-expired {
+  --expiry-surface: #232a33;
+  --expiry-backdrop: rgb(15 17 20 / 60%);
+  --expiry-shadow: none;
+  --expiry-warning: #33260a;
+  --expiry-warning-border: #f5b93a;
+  --expiry-warning-icon: #fcd34d;
 }
 
 .session-expired::backdrop {

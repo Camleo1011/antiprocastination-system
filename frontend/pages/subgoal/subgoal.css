@@ -16,24 +16,22 @@
   --goal-6: #4d7c0f;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --selected: #23264a;
-    --selected-text: #c7cdfe;
-    --neutral-bg: #232830;
-    --info-bg: #10243d;
-    --info-text: #93c5fd;
-    --pending-bg: #34230b;
-    --pending-text: #ffd28c;
-    --done-bg: #12301f;
-    --done-text: #86d9a4;
-    --goal-1: #a5b4fc;
-    --goal-2: #5eead4;
-    --goal-3: #fdba74;
-    --goal-4: #f0abfc;
-    --goal-5: #93c5fd;
-    --goal-6: #bef264;
-  }
+:root[data-theme='dark'] {
+  --selected: #23264a;
+  --selected-text: #c7cdfe;
+  --neutral-bg: #232830;
+  --info-bg: #10243d;
+  --info-text: #93c5fd;
+  --pending-bg: #34230b;
+  --pending-text: #ffd28c;
+  --done-bg: #12301f;
+  --done-text: #86d9a4;
+  --goal-1: #a5b4fc;
+  --goal-2: #5eead4;
+  --goal-3: #fdba74;
+  --goal-4: #f0abfc;
+  --goal-5: #93c5fd;
+  --goal-6: #bef264;
 }
 
 * {

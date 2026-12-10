@@ -4,10 +4,8 @@
   background: var(--surface);
 }
 
-@media (prefers-color-scheme: dark) {
-  .client-header {
-    --client-nav-current: #262749;
-  }
+:root[data-theme='dark'] .client-header {
+  --client-nav-current: #262749;
 }
 
 .client-header .header-inner {

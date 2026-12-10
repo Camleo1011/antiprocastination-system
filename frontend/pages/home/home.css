@@ -9,16 +9,14 @@
   --exercise-color: #a21caf;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --nav-current: #262749;
-    --pending-bg: var(--surface);
-    --progress-bg: #122840;
-    --progress-text: #93c5fd;
-    --language-color: #fdba74;
-    --reading-color: #5eead4;
-    --exercise-color: #f0abfc;
-  }
+:root[data-theme='dark'] {
+  --nav-current: #262749;
+  --pending-bg: var(--surface);
+  --progress-bg: #122840;
+  --progress-text: #93c5fd;
+  --language-color: #fdba74;
+  --reading-color: #5eead4;
+  --exercise-color: #f0abfc;
 }
 
 .shell {

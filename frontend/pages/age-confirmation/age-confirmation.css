@@ -193,12 +193,10 @@
   background: var(--notice-bg);
 }
 
-@media (prefers-color-scheme: dark) {
-  .age-confirmation-page {
-    --warning-bg: #33260a;
-    --warning-border: #f5b93a;
-    --warning-icon: #fcd34d;
-  }
+:root[data-theme='dark'] .age-confirmation-page {
+  --warning-bg: #33260a;
+  --warning-border: #f5b93a;
+  --warning-icon: #fcd34d;
 }
 
 @media (max-width: 600px) {

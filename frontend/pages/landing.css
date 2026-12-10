@@ -4,29 +4,6 @@
   background: var(--page);
   color: var(--text);
 }
-/* Solo se sobreescriben los tokens de esta página al elegir un tema manual. */
-.fs-home[data-theme='light'] {
-  color-scheme: light;
-  --page: #f5f7fa;
-  --surface: #fff;
-  --text: #1a1d21;
-  --muted: #4b5563;
-  --border: #d7dde8;
-  --field-border: #6b7385;
-  --accent: #4338ca;
-  --on-accent: #fff;
-}
-.fs-home[data-theme='dark'] {
-  color-scheme: dark;
-  --page: #161a20;
-  --surface: #1c2128;
-  --text: #f1f3f7;
-  --muted: #c3cad6;
-  --border: #2a323d;
-  --field-border: #8d97a8;
-  --accent: #a5b4fc;
-  --on-accent: #1e1b4b;
-}
 .fs-home a {
   text-decoration: none;
 }
@@ -99,8 +76,7 @@
 .fs-nav-actions {
   gap: 12px;
 }
-.fs-button,
-.fs-theme {
+.fs-button {
   min-height: 44px;
   display: inline-flex;
   align-items: center;
@@ -119,37 +95,13 @@
 .fs-button:hover {
   filter: brightness(0.94);
 }
-.fs-outline,
-.fs-theme {
+.fs-outline {
   background: transparent;
   border-color: var(--field-border);
   color: var(--text);
 }
-.fs-outline:hover,
-.fs-theme:hover {
+.fs-outline:hover {
   background: var(--surface);
-}
-.fs-theme {
-  width: 44px;
-  padding: 0;
-  cursor: pointer;
-}
-.fs-theme .fs-sun {
-  display: none;
-}
-@media (prefers-color-scheme: dark) {
-  .fs-home:not([data-theme]) .fs-theme .fs-sun {
-    display: block;
-  }
-  .fs-home:not([data-theme]) .fs-theme .fs-moon {
-    display: none;
-  }
-}
-.fs-home[data-theme='dark'] .fs-theme .fs-sun {
-  display: block;
-}
-.fs-home[data-theme='dark'] .fs-theme .fs-moon {
-  display: none;
 }
 .fs-hero {
   padding: 82px 0 64px;

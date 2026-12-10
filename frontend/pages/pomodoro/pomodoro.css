@@ -3,11 +3,9 @@
   --badge-neutral: #ebeef3;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --clock-track: var(--border);
-    --badge-neutral: var(--surface);
-  }
+:root[data-theme='dark'] {
+  --clock-track: var(--border);
+  --badge-neutral: var(--surface);
 }
 
 .skip-link {

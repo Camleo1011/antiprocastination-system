@@ -6,14 +6,12 @@
   --goals-pending-bg: #fff2db;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --goals-selected: #23264a;
-    --goals-running-text: #93c5fd;
-    --goals-running-bg: #10243d;
-    --goals-pending-text: #ffd28c;
-    --goals-pending-bg: #34230b;
-  }
+:root[data-theme='dark'] {
+  --goals-selected: #23264a;
+  --goals-running-text: #93c5fd;
+  --goals-running-bg: #10243d;
+  --goals-pending-text: #ffd28c;
+  --goals-pending-bg: #34230b;
 }
 
 .goals-main {
