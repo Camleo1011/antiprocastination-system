@@ -2,11 +2,14 @@
 
 | Versión | Fecha | Autor | Cambio |
 |---|---|---|---|
+| 0.2 | 2026-12-09 | Equipo FocusStrike | Portada y cabecera de Inicio sincronizadas con el frontend vigente. |
 | 0.1 | 2026-11-11 | Equipo FocusStrike | Línea base |
 
 ## Qué son
 
 Mockups de alta fidelidad de las **54 pantallas** (PAN-001 a PAN-054) de la interfaz de FocusStrike: pantallas del visitante y del cliente, administración, modales y estados de sistema (errores, sesión expirada, sin conexión). Cada pantalla se entrega en escritorio y móvil, en tema claro y oscuro: **54 × 4 = 216 archivos SVG**.
+
+La revisión 0.2 sincroniza los cuatro `landing-page_{desktop,mobile}_{light,dark}.svg` y la cabecera de los cuatro `PAN-006_home_{desktop,mobile}_{light,dark}.svg`. El contenido de Inicio conserva el ejemplo de diseño. Los 212 SVG de las otras 53 PAN siguen como referencia de la línea base, incluidos los encabezados, las rutas y los estados que ilustraban.
 
 Los SVG son editables: el texto es real (`<text>`), cada componente es un grupo `<g>` con `id` y `data-name`, y los íconos son trazos. Cada mockup muestra el estado más representativo de su pantalla; el detalle está en el `<desc>` de cada SVG. Los datos de ejemplo (personas, metas, puntajes) son ficticios.
 
@@ -36,6 +39,49 @@ Ejemplo: `PAN-001_register_desktop_light.svg`.
 |---|---|---|
 | Escritorio | [Escritorio claro](landing-page_desktop_light.svg) | [Escritorio oscuro](landing-page_desktop_dark.svg) |
 | Móvil | [Móvil claro](landing-page_mobile_light.svg) | [Móvil oscuro](landing-page_mobile_dark.svg) |
+
+| Región | Control | Destino y comportamiento |
+|---|---|---|
+| Cabecera | Marca FocusStrike | `/`. |
+| Cabecera | Selector de tema | Luna en claro y sol en oscuro. El icono indica el tema que se aplicará al activar el botón. |
+| Cabecera | Dejar una opinión | Abre el formulario externo de Google Forms en la misma pestaña. El envío y su confirmación se gestionan allí. |
+| Cabecera | Comenzar | `/login/` (PAN-002). Visible por encima de 700 px. |
+| Hero | Comienza ahora | Acción primaria con relleno que lleva a `/login/` en ambos tamaños. |
+| Hero | Explorar funciones | Acción secundaria con contorno que lleva a `#funciones` en ambos tamaños. |
+| Cierre | Crear una cuenta | `/register/` (PAN-001). |
+
+El brillo radial del hero usa el acento al 25 % en claro y al 9 % en oscuro en su punto de máxima intensidad. La cuadrícula de Pomodoro y su destello son decorativos. La celda responde al ratón con puntero fino y se oculta con puntero táctil o movimiento reducido. La portada muestra contenido ilustrativo estático.
+
+Fuentes del frontend. [HTML de portada](../../../frontend/pages/index.html) · [estilos y punto de corte](../../../frontend/pages/landing.css) · [comportamiento de la cuadrícula](../../../frontend/pages/landing.js).
+
+## Cabecera de cliente y tema global
+
+La cabecera compartida usa los mismos cinco enlaces en ambas disposiciones. Se muestran en la cabecera por encima de 900 px y en una barra fija inferior hasta 900 px. La sección actual usa `aria-current="page"` y un tratamiento visual con mayor peso tipográfico y fondo de acento.
+
+| Control | Ruta o acción | Pantalla |
+|---|---|---|
+| Logo FocusStrike e Inicio | `/home/` | PAN-006 |
+| Agenda | `/agenda/` | PAN-007 |
+| Metas | `/metas/` | PAN-008 |
+| Ranking | `/ranking/` | PAN-026 |
+| Perfil | `/profile/` | PAN-023 |
+| Avatar | Acceso directo a `/preferences/`, con nombre accesible «Preferencias de cuenta» | PAN-027 |
+| Selector | Cambia entre claro y oscuro en la propia página | Global |
+
+El recorrido de la demo empieza en «Probar demo» de PAN-002 y abre `/home/?preview=1`. El avatar muestra «A» y la cabecera de cliente se presenta sin «Admin» ni «Salir». La navegación a Agenda añade `?demo=1` en demo. Desde la vista previa de Inicio, Ranking y Perfil reciben `?preview=1`.
+
+El selector está disponible en la portada, las pantallas de cliente, administración y las vistas de sistema que lo integran. Inicio de sesión, registro y las dos vistas de recuperación aplican el tema global y omiten el selector. El módulo usa la preferencia del sistema como valor inicial y conserva el cambio explícito en el navegador con `focusstrike-landing-theme`. Si el almacenamiento está bloqueado, el cambio se aplica durante la visita a esa página.
+
+Referencia visual de la cabecera de Inicio. [Escritorio claro](PAN-006_home_desktop_light.svg) · [escritorio oscuro](PAN-006_home_desktop_dark.svg) · [móvil claro](PAN-006_home_mobile_light.svg) · [móvil oscuro](PAN-006_home_mobile_dark.svg).
+
+Fuentes del frontend. [Plantilla](../../../frontend/pages/shared/client-header.html) · [enlaces y estado actual](../../../frontend/pages/shared/client-header.js) · [estilos](../../../frontend/pages/shared/client-header.css) · [selector global](../../../frontend/pages/shared/theme.js).
+
+### Accesibilidad de la revisión
+
+- Los SVG de portada representan áreas de 44 px de alto para el selector, el enlace de opinión y las acciones principales. Los mockups de Inicio representan áreas de 44 × 44 px para el selector y el avatar. Los rótulos se conservan como texto editable.
+- En los seis SVG de portada, el contraste mínimo de los rótulos de opinión y de los dos botones del hero fue 7,90:1. El contorno de «Explorar funciones» alcanzó como mínimo 3,12:1 sobre el degradado en su posición, en el mockup móvil claro. En Inicio, el texto de la sección actual alcanzó como mínimo 6,98:1 y el contorno del selector, 4,76:1. Las medidas corresponden a los colores de los SVG en reposo.
+- En la portada, el orden del HTML empieza con el enlace de salto, la marca, el selector, la opinión y «Comenzar» cuando está visible. Siguen las acciones del hero. En cliente, tras el enlace de salto en las vistas que lo ofrecen, el DOM recorre el logo, los cinco enlaces, el selector y el avatar. En móvil, los enlaces mantienen su posición en el DOM aunque se dibujen abajo.
+- En Chrome a 320 px se verificaron el reflujo de la portada y de Inicio, el foco visible y sin obstrucciones en la barra de la demo, la activación del selector con la barra espaciadora, la actualización de su nombre accesible y el traslado del foco a `#funciones`. Referencia de requisitos. [RNF-009 y RNF-010](../../01-analysis/SRS.md).
 
 ## Índice de pantallas (54)
 

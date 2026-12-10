@@ -11,7 +11,7 @@ Versión 0.1.
 | Modelado | Completa | `02-design/uml/`, `02-design/database/` y `../database/schema.sql` |
 | Planificación | Parcial: diagramas de arquitectura y de clases publicados; contrato de la API y decisiones de arquitectura pendientes de publicar | `02-design/architecture/`, `02-design/uml/classes/`, `03-planning/` |
 | Diseño UI/UX | Wireframes y mockups de las 54 pantallas. Enlace de Figma pendiente. | [Wireframes](02-design/wireframes/README.md) y [mockups](02-design/mockups/README.md) |
-| Frontend | En curso: estructura inicial (Vite); sin pantallas implementadas | `../frontend/` |
+| Frontend | Demo navegable en Vite con portada pública y pantallas de cliente y administración. La integración de la API sigue pendiente. | `../frontend/` |
 | Backend | Pendiente | `../backend/` |
 
 ## Índice
@@ -61,10 +61,16 @@ La portada pública tiene [dos wireframes](02-design/wireframes/README.md#portad
 
 ### 02-design/ — Mapa de navegación
 
-El mapa general reúne los puntos de entrada, las comprobaciones de sesión, rol y mayoría de edad, y las rutas de las 54 pantallas. La fuente incluye también vistas detalladas de metas, perfil, administración y errores.
+El mapa general documenta la portada pública (`/`), las entradas a la demo y al Inicio del usuario (`/home/`), y los principales destinos de cliente y administración. Las comprobaciones de sesión, rol y mayoría de edad corresponden al flujo previsto por el SRS. La fuente incluye también vistas detalladas de metas, perfil, administración y errores.
 
 - [Mapa general (PNG)](02-design/navigation-map.png)
 - [Fuente editable (PlantUML)](02-design/navigation-map.puml)
+
+### Tema y encabezado
+
+- La portada enlaza al formulario de opiniones desde su encabezado. «Comenzar» abre el acceso y «Explorar funciones» desplaza al contenido de la misma página.
+- En el encabezado de cliente, el logo y el nombre FocusStrike abren Inicio, y el avatar abre Preferencias de cuenta. La demo muestra Inicio, Agenda, Metas, Ranking y Perfil. En escritorio el menú está en el encabezado y en móvil se ubica en la barra inferior.
+- El selector claro/oscuro conserva la elección al navegar y recargar. Inicio de sesión, registro, solicitud de recuperación y restablecimiento aplican el tema sin mostrar el selector.
 
 ### Otras carpetas
 | Carpeta | Contenido |

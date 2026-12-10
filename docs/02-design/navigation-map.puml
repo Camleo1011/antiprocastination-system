@@ -3,14 +3,15 @@
 ' Vista general: puntos de entrada, guardas de sesión/rol/mayoría de edad y destinos por rol.
 ' Los demás diagramas de este archivo (mapa-navegacion-*) detallan cada zona.
 ' Control de versiones: 0.1 | 2026-11-01 | disenador-ui-ux | Versión inicial
-left to right direction
+' Rev. 0.2: portada, entrada a la demo y encabezado de cliente según el frontend integrado.
+top to bottom direction
 skinparam shadowing false
 skinparam defaultFontName "DejaVu Sans"
 skinparam defaultFontSize 13
 skinparam roundCorner 12
 skinparam ArrowFontSize 11
-skinparam nodesep 40
-skinparam ranksep 60
+skinparam nodesep 32
+skinparam ranksep 46
 skinparam rectangle {
   BorderColor #374151
   FontColor #1A1D21
@@ -35,28 +36,32 @@ skinparam rectangle<<ent>> {
   BackgroundColor #FFFFFF
   BorderStyle dashed
 }
-title Mapa de navegación general - FocusStrike (pantallas PAN-001 a PAN-054)
+title Mapa de navegación general - FocusStrike
 
-rectangle "**Entradas**\nURL de la app / PWA instalada\nEnlace de notificación push\nCorreo de recuperación" as ENT <<ent>>
+rectangle "**Entradas con sesión prevista**\nPWA / enlace protegido\nEnlace de notificación push" as ENT <<ent>>
+rectangle "**Correo de recuperación**" as RESET <<ent>>
 rectangle "**¿Sesión válida?**\n(EP-006)" as G1 <<guard>>
 rectangle "**¿Rol?**\ncliente / administrador" as G2 <<guard>>
 rectangle "**¿Declaró 18+?**\nmayoria_edad_pendiente" as G3 <<guard>>
 
 package "Visitante (LAY-PUB)" {
-  rectangle "**PAN-002**\nInicio de sesión" as P002 <<vis>>
+  rectangle "**Portada pública**\n/" as LANDING <<vis>>
+  rectangle "**PAN-002**\nInicio de sesión\n/login/" as P002 <<vis>>
   rectangle "**PAN-001**\nRegistro (con 18+)" as P001 <<vis>>
   rectangle "**PAN-003**\nRecuperar: pedir código" as P003 <<vis>>
   rectangle "**PAN-004**\nRecuperar: restablecer" as P004 <<vis>>
+  rectangle "**Google Forms**\nOpiniones de la portada" as FEEDBACK <<ent>>
 }
 
 package "Cliente (LAY-APP)" {
   rectangle "**PAN-005**\nDeclaración 18+ pendiente" as P005 <<cli>>
-  rectangle "**PAN-006**\nInicio" as P006 <<cli>>
+  rectangle "**PAN-006**\nInicio del usuario\n/home/" as P006 <<cli>>
   rectangle "**PAN-007**\nAgenda" as P007 <<cli>>
   rectangle "**PAN-008**\nMis metas\n(asistente, detalle,\nsubmetas, evidencia)" as P008 <<cli>>
   rectangle "**PAN-026**\nRanking global" as P026 <<cli>>
   rectangle "**PAN-023**\nPerfil\n(actividad, logros,\npreferencias)" as P023 <<cli>>
-  rectangle "**PAN-022**\nPomodoro" as P022 <<cli>>
+  rectangle "**PAN-027**\nPreferencias\n/preferences/" as P027 <<cli>>
+  rectangle "**PAN-022**\nPomodoro\n/pomodoro/" as P022 <<cli>>
 }
 
 package "Administración (LAY-ADM)" {
@@ -76,7 +81,13 @@ package "Errores y sistema (todas las zonas)" {
   rectangle "**PAN-053 / 054**\n5xx / sin conexión" as P053 <<err>>
 }
 
-ENT --> G1
+LANDING --> P002 : Comenzar
+LANDING --> P001 : Crear una cuenta
+LANDING --> FEEDBACK : Dejar una opinión
+RESET --> P004
+P002 --> LANDING : logo FocusStrike
+P002 --> P006 : Probar demo\n(/home/?preview=1)
+ENT ..> G1
 G1 --> P002 : no
 G1 --> G2 : sí
 P002 --> P001 : Crear cuenta
@@ -95,9 +106,8 @@ P006 <--> P007 : barra de\nnavegación
 P006 <--> P008
 P006 <--> P026
 P006 <--> P023
-P023 --> P026 : Ver ranking
-P023 --> P022 : menú de usuario
-P008 --> P007 : tras guardar
+P006 --> P027 : avatar del\nencabezado
+P022 --> P006 : logo FocusStrike
 
 P030 --> P031
 P030 --> P041
@@ -110,6 +120,17 @@ note bottom of G3
   Cliente con declaración pendiente:
   toda ruta de cliente -> PAN-005
   (403 MAYORIA_EDAD_REQUERIDA)
+end note
+note left of G1
+  Guardas y respuestas HTTP:
+  comportamiento previsto por el SRS.
+  La demo usa datos de ejemplo.
+end note
+note bottom of P006
+  El encabezado de cliente permite navegar entre
+  Inicio, Agenda, Metas, Ranking y Perfil.
+  El logo abre Inicio y el avatar abre Preferencias.
+  La barra de la demo muestra las mismas secciones.
 end note
 note right of P030
   La interfaz oculta las acciones y
@@ -192,7 +213,7 @@ rectangle "**¿Promedio > 12 h/día?**" as GH <<guard>>
 rectangle "**¿Hay consentimiento de IA?**" as GC <<guard>>
 
 P008 --> P010 : Nueva meta
-P006 --> P010 : CTA sin submetas
+P006 ..> P010 : acceso previsto
 P010 --> P011
 P011 --> GH
 GH --> P012 : sí
@@ -217,8 +238,8 @@ P011 ..> P028 : sugerir fechas IA
 P012 ..> P028 : ver recomendaciones
 P008 --> P009
 P007 --> P018 : elegir submeta
-P006 --> P018 : próxima submeta
-P009 --> P018 : submeta
+P006 ..> P018 : próxima submeta\n(acceso previsto)
+P009 ..> P018 : acceso previsto
 P009 --> P017 : Editar
 P009 --> P029 : Eliminar
 P029 --> P008 : eliminada
@@ -232,8 +253,13 @@ P020 --> P020 : Reintentar (Error)
 P020 --> P019 : 2.º envío\n(Incoherente / Inválida)
 P020 --> P021 : Excelente / cierre
 P018 --> P021 : finalizada
-P018 --> P022 : Pomodoro
+P018 ..> P022 : acceso previsto
 P021 --> P007 : volver
+note right of P020
+  Flujo de evaluación del SRS.
+  Los envíos y dictámenes reales
+  requieren la API.
+end note
 @enduml
 
 @startuml mapa-navegacion-cliente-perfil
@@ -257,28 +283,22 @@ skinparam rectangle<<mod>> {
 }
 title Cliente: perfil, actividad, logros, ranking y preferencias
 
-rectangle "**Menú de usuario**\n(todas las pantallas)" as MU <<mod>>
+rectangle "**Encabezado compartido**\n(vistas de cliente en línea)" as MU <<mod>>
 rectangle "**PAN-023**\nPerfil" as P023 <<cli>>
 rectangle "**PAN-024**\nCalendario de actividad:\ndetalle y tabla" as P024 <<cli>>
 rectangle "**PAN-025**\nLogros" as P025 <<cli>>
 rectangle "**PAN-026**\nRanking global" as P026 <<cli>>
 rectangle "**PAN-027**\nPreferencias\n(zona horaria, push, IA)" as P027 <<cli>>
 rectangle "**PAN-028**\nConsentimiento de IA" as P028 <<mod>>
-rectangle "**PAN-022**\nPomodoro" as P022 <<cli>>
-rectangle "**PAN-002**\nInicio de sesión\n(cierre de sesión, EP-005)" as P002 <<cli>>
 rectangle "**PAN-006**\nInicio" as P006 <<cli>>
 
-P006 --> P023 : barra de navegación
-P006 --> P026 : barra de navegación
-MU --> P023
-MU --> P027 : Preferencias
-MU --> P022 : Pomodoro
-MU --> P002 : Cerrar sesión
+MU --> P006 : logo e Inicio
+MU --> P023 : Perfil
+MU --> P026 : Ranking
+MU --> P027 : avatar
 P023 --> P024 : Ver como tabla
 P024 --> P023 : volver
 P023 --> P025 : Ver logros
-P023 --> P026 : Ver ranking
-P026 --> P023 : volver
 P027 --> P028 : revisar / aceptar IA
 P006 ..> P025 : aviso de logro nuevo\n(toast / push)
 @enduml
