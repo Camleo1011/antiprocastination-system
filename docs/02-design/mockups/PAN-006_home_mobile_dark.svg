@@ -1,51 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="375" height="1222" viewBox="0 0 375 1222" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" data-pan="PAN-006" data-dispositivo="movil" data-tema="oscuro" aria-labelledby="t d">
 <title id="t">PAN-006 — Inicio (móvil 375 px, tema oscuro)</title>
-<desc id="d">Mockup de alta fidelidad de Inicio. Ruta /inicio; rol cliente; CU CU-024, CU-026, CU-009; EP EP-019, EP-010, EP-032. Estado mostrado: agenda del día con una submeta En curso, una Finalizada con puntos y dos Pendientes; indicadores de puntaje, racha y posición. Colores, tipografía (Inter), espaciado y radios del sistema de diseño (tema oscuro); texto editable. Estado de submeta en texto con ícono (BR-031); franja de color de la meta solo decorativa. Regiones ARIA: banner, navigation, main. Orden de foco con Tab (coincide con el orden visual y del DOM): Enlace de salto «Saltar al contenido principal» (visible solo al recibir el foco). 1 Menú de cuenta; 2 Navegación: Inicio; 3 Navegación: Agenda; 4 Navegación: Metas; 5 Navegación: Ranking; 6 Navegación: Perfil; 7 Fila: Estudiar capítulo 3; 8 Botón: Abrir submeta; 9 Fila: Repasar vocabulario; 10 Fila: Estudiar capítulo 3; 11 Fila: Leer capítulo 2; 12 Fila: Caminar 1 h; 13 Botón: Ver agenda; 14 Botón: Crear meta.</desc>
+<desc id="d">Mockup de alta fidelidad de Inicio. Ruta /home/; rol cliente; CU CU-024, CU-026, CU-009; EP EP-019, EP-010, EP-032. Estado mostrado: agenda del día con una submeta En curso, una Finalizada con puntos y dos Pendientes; indicadores de puntaje, racha y posición. Colores, tipografía (Inter), espaciado y radios del sistema de diseño (tema oscuro); texto editable. Estado de submeta en texto con ícono (BR-031); franja de color de la meta solo decorativa. Regiones ARIA: banner, navigation, main. Orden de foco de la cabecera tras el enlace de salto: 1 FocusStrike, Inicio; 2 Inicio; 3 Agenda; 4 Metas; 5 Ranking; 6 Perfil; 7 Cambiar a tema claro; 8 Preferencias de cuenta. Inicio es la página actual y el avatar A representa la demo. En móvil, los cinco enlaces conservan ese orden en el DOM y se muestran en la barra fija inferior. El contenido conserva el ejemplo de diseño.</desc>
 <defs><pattern id="rayas-gracia" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#2A323D"/><rect width="3" height="6" fill="#F5B93A"/></pattern></defs>
 <rect id="fondo-pagina" width="375" height="1222" fill="#161A20"/>
 <g id="barra-superior" data-name="Barra superior" role="banner">
 <rect x="0" y="0" width="375" height="56" fill="#1C2128"/>
 <line x1="0" y1="56" x2="375" y2="56" stroke="#2A323D" stroke-width="1"/>
-<g id="logo-19" data-name="Logotipo FocusStrike" data-exempt="logo">
+<g id="logo-19" data-name="FocusStrike, Inicio" data-exempt="logo" data-interactive="link" data-destino="/home/" data-orden-foco="1">
+<rect x="16" y="6" width="142" height="44" fill="none" data-hit="1"/>
 <rect x="16" y="12" width="32" height="32" rx="8" fill="#A5B4FC"/>
 <g transform="translate(22.4 18.4) scale(0.8)" fill="none" stroke="#1E1B4B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 100 18 9 9 0 000-18z"/><path d="M12 8a4 4 0 100 8 4 4 0 000-8z"/><path d="M12 12v.1"/></g>
 <text x="58" y="34.3" font-size="18" fill="#F1F3F7" font-weight="700">FocusStrike</text>
 </g>
-<g id="avatar-20" data-name="Menú de cuenta" data-interactive="button" data-orden-foco="1">
-<rect x="319" y="6" width="44" height="44" fill="none" data-hit="1"/>
-<circle cx="341" cy="28" r="18" fill="#A5B4FC"/>
-<text x="341" y="33.6" font-size="16" fill="#1E1B4B" font-weight="700" text-anchor="middle">A</text>
-</g>
-</g>
-<g id="navegacion-inferior" data-name="Navegación inferior" role="navigation">
+<g id="navegacion-inferior" data-name="Navegación inferior" role="navigation" aria-label="Principal">
 <rect x="0" y="1158" width="375" height="64" fill="#1C2128"/>
 <line x1="0" y1="1158" x2="375" y2="1158" stroke="#2A323D" stroke-width="1"/>
-<g id="nav-21" data-name="Navegación: Inicio" data-interactive="link" data-orden-foco="2" aria-current="page">
+<g id="nav-21" data-name="Navegación: Inicio" data-interactive="link" data-destino="/home/" data-orden-foco="2" aria-current="page">
 <rect x="0" y="1158" width="75" height="64" fill="none" data-hit="1"/>
-<rect x="6" y="1162" width="63" height="56" rx="8" fill="#23264A"/>
-<g transform="translate(25.5 1166) scale(1)" fill="none" stroke="#C7CDFE" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/></g>
-<text x="37.5" y="1208" font-size="14" fill="#C7CDFE" font-weight="700" text-anchor="middle">Inicio</text>
+<rect x="6" y="1162" width="63" height="56" rx="8" fill="#262749"/>
+<g transform="translate(25.5 1166) scale(1)" fill="none" stroke="#A5B4FC" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/></g>
+<text x="37.5" y="1208" font-size="14" fill="#A5B4FC" font-weight="700" text-anchor="middle">Inicio</text>
 </g>
-<g id="nav-22" data-name="Navegación: Agenda" data-interactive="link" data-orden-foco="3">
+<g id="nav-22" data-name="Navegación: Agenda" data-interactive="link" data-destino="/agenda/" data-orden-foco="3">
 <rect x="75" y="1158" width="75" height="64" fill="none" data-hit="1"/>
 <g transform="translate(100.5 1166) scale(1)" fill="none" stroke="#C3CAD6" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v14H4z"/><path d="M4 10h16M8 3v4M16 3v4"/></g>
 <text x="112.5" y="1208" font-size="14" fill="#C3CAD6" font-weight="600" text-anchor="middle">Agenda</text>
 </g>
-<g id="nav-23" data-name="Navegación: Metas" data-interactive="link" data-orden-foco="4">
+<g id="nav-23" data-name="Navegación: Metas" data-interactive="link" data-destino="/metas/" data-orden-foco="4">
 <rect x="150" y="1158" width="75" height="64" fill="none" data-hit="1"/>
 <g transform="translate(175.5 1166) scale(1)" fill="none" stroke="#C3CAD6" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 100 18 9 9 0 000-18z"/><path d="M12 8a4 4 0 100 8 4 4 0 000-8z"/><path d="M12 12v.1"/></g>
 <text x="187.5" y="1208" font-size="14" fill="#C3CAD6" font-weight="600" text-anchor="middle">Metas</text>
 </g>
-<g id="nav-24" data-name="Navegación: Ranking" data-interactive="link" data-orden-foco="5">
+<g id="nav-24" data-name="Navegación: Ranking" data-interactive="link" data-destino="/ranking/" data-orden-foco="5">
 <rect x="225" y="1158" width="75" height="64" fill="none" data-hit="1"/>
 <g transform="translate(250.5 1166) scale(1)" fill="none" stroke="#C3CAD6" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v6a4 4 0 01-8 0z"/><path d="M8 6H4v2a3 3 0 003 3M16 6h4v2a3 3 0 01-3 3"/><path d="M12 14v4M8 20h8"/></g>
 <text x="262.5" y="1208" font-size="14" fill="#C3CAD6" font-weight="600" text-anchor="middle">Ranking</text>
 </g>
-<g id="nav-25" data-name="Navegación: Perfil" data-interactive="link" data-orden-foco="6">
+<g id="nav-25" data-name="Navegación: Perfil" data-interactive="link" data-destino="/profile/" data-orden-foco="6">
 <rect x="300" y="1158" width="75" height="64" fill="none" data-hit="1"/>
 <g transform="translate(325.5 1166) scale(1)" fill="none" stroke="#C3CAD6" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a4 4 0 100 8 4 4 0 000-8z"/><path d="M4.5 20a7.5 7.5 0 0115 0"/></g>
 <text x="337.5" y="1208" font-size="14" fill="#C3CAD6" font-weight="600" text-anchor="middle">Perfil</text>
+</g>
+</g>
+<g id="selector-tema" data-name="Cambiar a tema claro" data-interactive="button" data-orden-foco="7">
+<rect x="263" y="6" width="44" height="44" rx="8" fill="none" data-hit="1"/>
+<rect x="263.5" y="6.5" width="43" height="43" rx="8" fill="none" stroke="#8D97A8"/>
+<svg x="276" y="19" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#F1F3F7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg>
+</g>
+<g id="avatar-20" data-name="Preferencias de cuenta" data-interactive="link" data-destino="/preferences/" data-orden-foco="8">
+<rect x="315" y="6" width="44" height="44" fill="none" data-hit="1"/>
+<circle cx="337" cy="28" r="18" fill="#A5B4FC"/>
+<text x="337" y="33.6" font-size="16" fill="#1E1B4B" font-weight="700" text-anchor="middle">A</text>
 </g>
 </g>
 <g id="contenido-principal" data-name="Contenido principal (main)" role="main">
@@ -54,7 +60,7 @@
 <g id="tarjeta-1" data-name="Tarjeta">
 <rect x="16.5" y="151.5" width="342" height="276" rx="12" fill="#1C2128" stroke="#2A323D" stroke-width="1"/>
 <text x="32" y="184.3" font-size="18" fill="#F1F3F7" font-weight="600">Ahora</text>
-<g id="fila-2" data-name="Fila: Estudiar capítulo 3" data-interactive="link" data-orden-foco="7">
+<g id="fila-2" data-name="Fila: Estudiar capítulo 3" data-interactive="link" data-orden-foco="9">
 <rect x="32" y="201" width="311" height="101" fill="none" data-hit="1"/>
 <rect x="32" y="211" width="4" height="81" rx="2" fill="#A5B4FC"/>
 <text x="46" y="228.6" font-size="16" fill="#F1F3F7" font-weight="600">Estudiar capítulo 3</text>
@@ -67,7 +73,7 @@
 </g>
 <text x="32" y="329.4" font-size="14" fill="#C3CAD6">Evidencia desde las 10:38 (80 %). Quedan 12</text>
 <text x="32" y="350.4" font-size="14" fill="#C3CAD6">minutos de tiempo estipulado.</text>
-<g id="boton-4" data-name="Botón: Abrir submeta" data-interactive="button" data-orden-foco="8">
+<g id="boton-4" data-name="Botón: Abrir submeta" data-interactive="button" data-orden-foco="10">
 <rect x="32" y="368" width="311" height="44" fill="none" data-hit="1"/>
 <rect x="32" y="368" width="311" height="44" rx="8" fill="#A5B4FC"/>
 <text x="187.5" y="395.6" font-size="16" fill="#1E1B4B" font-weight="600" text-anchor="middle">Abrir submeta</text>
@@ -94,7 +100,7 @@
 <g id="tarjeta-8" data-name="Tarjeta">
 <rect x="16.5" y="556.5" width="342" height="577" rx="12" fill="#1C2128" stroke="#2A323D" stroke-width="1"/>
 <text x="32" y="589.3" font-size="18" fill="#F1F3F7" font-weight="600">Agenda de hoy</text>
-<g id="fila-9" data-name="Fila: Repasar vocabulario" data-interactive="link" data-orden-foco="9">
+<g id="fila-9" data-name="Fila: Repasar vocabulario" data-interactive="link" data-orden-foco="11">
 <rect x="32" y="606" width="311" height="101" fill="none" data-hit="1"/>
 <rect x="32" y="616" width="4" height="81" rx="2" fill="#FDBA74"/>
 <text x="46" y="633.6" font-size="16" fill="#F1F3F7" font-weight="600">Repasar vocabulario</text>
@@ -106,7 +112,7 @@
 </g>
 </g>
 <line x1="32" y1="707" x2="343" y2="707" stroke="#2A323D" stroke-width="1"/>
-<g id="fila-11" data-name="Fila: Estudiar capítulo 3" data-interactive="link" data-orden-foco="10">
+<g id="fila-11" data-name="Fila: Estudiar capítulo 3" data-interactive="link" data-orden-foco="12">
 <rect x="32" y="707" width="311" height="101" fill="none" data-hit="1"/>
 <rect x="32" y="717" width="4" height="81" rx="2" fill="#A5B4FC"/>
 <text x="46" y="734.6" font-size="16" fill="#F1F3F7" font-weight="600">Estudiar capítulo 3</text>
@@ -118,7 +124,7 @@
 </g>
 </g>
 <line x1="32" y1="808" x2="343" y2="808" stroke="#2A323D" stroke-width="1"/>
-<g id="fila-13" data-name="Fila: Leer capítulo 2" data-interactive="link" data-orden-foco="11">
+<g id="fila-13" data-name="Fila: Leer capítulo 2" data-interactive="link" data-orden-foco="13">
 <rect x="32" y="808" width="311" height="101" fill="none" data-hit="1"/>
 <rect x="32" y="818" width="4" height="81" rx="2" fill="#5EEAD4"/>
 <text x="46" y="835.6" font-size="16" fill="#F1F3F7" font-weight="600">Leer capítulo 2</text>
@@ -129,7 +135,7 @@
 </g>
 </g>
 <line x1="32" y1="909" x2="343" y2="909" stroke="#2A323D" stroke-width="1"/>
-<g id="fila-15" data-name="Fila: Caminar 1 h" data-interactive="link" data-orden-foco="12">
+<g id="fila-15" data-name="Fila: Caminar 1 h" data-interactive="link" data-orden-foco="14">
 <rect x="32" y="909" width="311" height="101" fill="none" data-hit="1"/>
 <rect x="32" y="919" width="4" height="81" rx="2" fill="#F0ABFC"/>
 <text x="46" y="936.6" font-size="16" fill="#F1F3F7" font-weight="600">Caminar 1 h</text>
@@ -139,12 +145,12 @@
 <text x="56" y="990.9" font-size="14" fill="#C3CAD6" font-weight="600">Pendiente</text>
 </g>
 </g>
-<g id="boton-17" data-name="Botón: Ver agenda" data-interactive="button" data-orden-foco="13">
+<g id="boton-17" data-name="Botón: Ver agenda" data-interactive="button" data-orden-foco="15">
 <rect x="32" y="1022" width="311" height="44" fill="none" data-hit="1"/>
 <rect x="33" y="1023" width="309" height="42" rx="8" fill="#1C2128" stroke="#A5B4FC" stroke-width="2"/>
 <text x="187.5" y="1049.6" font-size="16" fill="#A5B4FC" font-weight="600" text-anchor="middle">Ver agenda</text>
 </g>
-<g id="boton-18" data-name="Botón: Crear meta" data-interactive="button" data-orden-foco="14">
+<g id="boton-18" data-name="Botón: Crear meta" data-interactive="button" data-orden-foco="16">
 <rect x="32" y="1074" width="311" height="44" fill="none" data-hit="1"/>
 <rect x="33" y="1075" width="309" height="42" rx="8" fill="#1C2128" stroke="#A5B4FC" stroke-width="2"/>
 <text x="187.5" y="1101.6" font-size="16" fill="#A5B4FC" font-weight="600" text-anchor="middle">Crear meta</text>

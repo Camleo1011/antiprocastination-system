@@ -2,6 +2,7 @@
 
 | Versión | Fecha | Autor | Cambio |
 |---|---|---|---|
+| 0.2 | 2026-12-09 | Equipo FocusStrike | Portada pública sincronizada con el frontend vigente. |
 | 0.1 (rev.7) | 2026-11-20 | disenador-ui-ux | Rev.7 (V7-002, V7-003): PAN-021 con 50 + 50 = 100 y tope 90; PAN-023/024 con la celda enfocada «27/10/2026, activo, 3 submetas»; se regeneran 11 SVG (PAN-021 ×3, PAN-023 ×4, PAN-024 ×4). |
 | 0.1 (rev.6) | 2026-11-20 | disenador-ui-ux | Datos de ejemplo alineados con los mockups (Ana Gómez: días activos, racha, fechas de logros; Marta Ríos en PAN-044; «Caminar 1 h»); se regeneran 21 wireframes. |
 | 0.1 (rev.3) | 2026-11-02 | disenador-ui-ux | Rev.3 (validación F4a): RF-META-021 en PAN-010/011; PAN-032 por nivel (D-68); PAN-048 con variantes por código; PAN-019 reloj dentro de la tarjeta; ejemplo de PAN-012/014 coherente; se regeneran los wireframes. |
@@ -15,11 +16,11 @@
 - Lote 3 (errores y estados de sistema, PAN-047 a PAN-054): **hecho**.
 - Los mockups de alta fidelidad de las mismas pantallas están en el [catálogo de mockups](../mockups/README.md).
 
-Total: 54 PAN, 176 SVG (54 escritorio, 54 móvil, 54 estados, 14 reflujo 320 px).
+Total: 54 PAN, 176 SVG (54 escritorio, 54 móvil, 54 estados, 14 reflujo 320 px), más 2 SVG de la portada.
 
 ## Origen
 
-Los SVG se generaron con las especificaciones y herramientas del repositorio de diseño original. Esta copia conserva su contenido y adopta los identificadores en inglés del catálogo de mockups.
+Los SVG parten de las especificaciones y herramientas del repositorio de diseño original y usan los identificadores en inglés del catálogo de mockups. Los 176 SVG PAN son referencias de esa fase. Las anotaciones de cabecera, navegación, foco y rutas de esos archivos corresponden al diseño original. La referencia vigente para ese patrón está en la [cabecera de cliente y tema global](../mockups/README.md#cabecera-de-cliente-y-tema-global).
 
 El archivo [index.json](index.json) agrupa las variantes por identificador PAN.
 
@@ -35,7 +36,11 @@ El archivo [index.json](index.json) agrupa las variantes por identificador PAN.
 
 ## Portada pública
 
-Wireframes de la portada `/`. [Escritorio](landing-page_desktop.svg) · [Móvil](landing-page_mobile.svg)
+La revisión 0.2 sincroniza los dos SVG de la portada `/`, en escala de grises. [Escritorio (1440 px)](landing-page_desktop.svg) · [Móvil (390 px)](landing-page_mobile.svg)
+
+En la cabecera se muestran el selector y «Dejar una opinión». Escritorio añade «Comenzar». En el hero, «Comienza ahora» tiene relleno y «Explorar funciones» usa contorno. La simulación Pomodoro mantiene la cuadrícula decorativa.
+
+Los destinos, el comportamiento adaptable y las comprobaciones de accesibilidad están en el [catálogo de mockups](../mockups/README.md#portada-pública).
 
 ## Índice
 
