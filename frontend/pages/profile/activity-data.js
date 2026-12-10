@@ -1,22 +1,25 @@
 import { listGoals } from '../metas/goal-store.js'
 
 export const previewDay = '2026-11-02'
+export const previewAccountCreatedOn = '2025-01-12'
 export const dateLabel = new Intl.DateTimeFormat('es-CO', {
   dateStyle: 'short',
   timeZone: 'UTC',
 })
 
 const previewRecords = [
-  ['2026-11-02', 2, 1, 'Estudiar capítulo 3 y Repasar vocabulario'],
-  ['2026-11-01', 2, 2, 'Derivadas y Repasar vocabulario'],
-  ['2026-10-31', 1, 2, 'Continuidad'],
-  ['2026-10-30', 1, 1, 'Límites'],
-  ['2026-10-29', 0, 1, 'Solo envió evidencia'],
-  ['2026-10-20', 1, 0, 'Primera submeta'],
-  ['2026-10-07', 1, 0, 'Repasar vocabulario'],
-  ['2026-09-28', 1, 0, 'Leer capítulo 2'],
-  ['2026-08-12', 1, 0, 'Estudiar'],
-  ['2026-07-11', 1, 0, 'Caminar'],
+  ['2026-11-02', 2, 1],
+  ['2026-11-01', 2, 2],
+  ['2026-10-31', 1, 2],
+  ['2026-10-30', 1, 1],
+  ['2026-10-29', 0, 1],
+  ['2026-10-20', 1, 0],
+  ['2026-10-07', 1, 0],
+  ['2026-09-28', 1, 0],
+  ['2026-08-12', 1, 0],
+  ['2026-07-11', 1, 0],
+  ['2025-10-08', 1, 1],
+  ['2025-08-15', 1, 0],
 ]
 
 export function localDay(date = new Date()) {
@@ -26,30 +29,25 @@ export function localDay(date = new Date()) {
 export function activityRecords(preview) {
   if (preview) {
     return new Map(
-      previewRecords.map(([day, starts, evidence, note]) => [
-        day,
-        { starts, evidence, note },
-      ]),
+      previewRecords.map(([day, starts, evidence]) => [day, { starts, evidence }]),
     )
   }
 
   const records = new Map()
+  function addActivity(dateValue, kind) {
+    const date = new Date(dateValue)
+    if (!Number.isFinite(date.getTime())) return
+    const day = localDay(date)
+    const record = records.get(day) ?? { starts: 0, evidence: 0 }
+    record[kind] += 1
+    if (!record.first || date < record.first) record.first = date
+    records.set(day, record)
+  }
+
   for (const { meta, submetas = [] } of listGoals()) {
-    if (meta.modo_inicio !== 'manual') continue
     for (const task of submetas) {
-      if (!task.hora_inicio_real) continue
-      const date = new Date(task.hora_inicio_real)
-      if (!Number.isFinite(date.getTime())) continue
-      const day = localDay(date)
-      const record = records.get(day) ?? {
-        starts: 0,
-        evidence: 0,
-        note: '',
-        first: date,
-      }
-      record.starts += 1
-      record.first = date < record.first ? date : record.first
-      records.set(day, record)
+      if (meta.modo_inicio === 'manual' && task.hora_inicio_real)
+        addActivity(task.hora_inicio_real, 'starts')
     }
   }
   return records
