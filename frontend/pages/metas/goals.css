@@ -107,8 +107,8 @@
   margin: 0;
   padding: 16px;
   border: 1px solid var(--border);
-  border-radius: 12px;
-  background: var(--surface);
+  border-radius: var(--card-radius);
+  background: var(--card-background);
   box-shadow: var(--card-shadow);
 }
 
@@ -467,7 +467,6 @@
 
 @media (max-width: 767px) {
   body {
-    background: var(--mobile-page);
     scroll-padding-bottom: calc(80px + env(safe-area-inset-bottom));
   }
 

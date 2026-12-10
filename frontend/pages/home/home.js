@@ -1,50 +1,11 @@
 import { showServiceError } from '../../components/service-error/service-error.js'
-import {
-  clockMinutes,
-  listGoals,
-  localToday,
-  statuses,
-} from '../metas/goal-store.js'
-
-import { enableOfflineContingency } from '../shared/offline-navigation.js'
+import { demoGoals, demoPreviewTime } from '../agenda/agenda-demo.js'
+import { clockMinutes, listGoals, statuses } from '../metas/goal-store.js'
 import { mountClientHeader } from '../shared/client-header.js'
+import { isDemo } from '../shared/demo-mode.js'
+import { enableOfflineContingency } from '../shared/offline-navigation.js'
 
 enableOfflineContingency('../')
-
-const sampleTasks = [
-  {
-    nombre: 'Repasar vocabulario',
-    goalName: 'Aprender inglés',
-    categoria: 'idiomas',
-    horario_inicio: '07:00',
-    horario_fin: '08:00',
-    estado: 'finalizada',
-  },
-  {
-    nombre: 'Estudiar capítulo 3',
-    goalName: 'Aprender cálculo',
-    categoria: 'estudio',
-    horario_inicio: '09:00',
-    horario_fin: '11:00',
-    estado: 'en_curso',
-  },
-  {
-    nombre: 'Leer capítulo 2',
-    goalName: 'Leer 2 libros',
-    categoria: 'lectura',
-    horario_inicio: '14:00',
-    horario_fin: '15:00',
-    estado: 'pendiente',
-  },
-  {
-    nombre: 'Caminar 1 h',
-    goalName: 'Caminar a diario',
-    categoria: 'deporte',
-    horario_inicio: '18:00',
-    horario_fin: '19:00',
-    estado: 'pendiente',
-  },
-]
 
 const number = new Intl.NumberFormat('es-CO')
 const date = new Intl.DateTimeFormat('es-CO', { dateStyle: 'full' })
@@ -55,9 +16,12 @@ const current = document.querySelector('.current')
 const params = new URLSearchParams(location.search)
 const preview = params.get('preview') === '1'
 mountClientHeader({ root: '../', current: 'home', preview })
+if (preview || isDemo()) {
+  document.querySelector('#view-agenda').href = '../agenda/?demo=1'
+}
 
-function todayTasks(day) {
-  return listGoals()
+function todayTasks(records, day) {
+  return records
     .flatMap(({ meta, submetas }) =>
       submetas
         .filter(({ fecha_programada }) => fecha_programada === day)
@@ -117,13 +81,16 @@ function renderTasks(tasks, minute) {
     current.querySelector('h2').textContent =
       inProgress ? 'Ahora' : 'Próxima submeta'
     current.querySelector('#current-subgoal').append(renderRow(featured))
+    const query = new URLSearchParams({ id: featured.id_submeta })
+    if (preview) query.set('preview', '1')
+    document.querySelector('#open-subgoal').href = `../subgoal/index.html?${query}`
     current.hidden = false
   }
 }
 
 function renderHome() {
-  const now = new Date()
-  const day = preview ? '2026-11-02' : localToday()
+  const now = preview ? demoPreviewTime : new Date()
+  const day = now.toLocaleDateString('sv-SE')
   const dayLabel = date.format(new Date(`${day}T12:00:00`))
   const today = document.querySelector('#today')
   today.dateTime = day
@@ -140,13 +107,11 @@ function renderHome() {
     note.textContent =
       'Evidencia desde las 10:38 (80 %). Quedan 12 minutos de tiempo estipulado.'
     note.hidden = false
-    renderTasks(sampleTasks, clockMinutes('10:48'))
-    return
   }
 
   let tasks
   try {
-    tasks = todayTasks(day)
+    tasks = todayTasks(preview ? demoGoals(now) : listGoals(), day)
   } catch {
     empty.textContent =
       'No se pudo cargar la agenda guardada en este navegador.'

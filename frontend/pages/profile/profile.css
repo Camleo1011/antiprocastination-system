@@ -11,6 +11,7 @@
 
 .profile-identity {
   display: grid;
+  background: var(--feature-background);
   gap: 8px;
 }
 

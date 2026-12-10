@@ -4,7 +4,6 @@
   --warning-icon: #8a4b00;
 }
 
-.site-header,
 .brand,
 .brand-mark,
 .sign-out {
@@ -12,10 +11,8 @@
   align-items: center;
 }
 
-.site-header {
-  justify-content: space-between;
-  gap: 12px;
-  padding: 10px 40px;
+.site-header .header-frame {
+  gap: var(--header-control-gap);
 }
 
 .brand {
@@ -72,8 +69,8 @@
   margin: 64px auto;
   padding: 32px 31px 31px;
   border: 1px solid var(--border);
-  border-radius: 12px;
-  background: var(--surface);
+  border-radius: var(--card-radius);
+  background: var(--feature-background);
   box-shadow: var(--card-shadow);
 }
 
@@ -201,23 +198,20 @@
 
 @media (max-width: 600px) {
   .age-confirmation-page {
-    background: var(--mobile-page);
+    background: var(--canvas);
   }
 
   .site-header {
-    flex-wrap: wrap;
-    gap: 6px;
-    padding: 6px 16px;
     border-bottom: 1px solid var(--border);
   }
 
+  .sign-out {
+    font-size: 0.875rem;
+  }
+
   .age-confirmation {
-    width: auto;
-    margin: 28px 16px;
-    padding: 0;
-    border: 0;
-    background: transparent;
-    box-shadow: none;
+    margin-block: 28px;
+    padding: 20px 16px;
   }
 
   .age-confirmation h1 {
