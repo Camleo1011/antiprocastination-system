@@ -1,9 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" data-pan="PAN-004" data-dispositivo="desktop" data-tema="claro" aria-labelledby="t d">
 <title id="t">PAN-004 — Recuperar contraseña: restablecer (escritorio 1280 px, tema claro)</title>
-<desc id="d">Mockup de alta fidelidad de Recuperar contraseña: restablecer. Ruta /recuperar/restablecer; rol visitante; CU CU-003; EP EP-008. Estado mostrado: 422 CONTRASENA_DEBIL: el código sigue vigente y se conserva lo escrito. Colores, tipografía (Inter), espaciado y radios del sistema de diseño (tema claro); texto editable. El código vence en 10 minutos (texto estático, sin cuenta regresiva). Un código inválido, usado o vencido da un único mensaje. Regiones ARIA: banner, main. Orden de foco con Tab (coincide con el orden visual y del DOM): Enlace de salto «Saltar al contenido principal» (visible solo al recibir el foco). 1 Campo: Código de 6 dígitos; 2 Campo: Nueva contraseña; 3 Campo: Confirma la contraseña; 4 Botón: Restablecer contraseña; 5 Botón: Pedir un código nuevo.</desc>
-<defs><pattern id="rayas-gracia" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#E3E8EF"/><rect width="3" height="6" fill="#8A4B00"/></pattern></defs>
-<rect id="fondo-pagina" width="1280" height="800" fill="#F5F7FA"/>
+<desc id="d">Mockup de alta fidelidad de Recuperar contraseña: restablecer. Ruta del frontend /recover/reset/; rol visitante; CU CU-003; EP EP-008. Estado mostrado: 422 CONTRASENA_DEBIL: el código sigue vigente y se conserva lo escrito. Colores, tipografía (Inter), espaciado y radios del sistema de diseño (tema claro); texto editable. El código vence en 10 minutos (texto estático, sin cuenta regresiva). Un código inválido, usado o vencido da un único mensaje. Regiones ARIA: banner, main. Orden de foco con Tab (coincide con el orden visual y del DOM): Enlace de salto «Saltar al contenido principal» (visible solo al recibir el foco). 1 Campo: Código de 6 dígitos; 2 Campo: Nueva contraseña; 3 Campo: Confirma la contraseña; 4 Botón: Restablecer contraseña; 5 Botón: Pedir un código nuevo.</desc>
+<defs><pattern id="rayas-gracia" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#E3E8EF"/><rect width="3" height="6" fill="#8A4B00"/></pattern>
+<pattern id="tema-cuadricula" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0.5 32V0.5H32" fill="none" stroke="#4338CA" stroke-opacity="0.04"/></pattern>
+<radialGradient id="tema-destello" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(640 0) scale(840 440)"><stop offset="0" stop-color="#4338CA" stop-opacity="0.19"/><stop offset="80%" stop-color="#4338CA" stop-opacity="0"/></radialGradient>
+<linearGradient id="tema-desvanecido" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="520"><stop offset="0" stop-color="#F5F7FA" stop-opacity="0"/><stop offset="1" stop-color="#F5F7FA" stop-opacity="1"/></linearGradient>
+<linearGradient id="tema-tarjeta" x1="13%" y1="0%" x2="87%" y2="100%"><stop offset="0" stop-color="#F7F7FD" stop-opacity="1"/><stop offset="72%" stop-color="#FFFFFF" stop-opacity="1"/></linearGradient>
+<radialGradient id="tema-tarjeta-destacada" cx="100%" cy="0%" r="120%"><stop offset="0" stop-color="#E3E2F7" stop-opacity="1"/><stop offset="74%" stop-color="#F7F7FD" stop-opacity="1"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="1"/></radialGradient>
+<linearGradient id="tema-cabecera" x1="0%" y1="0%" x2="100%" y2="25%"><stop offset="0" stop-color="#F7F7FD" stop-opacity="1"/><stop offset="70%" stop-color="#FFFFFF" stop-opacity="1"/></linearGradient>
+<linearGradient id="tema-accion" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0" stop-color="#5248CE" stop-opacity="1"/><stop offset="100%" stop-color="#4338CA" stop-opacity="1"/></linearGradient>
+<filter id="tema-sombra" x="-30%" y="-50%" width="160%" height="220%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<rect id="fondo-pagina" width="1280" height="800" fill="#F5F7FA"/><g id="tratamiento-fondo" data-name="Cuadrícula y destello del tema" aria-hidden="true"><rect width="1280" height="800" fill="url(#tema-cuadricula)"/><rect width="1280" height="800" fill="url(#tema-destello)"/><rect width="1280" height="800" fill="url(#tema-desvanecido)"/></g>
+
 <g id="cabecera" data-name="Cabecera" role="banner">
 <g id="logo-11" data-name="Logotipo FocusStrike" data-exempt="logo">
 <rect x="556" y="56" width="32" height="32" rx="8" fill="#4338CA"/>
@@ -13,7 +23,7 @@
 </g>
 <g id="contenido-principal" data-name="Contenido principal (main)" role="main">
 <g id="tarjeta-1" data-name="Tarjeta">
-<rect x="420" y="129" width="440" height="613" rx="12" fill="#1A1D21" fill-opacity="0.08"/><rect x="420.5" y="128.5" width="439" height="612" rx="12" fill="#FFFFFF" stroke="#D7DDE8" stroke-width="1"/>
+<rect x="420" y="129" width="440" height="613" rx="16" fill="#1E1B4B" fill-opacity=".07" filter="url(#tema-sombra)" transform="translate(0 6)"/><rect x="420.5" y="128.5" width="439" height="612" rx="16" fill="url(#tema-tarjeta-destacada)" stroke="#D7DDE8" stroke-width="1"/>
 <text x="452" y="189.5" font-size="30" fill="#1A1D21" font-weight="700">Restablecer contraseña</text>
 <g id="alerta-2" data-name="Alerta: No se pudo restablecer" role="alert">
 <rect x="452" y="206" width="376" height="90" rx="8" fill="#FDECEA"/>
@@ -54,7 +64,7 @@
 </g>
 <g id="boton-9" data-name="Botón: Restablecer contraseña" data-interactive="button" data-orden-foco="4">
 <rect x="452" y="617" width="227.41" height="44" fill="none" data-hit="1"/>
-<rect x="452" y="617" width="227.41" height="44" rx="8" fill="#4338CA"/>
+<rect x="452" y="617" width="227.41" height="44" rx="8" fill="url(#tema-accion)"/>
 <text x="565.7" y="644.6" font-size="16" fill="#FFFFFF" font-weight="600" text-anchor="middle">Restablecer contraseña</text>
 </g>
 <g id="boton-10" data-name="Botón: Pedir un código nuevo" data-interactive="link" data-orden-foco="5">

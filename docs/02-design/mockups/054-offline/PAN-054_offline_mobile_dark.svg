@@ -1,11 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="375" height="1051" viewBox="0 0 375 1051" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" data-pan="PAN-054" data-dispositivo="movil" data-tema="oscuro" aria-labelledby="t d">
 <title id="t">PAN-054 — Sin conexión (móvil 375 px, tema oscuro)</title>
-<desc id="d">Mockup de alta fidelidad de Sin conexión. Ruta (estado global); rol todos; CU CU-010, CU-012, CU-011; EP —. Estado mostrado: estado global sin conexión: banner, última agenda conocida con el reloj marcado como posiblemente desfasado y lo que no se puede hacer. Colores, tipografía (Inter), espaciado y radios del sistema de diseño (tema oscuro); texto editable. Los relojes se calculan con la última hora del servidor y se marcan «puede estar desfasado». El cliente reintenta al recuperar la conexión. Regiones ARIA: banner, navigation, main. Orden de foco con Tab (coincide con el orden visual y del DOM): Enlace de salto «Saltar al contenido principal» (visible solo al recibir el foco). 1 Menú de cuenta; 2 Navegación: Inicio; 3 Navegación: Agenda; 4 Navegación: Metas; 5 Navegación: Ranking; 6 Navegación: Perfil; 7 Fila: Estudiar capítulo 3; 8 Fila: Leer capítulo 2; 9 Fila: Caminar 1 h; 10 Botón: Reintentar.</desc>
-<defs><pattern id="rayas-gracia" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#2A323D"/><rect width="3" height="6" fill="#F5B93A"/></pattern></defs>
-<rect id="fondo-pagina" width="375" height="1051" fill="#161A20"/>
+<desc id="d">Mockup de alta fidelidad de Sin conexión. Ruta del frontend /offline/; rol todos; CU CU-010, CU-012, CU-011; EP —. Estado mostrado: estado global sin conexión: banner, última agenda conocida con el reloj marcado como posiblemente desfasado y lo que no se puede hacer. Colores, tipografía (Inter), espaciado y radios del sistema de diseño (tema oscuro); texto editable. Los relojes se calculan con la última hora del servidor y se marcan «puede estar desfasado». El cliente reintenta al recuperar la conexión. Regiones ARIA: banner, navigation, main. Orden de foco con Tab (coincide con el orden visual y del DOM): Enlace de salto «Saltar al contenido principal» (visible solo al recibir el foco). 1 Menú de cuenta; 2 Navegación: Inicio; 3 Navegación: Agenda; 4 Navegación: Metas; 5 Navegación: Ranking; 6 Navegación: Perfil; 7 Fila: Estudiar capítulo 3; 8 Fila: Leer capítulo 2; 9 Fila: Caminar 1 h; 10 Botón: Reintentar.</desc>
+<defs><pattern id="rayas-gracia" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#2A323D"/><rect width="3" height="6" fill="#F5B93A"/></pattern>
+<pattern id="tema-cuadricula" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0.5 32V0.5H32" fill="none" stroke="#A5B4FC" stroke-opacity="0.05"/></pattern>
+<radialGradient id="tema-destello" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(187.5 0) scale(337.5 440)"><stop offset="0" stop-color="#A5B4FC" stop-opacity="0.14"/><stop offset="80%" stop-color="#A5B4FC" stop-opacity="0"/></radialGradient>
+<linearGradient id="tema-desvanecido" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="520"><stop offset="0" stop-color="#161A20" stop-opacity="0"/><stop offset="1" stop-color="#161A20" stop-opacity="1"/></linearGradient>
+<linearGradient id="tema-tarjeta" x1="13%" y1="0%" x2="87%" y2="100%"><stop offset="0" stop-color="#232833" stop-opacity="1"/><stop offset="72%" stop-color="#1C2128" stop-opacity="1"/></linearGradient>
+<radialGradient id="tema-tarjeta-destacada" cx="100%" cy="0%" r="120%"><stop offset="0" stop-color="#33394B" stop-opacity="1"/><stop offset="74%" stop-color="#232833" stop-opacity="1"/><stop offset="1" stop-color="#1C2128" stop-opacity="1"/></radialGradient>
+<linearGradient id="tema-cabecera" x1="0%" y1="0%" x2="100%" y2="25%"><stop offset="0" stop-color="#232833" stop-opacity="1"/><stop offset="70%" stop-color="#1C2128" stop-opacity="1"/></linearGradient>
+<linearGradient id="tema-accion" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0" stop-color="#ACBAFC" stop-opacity="1"/><stop offset="100%" stop-color="#A5B4FC" stop-opacity="1"/></linearGradient>
+<filter id="tema-sombra" x="-30%" y="-50%" width="160%" height="220%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<rect id="fondo-pagina" width="375" height="1051" fill="#161A20"/><g id="tratamiento-fondo" data-name="Cuadrícula y destello del tema" aria-hidden="true"><rect width="375" height="1051" fill="url(#tema-cuadricula)"/><rect width="375" height="1051" fill="url(#tema-destello)"/><rect width="375" height="1051" fill="url(#tema-desvanecido)"/></g>
+
 <g id="barra-superior" data-name="Barra superior" role="banner">
-<rect x="0" y="0" width="375" height="56" fill="#1C2128"/>
+<rect x="0" y="0" width="375" height="56" fill="url(#tema-cabecera)"/>
 <line x1="0" y1="56" x2="375" y2="56" stroke="#2A323D" stroke-width="1"/>
 <g id="logo-11" data-name="Logotipo FocusStrike" data-exempt="logo">
 <rect x="16" y="12" width="32" height="32" rx="8" fill="#A5B4FC"/>
@@ -14,12 +24,12 @@
 </g>
 <g id="avatar-12" data-name="Menú de cuenta" data-interactive="button" data-orden-foco="1">
 <rect x="319" y="6" width="44" height="44" fill="none" data-hit="1"/>
-<circle cx="341" cy="28" r="18" fill="#A5B4FC"/>
+<circle cx="341" cy="28" r="22" fill="#A5B4FC"/>
 <text x="341" y="33.6" font-size="16" fill="#1E1B4B" font-weight="700" text-anchor="middle">A</text>
 </g>
 </g>
 <g id="navegacion-inferior" data-name="Navegación inferior" role="navigation">
-<rect x="0" y="987" width="375" height="64" fill="#1C2128"/>
+<rect x="0" y="987" width="375" height="64" fill="url(#tema-cabecera)"/>
 <line x1="0" y1="987" x2="375" y2="987" stroke="#2A323D" stroke-width="1"/>
 <g id="nav-13" data-name="Navegación: Inicio" data-interactive="link" data-orden-foco="2" aria-current="page">
 <rect x="0" y="987" width="75" height="64" fill="none" data-hit="1"/>
@@ -51,16 +61,16 @@
 <g id="contenido-principal" data-name="Contenido principal (main)" role="main">
 <text x="16" y="99.4" font-size="24" fill="#F1F3F7" font-weight="600">Inicio</text>
 <g id="alerta-1" data-name="Alerta: Estás sin conexión" role="alert">
-<rect x="16" y="114" width="343" height="111" rx="8" fill="#33260A"/>
-<rect x="16" y="114" width="4" height="111" rx="2" fill="#F5B93A"/>
-<g transform="translate(32 126) scale(0.83)" fill="none" stroke="#FCD34D" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5L2.8 19.5h18.4z"/><path d="M12 10v4.5"/><path d="M12 17.2v.1"/></g>
-<text x="64" y="143.6" font-size="16" fill="#FCD34D" font-weight="600">Estás sin conexión</text>
+<rect x="16" y="114" width="343" height="111" rx="8" fill="#34230B"/>
+<rect x="16" y="114" width="4" height="111" rx="2" fill="#FFD28C"/>
+<g transform="translate(32 126) scale(0.83)" fill="none" stroke="#FFD28C" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5L2.8 19.5h18.4z"/><path d="M12 10v4.5"/><path d="M12 17.2v.1"/></g>
+<text x="64" y="143.6" font-size="16" fill="#FFD28C" font-weight="600">Estás sin conexión</text>
 <text x="64" y="165.4" font-size="14" fill="#F1F3F7">Sin conexión. Algunos datos pueden estar</text>
 <text x="64" y="186.4" font-size="14" fill="#F1F3F7">desactualizados; reintentaremos al volver</text>
 <text x="64" y="207.4" font-size="14" fill="#F1F3F7">la conexión.</text>
 </g>
 <g id="tarjeta-2" data-name="Tarjeta">
-<rect x="16.5" y="241.5" width="342" height="411" rx="12" fill="#1C2128" stroke="#2A323D" stroke-width="1"/>
+<rect x="16.5" y="241.5" width="342" height="411" rx="16" fill="#000000" fill-opacity=".20" filter="url(#tema-sombra)" transform="translate(0 6)"/><rect x="16.5" y="241.5" width="342" height="411" rx="16" fill="url(#tema-tarjeta)" stroke="#2A323D" stroke-width="1"/>
 <text x="32" y="274.3" font-size="18" fill="#F1F3F7" font-weight="600">Agenda de hoy · última</text>
 <text x="32" y="296.3" font-size="18" fill="#F1F3F7" font-weight="600">actualización 10:41</text>
 <g id="fila-3" data-name="Fila: Estudiar capítulo 3" data-interactive="link" data-orden-foco="7">
@@ -82,8 +92,8 @@
 <text x="46" y="462.6" font-size="16" fill="#F1F3F7" font-weight="600">Leer capítulo 2</text>
 <text x="46" y="484.4" font-size="14" fill="#C3CAD6">Leer 2 libros · 14:00–15:00</text>
 <g id="insignia-6" data-name="Insignia: Pendiente">
-<rect x="46.5" y="498.5" width="88.01" height="27" rx="14" fill="#1C2128" stroke="#2A323D" stroke-width="1"/>
-<text x="56" y="516.9" font-size="14" fill="#C3CAD6" font-weight="600">Pendiente</text>
+<rect x="46.5" y="498.5" width="88.01" height="27" rx="14" fill="#34230B" stroke="#FFD28C" stroke-width="1"/>
+<text x="56" y="516.9" font-size="14" fill="#FFD28C" font-weight="600">Pendiente</text>
 </g>
 </g>
 <line x1="32" y1="536" x2="343" y2="536" stroke="#2A323D" stroke-width="1"/>
@@ -93,13 +103,13 @@
 <text x="46" y="563.6" font-size="16" fill="#F1F3F7" font-weight="600">Caminar 1 h</text>
 <text x="46" y="585.4" font-size="14" fill="#C3CAD6">Caminar a diario · 18:00–19:00</text>
 <g id="insignia-8" data-name="Insignia: Pendiente">
-<rect x="46.5" y="599.5" width="88.01" height="27" rx="14" fill="#1C2128" stroke="#2A323D" stroke-width="1"/>
-<text x="56" y="617.9" font-size="14" fill="#C3CAD6" font-weight="600">Pendiente</text>
+<rect x="46.5" y="599.5" width="88.01" height="27" rx="14" fill="#34230B" stroke="#FFD28C" stroke-width="1"/>
+<text x="56" y="617.9" font-size="14" fill="#FFD28C" font-weight="600">Pendiente</text>
 </g>
 </g>
 </g>
 <g id="tarjeta-9" data-name="Tarjeta">
-<rect x="16.5" y="669.5" width="342" height="233" rx="12" fill="#1C2128" stroke="#2A323D" stroke-width="1"/>
+<rect x="16.5" y="669.5" width="342" height="233" rx="16" fill="#000000" fill-opacity=".20" filter="url(#tema-sombra)" transform="translate(0 6)"/><rect x="16.5" y="669.5" width="342" height="233" rx="16" fill="url(#tema-tarjeta)" stroke="#2A323D" stroke-width="1"/>
 <text x="32" y="702.3" font-size="18" fill="#F1F3F7" font-weight="600">Sin conexión no puedes</text>
 <circle cx="38" cy="731" r="3" fill="#F1F3F7"/>
 <text x="52" y="736.6" font-size="16" fill="#F1F3F7">cargar evidencia</text>
@@ -114,7 +124,7 @@
 </g>
 <g id="boton-10" data-name="Botón: Reintentar" data-interactive="button" data-orden-foco="10">
 <rect x="16" y="919" width="343" height="44" fill="none" data-hit="1"/>
-<rect x="16" y="919" width="343" height="44" rx="8" fill="#A5B4FC"/>
+<rect x="16" y="919" width="343" height="44" rx="8" fill="url(#tema-accion)"/>
 <text x="187.5" y="946.6" font-size="16" fill="#1E1B4B" font-weight="600" text-anchor="middle">Reintentar</text>
 </g>
 </g>

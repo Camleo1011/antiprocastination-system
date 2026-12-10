@@ -1,9 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" data-pan="PAN-048" data-dispositivo="desktop" data-tema="oscuro" aria-labelledby="t d">
 <title id="t">PAN-048 — Error 403: sin permiso (escritorio 1280 px, tema oscuro)</title>
-<desc id="d">Mockup de alta fidelidad de Error 403: sin permiso. Ruta /sin-permiso; rol todos; CU CU-019, CU-020, CU-021, CU-030; EP EP-043, EP-052, EP-053, EP-006. Estado mostrado: página de error autónoma (navegación directa o recarga con 403 MAYORIA_EDAD_REQUERIDA): explica la causa sin culpar y lleva a la declaración (PAN-005). Colores, tipografía (Inter), espaciado y radios del sistema de diseño (tema oscuro); texto editable. El 403 MAYORIA_EDAD_REQUERIDA en mitad de una acción redirige DIRECTO a PAN-005; esta página solo se ve si se llega por URL o se recarga la página. Regiones ARIA: banner, main. Orden de foco con Tab (coincide con el orden visual y del DOM): Enlace de salto «Saltar al contenido principal» (visible solo al recibir el foco). 1 Botón: Cerrar sesión; 2 Botón: Declarar mayoría de edad; 3 Botón: Cerrar sesión.</desc>
-<defs><pattern id="rayas-gracia" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#2A323D"/><rect width="3" height="6" fill="#F5B93A"/></pattern></defs>
-<rect id="fondo-pagina" width="1280" height="800" fill="#161A20"/>
+<desc id="d">Mockup de alta fidelidad de Error 403: sin permiso. Componente aislado de mayoría de edad requerida; rol todos; CU CU-019, CU-020, CU-021, CU-030; EP EP-043, EP-052, EP-053, EP-006. Estado mostrado: página de error autónoma (navegación directa o recarga con 403 MAYORIA_EDAD_REQUERIDA): explica la causa sin culpar y lleva a la declaración (PAN-005). Colores, tipografía (Inter), espaciado y radios del sistema de diseño (tema oscuro); texto editable. El 403 MAYORIA_EDAD_REQUERIDA en mitad de una acción redirige DIRECTO a PAN-005; esta página solo se ve si se llega por URL o se recarga la página. Regiones ARIA: banner, main. Orden de foco con Tab (coincide con el orden visual y del DOM): Enlace de salto «Saltar al contenido principal» (visible solo al recibir el foco). 1 Botón: Cerrar sesión; 2 Botón: Declarar mayoría de edad; 3 Botón: Cerrar sesión.</desc>
+<defs><pattern id="rayas-gracia" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#2A323D"/><rect width="3" height="6" fill="#F5B93A"/></pattern>
+<pattern id="tema-cuadricula" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0.5 32V0.5H32" fill="none" stroke="#A5B4FC" stroke-opacity="0.05"/></pattern>
+<radialGradient id="tema-destello" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(640 0) scale(840 440)"><stop offset="0" stop-color="#A5B4FC" stop-opacity="0.14"/><stop offset="80%" stop-color="#A5B4FC" stop-opacity="0"/></radialGradient>
+<linearGradient id="tema-desvanecido" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="520"><stop offset="0" stop-color="#161A20" stop-opacity="0"/><stop offset="1" stop-color="#161A20" stop-opacity="1"/></linearGradient>
+<linearGradient id="tema-tarjeta" x1="13%" y1="0%" x2="87%" y2="100%"><stop offset="0" stop-color="#232833" stop-opacity="1"/><stop offset="72%" stop-color="#1C2128" stop-opacity="1"/></linearGradient>
+<radialGradient id="tema-tarjeta-destacada" cx="100%" cy="0%" r="120%"><stop offset="0" stop-color="#33394B" stop-opacity="1"/><stop offset="74%" stop-color="#232833" stop-opacity="1"/><stop offset="1" stop-color="#1C2128" stop-opacity="1"/></radialGradient>
+<linearGradient id="tema-cabecera" x1="0%" y1="0%" x2="100%" y2="25%"><stop offset="0" stop-color="#232833" stop-opacity="1"/><stop offset="70%" stop-color="#1C2128" stop-opacity="1"/></linearGradient>
+<linearGradient id="tema-accion" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0" stop-color="#ACBAFC" stop-opacity="1"/><stop offset="100%" stop-color="#A5B4FC" stop-opacity="1"/></linearGradient>
+<filter id="tema-sombra" x="-30%" y="-50%" width="160%" height="220%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<rect id="fondo-pagina" width="1280" height="800" fill="#161A20"/><g id="tratamiento-fondo" data-name="Cuadrícula y destello del tema" aria-hidden="true"><rect width="1280" height="800" fill="url(#tema-cuadricula)"/><rect width="1280" height="800" fill="url(#tema-destello)"/><rect width="1280" height="800" fill="url(#tema-desvanecido)"/></g>
+
 <g id="cabecera" data-name="Cabecera" role="banner">
 <g id="logo-5" data-name="Logotipo FocusStrike" data-exempt="logo">
 <rect x="40" y="16" width="32" height="32" rx="8" fill="#A5B4FC"/>
@@ -18,7 +28,7 @@
 </g>
 <g id="contenido-principal" data-name="Contenido principal (main)" role="main">
 <g id="tarjeta-1" data-name="Tarjeta">
-<rect x="360.5" y="128.5" width="559" height="421" rx="12" fill="#1C2128" stroke="#2A323D" stroke-width="1"/>
+<rect x="360.5" y="128.5" width="559" height="421" rx="16" fill="#000000" fill-opacity=".20" filter="url(#tema-sombra)" transform="translate(0 6)"/><rect x="360.5" y="128.5" width="559" height="421" rx="16" fill="url(#tema-tarjeta)" stroke="#2A323D" stroke-width="1"/>
 <circle cx="640" cy="188" r="28" fill="#23264A"/>
 <g transform="translate(626 174) scale(1.17)" fill="none" stroke="#C7CDFE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 11h12v9H6z"/><path d="M8.5 11V8a3.5 3.5 0 017 0v3"/></g>
 <text x="640" y="269.5" font-size="30" fill="#F1F3F7" font-weight="700" text-anchor="middle">Falta un paso para usar esta</text>
@@ -32,7 +42,7 @@
 </g>
 <g id="boton-3" data-name="Botón: Declarar mayoría de edad" data-interactive="button" data-orden-foco="2">
 <rect x="392" y="426" width="496" height="44" fill="none" data-hit="1"/>
-<rect x="392" y="426" width="496" height="44" rx="8" fill="#A5B4FC"/>
+<rect x="392" y="426" width="496" height="44" rx="8" fill="url(#tema-accion)"/>
 <text x="640" y="453.6" font-size="16" fill="#1E1B4B" font-weight="600" text-anchor="middle">Declarar mayoría de edad</text>
 </g>
 <g id="boton-4" data-name="Botón: Cerrar sesión" data-interactive="link" data-orden-foco="3">

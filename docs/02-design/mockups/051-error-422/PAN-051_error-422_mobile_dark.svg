@@ -1,11 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="375" height="983" viewBox="0 0 375 983" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" data-pan="PAN-051" data-dispositivo="movil" data-tema="oscuro" aria-labelledby="t d">
 <title id="t">PAN-051 — Error 422: errores de validación (patrón) (móvil 375 px, tema oscuro)</title>
-<desc id="d">Mockup de alta fidelidad de Error 422: errores de validación (patrón). Ruta (patrón de formularios); rol todos; CU CU-001, CU-005, CU-032, CU-019; EP EP-003, EP-023, EP-028, EP-044. Estado mostrado: patrón 422: resumen con role=alert que recibe el foco, enlaces a cada campo y error en texto junto a cada campo con borde y ícono. Colores, tipografía (Inter), espaciado y radios del sistema de diseño (tema oscuro); texto editable. El error nunca se comunica solo con color; lo escrito se conserva; aria-invalid y aria-describedby por campo. Ejemplo del paso 1 (Datos); el mismo patrón sirve en los demás pasos, por ejemplo DESGLOSE_SUMA_INVALIDA en el paso 5. Cubre VALIDACION_FALLIDA, DESGLOSE_SUMA_INVALIDA, CAPACIDAD_HORARIO_INSUFICIENTE y similares. Regiones ARIA: banner, navigation, main. Orden de foco con Tab (coincide con el orden visual y del DOM): Enlace de salto «Saltar al contenido principal» (visible solo al recibir el foco). 1 Menú de cuenta; 2 Navegación: Inicio; 3 Navegación: Agenda; 4 Navegación: Metas; 5 Navegación: Ranking; 6 Navegación: Perfil; 7 Campo: Nombre de la meta; 8 Campo: Tiempo total (horas); 9 Campo: Hora de inicio diaria; 10 Campo: Hora de fin diaria; 11 Botón: Cancelar; 12 Botón: Continuar.</desc>
-<defs><pattern id="rayas-gracia" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#2A323D"/><rect width="3" height="6" fill="#F5B93A"/></pattern></defs>
-<rect id="fondo-pagina" width="375" height="983" fill="#161A20"/>
+<desc id="d">Mockup de alta fidelidad de Error 422: errores de validación (patrón). Ruta del frontend /validation/; rol todos; CU CU-001, CU-005, CU-032, CU-019; EP EP-003, EP-023, EP-028, EP-044. Estado mostrado: patrón 422: resumen con role=alert que recibe el foco, enlaces a cada campo y error en texto junto a cada campo con borde y ícono. Colores, tipografía (Inter), espaciado y radios del sistema de diseño (tema oscuro); texto editable. El error nunca se comunica solo con color; lo escrito se conserva; aria-invalid y aria-describedby por campo. Ejemplo del paso 1 (Datos); el mismo patrón sirve en los demás pasos, por ejemplo DESGLOSE_SUMA_INVALIDA en el paso 5. Cubre VALIDACION_FALLIDA, DESGLOSE_SUMA_INVALIDA, CAPACIDAD_HORARIO_INSUFICIENTE y similares. Regiones ARIA: banner, navigation, main. Orden de foco con Tab (coincide con el orden visual y del DOM): Enlace de salto «Saltar al contenido principal» (visible solo al recibir el foco). 1 Menú de cuenta; 2 Navegación: Inicio; 3 Navegación: Agenda; 4 Navegación: Metas; 5 Navegación: Ranking; 6 Navegación: Perfil; 7 Campo: Nombre de la meta; 8 Campo: Tiempo total (horas); 9 Campo: Hora de inicio diaria; 10 Campo: Hora de fin diaria; 11 Botón: Cancelar; 12 Botón: Continuar.</desc>
+<defs><pattern id="rayas-gracia" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#2A323D"/><rect width="3" height="6" fill="#F5B93A"/></pattern>
+<pattern id="tema-cuadricula" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0.5 32V0.5H32" fill="none" stroke="#A5B4FC" stroke-opacity="0.05"/></pattern>
+<radialGradient id="tema-destello" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(187.5 0) scale(337.5 440)"><stop offset="0" stop-color="#A5B4FC" stop-opacity="0.14"/><stop offset="80%" stop-color="#A5B4FC" stop-opacity="0"/></radialGradient>
+<linearGradient id="tema-desvanecido" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="520"><stop offset="0" stop-color="#161A20" stop-opacity="0"/><stop offset="1" stop-color="#161A20" stop-opacity="1"/></linearGradient>
+<linearGradient id="tema-tarjeta" x1="13%" y1="0%" x2="87%" y2="100%"><stop offset="0" stop-color="#232833" stop-opacity="1"/><stop offset="72%" stop-color="#1C2128" stop-opacity="1"/></linearGradient>
+<radialGradient id="tema-tarjeta-destacada" cx="100%" cy="0%" r="120%"><stop offset="0" stop-color="#33394B" stop-opacity="1"/><stop offset="74%" stop-color="#232833" stop-opacity="1"/><stop offset="1" stop-color="#1C2128" stop-opacity="1"/></radialGradient>
+<linearGradient id="tema-cabecera" x1="0%" y1="0%" x2="100%" y2="25%"><stop offset="0" stop-color="#232833" stop-opacity="1"/><stop offset="70%" stop-color="#1C2128" stop-opacity="1"/></linearGradient>
+<linearGradient id="tema-accion" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0" stop-color="#ACBAFC" stop-opacity="1"/><stop offset="100%" stop-color="#A5B4FC" stop-opacity="1"/></linearGradient>
+<filter id="tema-sombra" x="-30%" y="-50%" width="160%" height="220%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<rect id="fondo-pagina" width="375" height="983" fill="#161A20"/><g id="tratamiento-fondo" data-name="Cuadrícula y destello del tema" aria-hidden="true"><rect width="375" height="983" fill="url(#tema-cuadricula)"/><rect width="375" height="983" fill="url(#tema-destello)"/><rect width="375" height="983" fill="url(#tema-desvanecido)"/></g>
+
 <g id="barra-superior" data-name="Barra superior" role="banner">
-<rect x="0" y="0" width="375" height="56" fill="#1C2128"/>
+<rect x="0" y="0" width="375" height="56" fill="url(#tema-cabecera)"/>
 <line x1="0" y1="56" x2="375" y2="56" stroke="#2A323D" stroke-width="1"/>
 <g id="logo-14" data-name="Logotipo FocusStrike" data-exempt="logo">
 <rect x="16" y="12" width="32" height="32" rx="8" fill="#A5B4FC"/>
@@ -14,12 +24,12 @@
 </g>
 <g id="avatar-15" data-name="Menú de cuenta" data-interactive="button" data-orden-foco="1">
 <rect x="319" y="6" width="44" height="44" fill="none" data-hit="1"/>
-<circle cx="341" cy="28" r="18" fill="#A5B4FC"/>
+<circle cx="341" cy="28" r="22" fill="#A5B4FC"/>
 <text x="341" y="33.6" font-size="16" fill="#1E1B4B" font-weight="700" text-anchor="middle">A</text>
 </g>
 </g>
 <g id="navegacion-inferior" data-name="Navegación inferior" role="navigation">
-<rect x="0" y="919" width="375" height="64" fill="#1C2128"/>
+<rect x="0" y="919" width="375" height="64" fill="url(#tema-cabecera)"/>
 <line x1="0" y1="919" x2="375" y2="919" stroke="#2A323D" stroke-width="1"/>
 <g id="nav-16" data-name="Navegación: Inicio" data-interactive="link" data-orden-foco="2">
 <rect x="0" y="919" width="75" height="64" fill="none" data-hit="1"/>
@@ -121,7 +131,7 @@
 </g>
 <g id="boton-13" data-name="Botón: Continuar" data-interactive="button" data-orden-foco="12">
 <rect x="16" y="851" width="343" height="44" fill="none" data-hit="1"/>
-<rect x="16" y="851" width="343" height="44" rx="8" fill="#A5B4FC"/>
+<rect x="16" y="851" width="343" height="44" rx="8" fill="url(#tema-accion)"/>
 <text x="187.5" y="878.6" font-size="16" fill="#1E1B4B" font-weight="600" text-anchor="middle">Continuar</text>
 </g>
 </g>

@@ -1,9 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" data-pan="PAN-002" data-dispositivo="desktop" data-tema="oscuro" aria-labelledby="t d">
 <title id="t">PAN-002 — Inicio de sesión (escritorio 1280 px, tema oscuro)</title>
-<desc id="d">Mockup de alta fidelidad de Inicio de sesión. Ruta /ingresar; rol visitante; CU CU-002, CU-004; EP EP-004, EP-006. Estado mostrado: 401 CREDENCIALES_INVALIDAS con mensaje único (no revela si el correo existe). Colores, tipografía (Inter), espaciado y radios del sistema de diseño (tema oscuro); texto editable. Un solo mensaje para credenciales inválidas (anti-enumeración). Regiones ARIA: banner, main. Orden de foco con Tab (coincide con el orden visual y del DOM): Enlace de salto «Saltar al contenido principal» (visible solo al recibir el foco). 1 Campo: Correo electrónico; 2 Campo: Contraseña; 3 Botón: Ingresar; 4 Botón: ¿Olvidaste tu contraseña?; 5 Botón: Crear cuenta.</desc>
-<defs><pattern id="rayas-gracia" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#2A323D"/><rect width="3" height="6" fill="#F5B93A"/></pattern></defs>
-<rect id="fondo-pagina" width="1280" height="800" fill="#161A20"/>
+<desc id="d">Mockup de alta fidelidad de Inicio de sesión. Ruta del frontend /login/; rol visitante; CU CU-002, CU-004; EP EP-004, EP-006. Estado mostrado: 401 CREDENCIALES_INVALIDAS con mensaje único (no revela si el correo existe). Colores, tipografía (Inter), espaciado y radios del sistema de diseño (tema oscuro); texto editable. Un solo mensaje para credenciales inválidas (anti-enumeración). Regiones ARIA: banner, main. Probar demo abre Inicio con datos de ejemplo y permite explorar sin crear una cuenta.</desc>
+<defs><pattern id="rayas-gracia" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#2A323D"/><rect width="3" height="6" fill="#F5B93A"/></pattern>
+<pattern id="tema-cuadricula" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0.5 32V0.5H32" fill="none" stroke="#A5B4FC" stroke-opacity="0.05"/></pattern>
+<radialGradient id="tema-destello" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(640 0) scale(840 440)"><stop offset="0" stop-color="#A5B4FC" stop-opacity="0.14"/><stop offset="80%" stop-color="#A5B4FC" stop-opacity="0"/></radialGradient>
+<linearGradient id="tema-desvanecido" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="520"><stop offset="0" stop-color="#161A20" stop-opacity="0"/><stop offset="1" stop-color="#161A20" stop-opacity="1"/></linearGradient>
+<linearGradient id="tema-tarjeta" x1="13%" y1="0%" x2="87%" y2="100%"><stop offset="0" stop-color="#232833" stop-opacity="1"/><stop offset="72%" stop-color="#1C2128" stop-opacity="1"/></linearGradient>
+<radialGradient id="tema-tarjeta-destacada" cx="100%" cy="0%" r="120%"><stop offset="0" stop-color="#33394B" stop-opacity="1"/><stop offset="74%" stop-color="#232833" stop-opacity="1"/><stop offset="1" stop-color="#1C2128" stop-opacity="1"/></radialGradient>
+<linearGradient id="tema-cabecera" x1="0%" y1="0%" x2="100%" y2="25%"><stop offset="0" stop-color="#232833" stop-opacity="1"/><stop offset="70%" stop-color="#1C2128" stop-opacity="1"/></linearGradient>
+<linearGradient id="tema-accion" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0" stop-color="#ACBAFC" stop-opacity="1"/><stop offset="100%" stop-color="#A5B4FC" stop-opacity="1"/></linearGradient>
+<filter id="tema-sombra" x="-30%" y="-50%" width="160%" height="220%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<rect id="fondo-pagina" width="1280" height="800" fill="#161A20"/><g id="tratamiento-fondo" data-name="Cuadrícula y destello del tema" aria-hidden="true"><rect width="1280" height="800" fill="url(#tema-cuadricula)"/><rect width="1280" height="800" fill="url(#tema-destello)"/><rect width="1280" height="800" fill="url(#tema-desvanecido)"/></g>
+
 <g id="cabecera" data-name="Cabecera" role="banner">
 <g id="logo-10" data-name="Logotipo FocusStrike" data-exempt="logo">
 <rect x="556" y="56" width="32" height="32" rx="8" fill="#A5B4FC"/>
@@ -13,7 +23,7 @@
 </g>
 <g id="contenido-principal" data-name="Contenido principal (main)" role="main">
 <g id="tarjeta-1" data-name="Tarjeta">
-<rect x="420.5" y="128.5" width="439" height="480" rx="12" fill="#1C2128" stroke="#2A323D" stroke-width="1"/>
+<rect x="420.5" y="128.5" width="439" height="556.0" rx="16" fill="#000000" fill-opacity=".20" filter="url(#tema-sombra)" transform="translate(0 6)"/><rect x="420.5" y="128.5" width="439" height="556.0" rx="16" fill="url(#tema-tarjeta-destacada)" stroke="#2A323D" stroke-width="1"/>
 <text x="452" y="189.5" font-size="30" fill="#F1F3F7" font-weight="700">Iniciar sesión</text>
 <g id="alerta-2" data-name="Alerta: Correo o contraseña incorrectos." role="alert">
 <rect x="452" y="206" width="376" height="45" rx="8" fill="#3A1412"/>
@@ -40,7 +50,7 @@
 </g>
 <g id="boton-7" data-name="Botón: Ingresar" data-interactive="button" data-orden-foco="3">
 <rect x="452" y="437" width="105.8" height="44" fill="none" data-hit="1"/>
-<rect x="452" y="437" width="105.8" height="44" rx="8" fill="#A5B4FC"/>
+<rect x="452" y="437" width="105.8" height="44" rx="8" fill="url(#tema-accion)"/>
 <text x="504.9" y="464.6" font-size="16" fill="#1E1B4B" font-weight="600" text-anchor="middle">Ingresar</text>
 </g>
 <g id="boton-8" data-name="Botón: ¿Olvidaste tu contraseña?" data-interactive="link" data-orden-foco="4">
@@ -48,7 +58,9 @@
 <text x="452" y="512.6" font-size="16" fill="#A5B4FC" font-weight="600">¿Olvidaste tu contraseña?</text>
 <line x1="452" y1="515.6" x2="649.98" y2="515.6" stroke="#A5B4FC" stroke-width="1"/>
 </g>
-<g id="boton-9" data-name="Botón: Crear cuenta" data-interactive="link" data-orden-foco="5">
+<g id="probar-demo" data-name="Probar demo" data-interactive="link" data-destino="/home/" data-orden-foco="5"><rect x="452.0" y="545.0" width="134" height="44" rx="8" fill="none" data-hit="1"/><rect x="453.0" y="546.0" width="132" height="42" rx="8" fill="none" stroke="#A5B4FC" stroke-width="2"/><text x="519.0" y="573.0" font-size="16" fill="#A5B4FC" font-weight="600" text-anchor="middle">Probar demo</text></g>
+<text x="452.0" y="608.0" font-size="13" fill="#C3CAD6">Explora con datos de ejemplo. No necesitas cuenta.</text>
+<g id="boton-9" data-name="Botón: Crear cuenta" data-interactive="link" data-orden-foco="6" transform="translate(0 76)">
 <rect x="452" y="533" width="140.74" height="44" fill="none" data-hit="1"/>
 <text x="452" y="560.6" font-size="16" fill="#A5B4FC" font-weight="600">Crear cuenta</text>
 <line x1="452" y1="563.6" x2="548.71" y2="563.6" stroke="#A5B4FC" stroke-width="1"/>
