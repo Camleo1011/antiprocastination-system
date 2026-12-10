@@ -368,6 +368,7 @@ function render() {
       title,
       goal: meta.nombre,
       required: Boolean(meta.requiere_evidencia),
+      demo,
       getWindow,
       clock: hms,
       escape: escapeHtml,
@@ -389,6 +390,7 @@ function render() {
           <span class="badge badge--goal">${escapeHtml(meta.nombre)}</span>
         </div>
         <h1>${escapeHtml(title)}</h1>
+        ${demo ? '<p class="muted">Demo · Los envíos se evalúan de forma simulada.</p>' : ''}
         <dl class="facts">
           <dt>Programada</dt>
           <dd>${formatDate(subgoal.fecha_programada)} · ${formatClock(subgoal.horario_inicio)}–${formatClock(subgoal.horario_fin)}</dd>

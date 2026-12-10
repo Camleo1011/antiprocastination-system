@@ -20,7 +20,7 @@ export function demoGoals(now = new Date()) {
       puntaje: 100,
       inicioReal: localTime(7, today),
       finReal: localTime(8, today),
-      evidencia: false,
+      evidencia: true,
     },
     {
       id: 910002,
@@ -105,6 +105,18 @@ export function demoGoals(now = new Date()) {
       hora_fin_real: entry.finReal,
       estado: entry.estado,
       puntaje_obtenido: entry.puntaje,
+      ...(entry.puntaje === 100 ? {
+        evidencias_demo: [{
+          id: 'example-vocabulary',
+          attempt: 1,
+          fileName: 'vocabulario.txt',
+          receivedAt: entry.finReal,
+          window: 'initial',
+          status: 'evaluated',
+          verdict: 'excellent',
+          justification: 'Ejemplo de una actividad de vocabulario completada.',
+        }],
+      } : {}),
     }
     const laterReading = dates.slice(1).map((day, index) => ({
       ...submeta,

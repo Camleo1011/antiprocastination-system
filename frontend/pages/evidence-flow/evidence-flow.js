@@ -41,6 +41,13 @@ export function mountEvidenceFlow(root, context, service = evidenceService) {
   function showPage(content, describe = true) {
     document.title = `${headings[view]} | FocusStrike`
     root.innerHTML = (describe ? `<h1 tabindex="-1">${headings[view]}</h1>` : '') + content
+    if (context.demo) {
+      const notice = document.createElement('p')
+      notice.className = 'muted'
+      notice.textContent = 'Evaluación simulada. Solo se guarda la información del envío en este navegador.'
+      root.querySelector('h1').after(notice)
+      root.querySelector('.evidence-rules')?.remove()
+    }
     root.querySelector('h1').focus()
   }
 

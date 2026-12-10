@@ -46,6 +46,10 @@ export function activityRecords(preview) {
     for (const task of submetas) {
       if (meta.modo_inicio === 'manual' && task.hora_inicio_real)
         addActivity(task.hora_inicio_real, 'starts')
+      if (preview) {
+        for (const submission of task.evidencias_demo ?? [])
+          addActivity(submission.receivedAt, 'evidence')
+      }
     }
   }
   return records

@@ -1,3 +1,5 @@
+import { isDemo } from '../shared/demo-mode.js'
+import { demoEvidenceAdapter } from './demo-evidence.js'
 import { evaluationLabels, needsRectification, provisionalPoints, retryable, validateFile, verdictLabels, windowLabels } from './evidence-model.js'
 
 export const unavailableMessage = 'El servicio de evidencia aún no está disponible.'
@@ -105,4 +107,6 @@ export function createEvidenceService(adapter) {
 }
 
 // El anfitrión puede instalar un adaptador antes de cargar la entrada de submeta.
-export const evidenceService = createEvidenceService(globalThis.focusStrikeEvidenceAdapter)
+export const evidenceService = createEvidenceService(
+  isDemo() ? demoEvidenceAdapter : globalThis.focusStrikeEvidenceAdapter,
+)
