@@ -1,3 +1,4 @@
+import { mountClientHeader } from '../shared/client-header.js'
 import {
   categories,
   getGoal,
@@ -11,13 +12,12 @@ import {
   detailRow,
   element,
   formatDate,
-  mountHeader,
   option,
   schedule,
   subgoalSchedule,
 } from './goals-ui.js'
 
-mountHeader('../', './')
+mountClientHeader({ root: '../', current: 'metas' })
 
 const main = document.querySelector('main')
 const params = new URLSearchParams(location.search)

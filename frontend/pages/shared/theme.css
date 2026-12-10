@@ -1,0 +1,47 @@
+theme-switch {
+  display: inline-flex;
+  flex: none;
+}
+
+.theme-switch-button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--field-border);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.theme-switch-button:hover {
+  background: var(--page);
+}
+
+.theme-switch-button svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.site-header theme-switch {
+  align-self: center;
+  margin-inline-start: 12px;
+}
+
+.offline-screen .app-header-inner theme-switch,
+.admin-topbar theme-switch {
+  margin-inline-start: auto;
+}
+
+@media (max-width: 900px) {
+  .app-header-inner theme-switch {
+    order: 2;
+  }
+}

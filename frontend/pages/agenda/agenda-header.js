@@ -1,13 +1,8 @@
 import markup from './agenda-header.html?raw'
-import { mountDemoLinks } from '../shared/demo-mode.js'
 
-export function mountAgendaHeader({ readOnly = false } = {}) {
+export function mountAgendaHeader() {
   const container = document.querySelector('#agenda-header')
   container.innerHTML = markup
-  if (!readOnly) {
-    mountDemoLinks(container.querySelector('.app-nav'), '../')
-    return
-  }
 
   for (const link of container.querySelectorAll('a')) {
     const label = document.createElement('span')

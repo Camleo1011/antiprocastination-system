@@ -14,21 +14,19 @@
   --neutral-text: #4b5563;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --selected: #23264a;
-    --selected-text: #c7cdfe;
-    --done-bg: #12301f;
-    --done-text: #86d9a4;
-    --info-bg: #10243d;
-    --info-text: #93c5fd;
-    --pending-bg: #34230b;
-    --pending-text: #ffd28c;
-    --danger-bg: #3a1412;
-    --danger-text: #fca5a5;
-    --neutral-bg: #232830;
-    --neutral-text: #c3cad6;
-  }
+:root[data-theme='dark'] {
+  --selected: #23264a;
+  --selected-text: #c7cdfe;
+  --done-bg: #12301f;
+  --done-text: #86d9a4;
+  --info-bg: #10243d;
+  --info-text: #93c5fd;
+  --pending-bg: #34230b;
+  --pending-text: #ffd28c;
+  --danger-bg: #3a1412;
+  --danger-text: #fca5a5;
+  --neutral-bg: #232830;
+  --neutral-text: #c3cad6;
 }
 
 * {

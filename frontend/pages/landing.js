@@ -1,38 +1,3 @@
-const home = document.querySelector('.fs-home')
-const toggle = document.querySelector('.fs-theme')
-const systemTheme = window.matchMedia('(prefers-color-scheme: dark)')
-const themeKey = 'focusstrike-landing-theme'
-
-// La preferencia manual es local a la landing; sin ella se sigue el sistema.
-function currentTheme() {
-  return home.dataset.theme || (systemTheme.matches ? 'dark' : 'light')
-}
-function updateThemeButton() {
-  const label =
-    currentTheme() === 'dark' ? 'Cambiar a tema claro' : 'Cambiar a tema oscuro'
-  toggle.setAttribute('aria-label', label)
-  toggle.title = label
-}
-try {
-  const saved = localStorage.getItem(themeKey)
-  if (saved === 'light' || saved === 'dark') home.dataset.theme = saved
-} catch {
-  // El selector sigue funcionando si el almacenamiento está bloqueado.
-}
-updateThemeButton()
-toggle.hidden = false
-toggle.addEventListener('click', () => {
-  const next = currentTheme() === 'dark' ? 'light' : 'dark'
-  home.dataset.theme = next
-  try {
-    localStorage.setItem(themeKey, next)
-  } catch {
-    /* Sin persistencia. */
-  }
-  updateThemeButton()
-})
-systemTheme.addEventListener('change', updateThemeButton)
-
 const field = document.querySelector('.fs-field')
 const cell = field.querySelector('.fs-cell')
 const followsPointer = window.matchMedia(

@@ -137,12 +137,10 @@
   text-decoration: none;
 }
 
-@media (prefers-color-scheme: dark) {
-  .age-required-page {
-    --age-required-icon-bg: #23264a;
-    --age-required-icon-color: #c7cdfe;
-    --age-required-code-bg: var(--surface);
-  }
+:root[data-theme='dark'] .age-required-page {
+  --age-required-icon-bg: #23264a;
+  --age-required-icon-color: #c7cdfe;
+  --age-required-code-bg: var(--surface);
 }
 
 @media (max-width: 600px) {

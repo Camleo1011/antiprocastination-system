@@ -3,7 +3,7 @@ import { readTasks, sortedTasks, taskCard } from '../agenda/agenda-tasks.js'
 import { localToday } from '../metas/goal-store.js'
 import { registerOfflineWorker } from '../shared/offline-navigation.js'
 
-mountAgendaHeader({ readOnly: true })
+mountAgendaHeader()
 
 const appRoot = new URL('../', location.href)
 const tasksList = document.querySelector('#offline-tasks')

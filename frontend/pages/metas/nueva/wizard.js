@@ -1,3 +1,4 @@
+import { mountClientHeader } from '../../shared/client-header.js'
 import {
   showConflict,
   planConflict,
@@ -24,7 +25,6 @@ import {
   element,
   detailRow,
   formatDate,
-  mountHeader,
   option,
   schedule,
   subgoalSchedule,
@@ -32,7 +32,7 @@ import {
 import { goalAi } from '../goal-ai.js'
 import { mountManualBreakdown } from './manual-breakdown.js'
 
-mountHeader('../../', '../')
+mountClientHeader({ root: '../../', current: 'metas' })
 
 const draftKey = 'focusstrike:goal-draft:v1'
 const params = new URLSearchParams(location.search)

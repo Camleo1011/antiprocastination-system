@@ -1,0 +1,145 @@
+.client-header {
+  --client-nav-current: #eef0ff;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+
+:root[data-theme='dark'] .client-header {
+  --client-nav-current: #262749;
+}
+
+.client-header .header-inner {
+  width: min(100% - 80px, 1200px);
+  min-height: 64px;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 3vw, 48px);
+}
+
+.client-header a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: none;
+}
+
+.client-header .brand {
+  gap: 10px;
+  color: var(--text);
+  font-size: 1.125rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.client-header .brand-mark,
+.client-header .avatar {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.client-header svg {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.client-header .main-nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.client-header .main-nav a {
+  justify-content: center;
+  gap: 8px;
+  padding: 6px clamp(6px, 1vw, 12px);
+  border-radius: 8px;
+  color: var(--muted);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .client-header .main-nav a {
+    transition:
+      background-color 150ms ease,
+      color 150ms ease;
+  }
+}
+
+.client-header .main-nav a:not([aria-current]):is(:hover, :focus-visible),
+.client-header .account:is(:hover, :focus-visible) {
+  background: var(--page);
+  color: var(--text);
+}
+
+.client-header .main-nav [aria-current='page'] {
+  background: var(--client-nav-current);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.client-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-inline-start: auto;
+}
+
+.client-header .account {
+  flex: none;
+  justify-content: center;
+  width: 44px;
+  border-radius: 50%;
+}
+
+.client-header .avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .client-header .header-inner {
+    width: calc(100% - 32px);
+    min-height: 56px;
+  }
+
+  .client-header .main-nav {
+    position: fixed;
+    z-index: 2;
+    inset: auto 0 0;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0;
+    padding: 4px 6px calc(4px + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--border);
+    background: var(--surface);
+  }
+
+  .client-header .main-nav a {
+    flex-direction: column;
+    gap: 4px;
+    min-height: 55px;
+    padding: 4px 0;
+    font-size: 0.8125rem;
+  }
+
+  .client-header .main-nav a:focus-visible {
+    outline-offset: -2px;
+  }
+}
