@@ -1,4 +1,4 @@
-import { scopedStorageKey } from '../../shared/demo-mode.js'
+import { isDemo, scopedStorageKey } from '../../shared/demo-mode.js'
 import { mountClientHeader } from '../../shared/client-header.js'
 import {
   showConflict,
@@ -34,11 +34,20 @@ import { goalAi } from '../goal-ai.js'
 import { mountManualBreakdown } from './manual-breakdown.js'
 
 mountClientHeader({ root: '../../', current: 'metas' })
+const demo = isDemo()
 
 const draftKey = scopedStorageKey('focusstrike:goal-draft:v1')
 const params = new URLSearchParams(location.search)
 const editId = params.get('id')
 const query = (selector) => document.querySelector(selector)
+if (demo) {
+  query('#ai-source').textContent = 'Simulación local de la demo'
+  query('#ai-description').textContent =
+    'La demo reparte el tiempo entre las fechas de trabajo sin usar un servicio externo.'
+  query('#evidence-field').hidden = false
+  query('#evidence-help').textContent =
+    'Los envíos y su evaluación se simulan en este navegador.'
+}
 const sections = [...document.querySelectorAll('.goals-main > section')]
 const progressList = query('.wizard-progress')
 const pageTitle = query('#wizard-title')
@@ -545,7 +554,7 @@ function renderRecommendation(data) {
         throw new Error('Formato de recomendaciones inválido')
       }
       draft.recommendation = { key, suggestions }
-      status.textContent = 'Generado con IA'
+      status.textContent = demo ? 'Recomendación simulada' : 'Generado con IA'
       items.replaceChildren(...suggestions.map((item) => element('li', item)))
       items.hidden = false
       accept.hidden = false

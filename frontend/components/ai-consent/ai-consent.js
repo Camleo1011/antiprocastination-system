@@ -1,4 +1,4 @@
-import { scopedStorageKey } from '../../pages/shared/demo-mode.js'
+import { isDemo, scopedStorageKey } from '../../pages/shared/demo-mode.js'
 import markup from './ai-consent.html?raw'
 import './ai-consent.css'
 
@@ -20,6 +20,13 @@ export function showAiConsent() {
   const template = document.createElement('template')
   template.innerHTML = markup.trim()
   const dialog = template.content.firstElementChild
+  if (isDemo()) {
+    dialog.querySelector('#ai-consent-title').textContent = 'Simulación de IA'
+    dialog.querySelector('#ai-consent-intro').textContent =
+      'La demo genera planes y evalúa evidencias localmente. No envía datos ni archivos a un servicio externo.'
+    dialog.querySelectorAll('form > p:not([id])').forEach((paragraph) => paragraph.remove())
+    dialog.querySelector('[value="accept"]').textContent = 'Usar la simulación'
+  }
   const trigger = document.activeElement
   document.body.append(dialog)
 
