@@ -292,7 +292,7 @@ dialog::backdrop {
 @media (max-width: 900px) {
   .pomodoro-main {
     width: calc(100% - 32px);
-    padding-block: 20px calc(88px + env(safe-area-inset-bottom));
+    padding-block: 20px 24px;
   }
 
   h1 {
