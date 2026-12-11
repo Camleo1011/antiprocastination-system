@@ -295,23 +295,56 @@ export function mountAdminLayout({ active, base: explicitBase }) {
   const sidebar = app.querySelector('#admin-sidebar')
   const toggle = app.querySelector('#admin-menu-toggle')
   const scrim = app.querySelector('#admin-scrim')
+  const skipLink = app.querySelector('.admin-skip-link')
+  const content = app.querySelector('.admin-content')
   const levelSelect = app.querySelector('#admin-level')
+  const mobileLayout = window.matchMedia('(max-width: 1024px)')
+  const links = sidebar.querySelectorAll('a[href]')
+  const firstLink = links[0]
+  const lastLink = links[links.length - 1]
 
   function setMenuOpen(open) {
+    const restoreFocus =
+      !open &&
+      mobileLayout.matches &&
+      (sidebar.classList.contains('is-open') ||
+        sidebar.contains(document.activeElement))
+
     sidebar.classList.toggle('is-open', open)
+    sidebar.inert = mobileLayout.matches && !open
+    skipLink.inert = open
+    content.inert = open
     scrim.hidden = !open
     toggle.setAttribute('aria-expanded', String(open))
-    if (open) sidebar.querySelector('a, select')?.focus()
-    else toggle.focus()
+    if (open) firstLink.focus()
+    if (restoreFocus) toggle.focus()
   }
 
   toggle.addEventListener('click', () => {
-    setMenuOpen(!sidebar.classList.contains('is-open'))
+    if (mobileLayout.matches) {
+      setMenuOpen(!sidebar.classList.contains('is-open'))
+    }
   })
   scrim.addEventListener('click', () => setMenuOpen(false))
+  mobileLayout.addEventListener('change', () => setMenuOpen(false))
+  setMenuOpen(false)
+
   document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && sidebar.classList.contains('is-open')) {
+    if (!sidebar.classList.contains('is-open')) return
+
+    if (event.key === 'Escape') {
+      event.preventDefault()
       setMenuOpen(false)
+    }
+
+    if (event.key === 'Tab') {
+      const focused = document.activeElement
+      const boundary = event.shiftKey ? firstLink : lastLink
+      if (focused === boundary || !sidebar.contains(focused)) {
+        event.preventDefault()
+        const next = event.shiftKey ? lastLink : firstLink
+        next.focus()
+      }
     }
   })
 

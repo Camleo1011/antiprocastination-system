@@ -65,7 +65,7 @@
 
 @media (max-width: 850px) {
   .client-page {
-    margin-block: 16px calc(88px + env(safe-area-inset-bottom));
+    margin-block: 16px 24px;
   }
 
   .client-card {

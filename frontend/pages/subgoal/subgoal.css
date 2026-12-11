@@ -394,7 +394,7 @@
 @media (max-width: 900px) {
   .page {
     width: calc(100% - 32px);
-    padding-block: 24px calc(88px + env(safe-area-inset-bottom));
+    padding-block: 24px;
   }
 
   .detail-layout {

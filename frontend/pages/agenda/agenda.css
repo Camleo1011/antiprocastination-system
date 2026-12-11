@@ -443,7 +443,7 @@
   }
 
   #client-header + .page {
-    padding-bottom: calc(88px + env(safe-area-inset-bottom));
+    padding-bottom: 24px;
   }
 
   .filters {

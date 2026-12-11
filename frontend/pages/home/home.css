@@ -296,7 +296,7 @@ h2 {
   }
 
   .home {
-    margin-block: 16px calc(88px + env(safe-area-inset-bottom));
+    margin-block: 16px 24px;
   }
 
   h1 {
