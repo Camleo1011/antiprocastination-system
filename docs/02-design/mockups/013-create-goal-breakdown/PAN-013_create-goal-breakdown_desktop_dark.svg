@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" data-pan="PAN-013" data-dispositivo="desktop" data-tema="oscuro" aria-labelledby="t d">
+<title id="t">PAN-013 — Crear meta: tipo de desglose (escritorio 1280 px, tema oscuro)</title>
+<desc id="d">Mockup de alta fidelidad de Crear meta: tipo de desglose. Ruta del frontend /metas/nueva/?paso=desglose; rol cliente; CU CU-005, CU-006, CU-032; EP EP-014. Estado mostrado: paso 4 de 6: elegir entre desglose por IA y manual; la meta requiere evidencia y el consentimiento de IA ya fue aceptado. Colores, tipografía (Inter), espaciado y radios del sistema de diseño (tema oscuro); texto editable. Una meta de 1 día salta este paso (RF-META-031). Sin consentimiento de IA la opción IA abre PAN-028 y, si se rechaza, queda el desglose manual. Regiones ARIA: banner, navigation, main. Cabecera de cliente con logo, cinco secciones, selector de tema y acceso a Preferencias. En móvil, las secciones se muestran en la barra inferior.</desc>
+<defs><pattern id="rayas-gracia" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#2A323D"/><rect width="3" height="6" fill="#F5B93A"/></pattern>
+<pattern id="tema-cuadricula" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0.5 32V0.5H32" fill="none" stroke="#A5B4FC" stroke-opacity="0.05"/></pattern>
+<radialGradient id="tema-destello" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(640 0) scale(840 440)"><stop offset="0" stop-color="#A5B4FC" stop-opacity="0.14"/><stop offset="80%" stop-color="#A5B4FC" stop-opacity="0"/></radialGradient>
+<linearGradient id="tema-desvanecido" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="520"><stop offset="0" stop-color="#161A20" stop-opacity="0"/><stop offset="1" stop-color="#161A20" stop-opacity="1"/></linearGradient>
+<linearGradient id="tema-tarjeta" x1="13%" y1="0%" x2="87%" y2="100%"><stop offset="0" stop-color="#232833" stop-opacity="1"/><stop offset="72%" stop-color="#1C2128" stop-opacity="1"/></linearGradient>
+<radialGradient id="tema-tarjeta-destacada" cx="100%" cy="0%" r="120%"><stop offset="0" stop-color="#33394B" stop-opacity="1"/><stop offset="74%" stop-color="#232833" stop-opacity="1"/><stop offset="1" stop-color="#1C2128" stop-opacity="1"/></radialGradient>
+<linearGradient id="tema-cabecera" x1="0%" y1="0%" x2="100%" y2="25%"><stop offset="0" stop-color="#232833" stop-opacity="1"/><stop offset="70%" stop-color="#1C2128" stop-opacity="1"/></linearGradient>
+<linearGradient id="tema-accion" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0" stop-color="#ACBAFC" stop-opacity="1"/><stop offset="100%" stop-color="#A5B4FC" stop-opacity="1"/></linearGradient>
+<filter id="tema-sombra" x="-30%" y="-50%" width="160%" height="220%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<rect id="fondo-pagina" width="1280" height="800" fill="#161A20"/><g id="tratamiento-fondo" data-name="Cuadrícula y destello del tema" aria-hidden="true"><rect width="1280" height="800" fill="url(#tema-cuadricula)"/><rect width="1280" height="800" fill="url(#tema-destello)"/><rect width="1280" height="800" fill="url(#tema-desvanecido)"/></g>
+
+<g id="cabecera" data-name="Cabecera" role="banner">
+<rect x="0" y="0" width="1280" height="64" fill="url(#tema-cabecera)"/>
+<line x1="0" y1="64" x2="1280" y2="64" stroke="#2A323D" stroke-width="1"/>
+<g id="compartida-logo-19" data-name="FocusStrike, Inicio" data-exempt="logo" data-interactive="link" data-destino="/home/" data-orden-foco="1">
+<rect x="40" y="10" width="142" height="44" fill="none" data-hit="1"/>
+<rect x="40" y="16" width="32" height="32" rx="8" fill="#A5B4FC"/>
+<g transform="translate(46.4 22.4) scale(0.8)" fill="none" stroke="#1E1B4B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 100 18 9 9 0 000-18z"/><path d="M12 8a4 4 0 100 8 4 4 0 000-8z"/><path d="M12 12v.1"/></g>
+<text x="82" y="38.3" font-size="18" fill="#F1F3F7" font-weight="700">FocusStrike</text>
+</g>
+<g id="navegacion-principal" data-name="Navegación principal" role="navigation" aria-label="Principal">
+<g id="compartida-nav-20" data-name="Navegación: Inicio" data-interactive="link" data-destino="/home/" data-orden-foco="2">
+<rect x="240" y="10" width="95.76" height="44" fill="none" data-hit="1"/>
+
+<g transform="translate(252 22) scale(0.83)" fill="none" stroke="#C3CAD6" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/></g>
+<text x="280" y="37.6" font-size="16" fill="#C3CAD6" font-weight="600">Inicio</text>
+</g>
+<g id="compartida-nav-21" data-name="Navegación: Agenda" data-interactive="link" data-destino="/agenda/" data-orden-foco="3">
+<rect x="339.76" y="10" width="110.68" height="44" fill="none" data-hit="1"/>
+<g transform="translate(351.76 22) scale(0.83)" fill="none" stroke="#C3CAD6" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16v14H4z"/><path d="M4 10h16M8 3v4M16 3v4"/></g>
+<text x="379.76" y="37.6" font-size="16" fill="#C3CAD6" font-weight="600">Agenda</text>
+</g>
+<g id="compartida-nav-22" data-name="Navegación: Metas" data-interactive="link" data-destino="/metas/" data-orden-foco="4" aria-current="page">
+<rect x="454.44" y="10" width="101.01" height="44" fill="none" data-hit="1"/><rect x="454.44" y="10" width="101.01" height="44.0" rx="8" fill="#262749"/>
+
+<g transform="translate(466.44 22) scale(0.83)" fill="none" stroke="#A5B4FC" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 100 18 9 9 0 000-18z"/><path d="M12 8a4 4 0 100 8 4 4 0 000-8z"/><path d="M12 12v.1"/></g>
+<text x="494.44" y="37.6" font-size="16" fill="#A5B4FC" font-weight="700">Metas</text>
+</g>
+<g id="compartida-nav-23" data-name="Navegación: Ranking" data-interactive="link" data-destino="/ranking/" data-orden-foco="5">
+<rect x="559.45" y="10" width="115.26" height="44" fill="none" data-hit="1"/>
+<g transform="translate(571.45 22) scale(0.83)" fill="none" stroke="#C3CAD6" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v6a4 4 0 01-8 0z"/><path d="M8 6H4v2a3 3 0 003 3M16 6h4v2a3 3 0 01-3 3"/><path d="M12 14v4M8 20h8"/></g>
+<text x="599.45" y="37.6" font-size="16" fill="#C3CAD6" font-weight="600">Ranking</text>
+</g>
+<g id="compartida-nav-24" data-name="Navegación: Perfil" data-interactive="link" data-destino="/profile/" data-orden-foco="6">
+<rect x="678.71" y="10" width="94.06" height="44" fill="none" data-hit="1"/>
+<g transform="translate(690.71 22) scale(0.83)" fill="none" stroke="#C3CAD6" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a4 4 0 100 8 4 4 0 000-8z"/><path d="M4.5 20a7.5 7.5 0 0115 0"/></g>
+<text x="718.71" y="37.6" font-size="16" fill="#C3CAD6" font-weight="600">Perfil</text>
+</g>
+</g>
+<g id="selector-tema" data-name="Cambiar a tema claro" data-interactive="button" data-orden-foco="7">
+<rect x="1144" y="10" width="44" height="44" rx="8" fill="none" data-hit="1"/>
+<rect x="1144.5" y="10.5" width="43" height="43" rx="8" fill="none" stroke="#8D97A8"/>
+<svg x="1157" y="23" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#F1F3F7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg>
+</g>
+<g id="compartida-avatar-25" data-name="Preferencias de cuenta" data-interactive="link" data-destino="/preferences/" data-orden-foco="8">
+<rect x="1196" y="10" width="44" height="44" fill="none" data-hit="1"/>
+<circle cx="1218" cy="32" r="22" fill="#A5B4FC"/>
+<text x="1218" y="37.6" font-size="16" fill="#1E1B4B" font-weight="700" text-anchor="middle">A</text>
+</g>
+</g>
+<g id="contenido-principal" data-name="Contenido principal (main)" role="main">
+<text x="40" y="125.5" font-size="30" fill="#F1F3F7" font-weight="700">Nueva meta</text>
+<g id="pasos-1" data-name="Pasos del asistente: paso 4 de 6" role="progressbar">
+<circle cx="140" cy="158" r="16" fill="#A5B4FC"/>
+<g transform="translate(131 149) scale(0.75)" fill="none" stroke="#1E1B4B" stroke-width="3.33" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></g>
+<text x="140" y="194" font-size="14" fill="#C3CAD6" text-anchor="middle">Datos</text>
+<line x1="158" y1="158" x2="322" y2="158" stroke="#A5B4FC" stroke-width="2"/>
+<circle cx="340" cy="158" r="16" fill="#A5B4FC"/>
+<g transform="translate(331 149) scale(0.75)" fill="none" stroke="#1E1B4B" stroke-width="3.33" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></g>
+<text x="340" y="194" font-size="14" fill="#C3CAD6" text-anchor="middle">Fechas</text>
+<line x1="358" y1="158" x2="522" y2="158" stroke="#A5B4FC" stroke-width="2"/>
+<circle cx="540" cy="158" r="16" fill="#A5B4FC"/>
+<g transform="translate(531 149) scale(0.75)" fill="none" stroke="#1E1B4B" stroke-width="3.33" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></g>
+<text x="540" y="194" font-size="14" fill="#C3CAD6" text-anchor="middle">Recomendación</text>
+<line x1="558" y1="158" x2="722" y2="158" stroke="#A5B4FC" stroke-width="2"/>
+<circle cx="740" cy="158" r="16" fill="#A5B4FC"/>
+<text x="740" y="163.6" font-size="16" fill="#1E1B4B" font-weight="700" text-anchor="middle">4</text>
+<text x="740" y="194" font-size="14" fill="#F1F3F7" font-weight="700" text-anchor="middle">Desglose</text>
+<line x1="758" y1="158" x2="922" y2="158" stroke="#2A323D" stroke-width="2"/>
+<circle cx="940" cy="158" r="15" fill="#1C2128" stroke="#8D97A8" stroke-width="2"/>
+<text x="940" y="163.6" font-size="16" fill="#C3CAD6" font-weight="600" text-anchor="middle">5</text>
+<text x="940" y="194" font-size="14" fill="#C3CAD6" text-anchor="middle">Submetas</text>
+<line x1="958" y1="158" x2="1122" y2="158" stroke="#2A323D" stroke-width="2"/>
+<circle cx="1140" cy="158" r="15" fill="#1C2128" stroke="#8D97A8" stroke-width="2"/>
+<text x="1140" y="163.6" font-size="16" fill="#C3CAD6" font-weight="600" text-anchor="middle">6</text>
+<text x="1140" y="194" font-size="14" fill="#C3CAD6" text-anchor="middle">Resumen</text>
+</g>
+<text x="40" y="233.4" font-size="14" fill="#C3CAD6">Preparar examen final · 2 días · 26 h</text>
+<g id="tarjeta-2" data-name="Tarjeta">
+<rect x="40.5" y="255.5" width="587" height="234" rx="16" fill="#000000" fill-opacity=".20" filter="url(#tema-sombra)" transform="translate(0 6)"/><rect x="40.5" y="255.5" width="587" height="234" rx="16" fill="url(#tema-tarjeta)" stroke="#2A323D" stroke-width="1"/>
+<text x="64" y="296.3" font-size="18" fill="#F1F3F7" font-weight="600">Desglose por IA</text>
+<g id="insignia-3" data-name="Insignia: Usa un servicio externo">
+<rect x="64" y="313" width="204.65" height="28" rx="14" fill="#23264A"/>
+<g transform="translate(74 319) scale(0.67)" fill="none" stroke="#C7CDFE" stroke-width="2.62" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></g>
+<text x="96" y="331.9" font-size="14" fill="#C7CDFE" font-weight="600">Usa un servicio externo</text>
+</g>
+<text x="64" y="370.6" font-size="16" fill="#F1F3F7">Rápido: la IA reparte las 26 h entre las 2 fechas.</text>
+<text x="64" y="404.4" font-size="14" fill="#C3CAD6">Puede tardar hasta 2 minutos. Mantén esta pantalla abierta.</text>
+<g id="boton-4" data-name="Botón: Elegir desglose por IA" data-interactive="button" data-orden-foco="9">
+<rect x="64" y="422" width="213.16" height="44" fill="none" data-hit="1"/>
+<rect x="64" y="422" width="213.16" height="44" rx="8" fill="url(#tema-accion)"/>
+<text x="170.58" y="449.6" font-size="16" fill="#1E1B4B" font-weight="600" text-anchor="middle">Elegir desglose por IA</text>
+</g>
+</g>
+<g id="tarjeta-5" data-name="Tarjeta">
+<rect x="652.5" y="255.5" width="587" height="234" rx="16" fill="#000000" fill-opacity=".20" filter="url(#tema-sombra)" transform="translate(0 6)"/><rect x="652.5" y="255.5" width="587" height="234" rx="16" fill="url(#tema-tarjeta)" stroke="#2A323D" stroke-width="1"/>
+<text x="676" y="296.3" font-size="18" fill="#F1F3F7" font-weight="600">Desglose manual</text>
+<g id="insignia-6" data-name="Insignia: No usa IA">
+<rect x="676.5" y="313.5" width="107.48" height="27" rx="14" fill="#1C2128" stroke="#2A323D" stroke-width="1"/>
+<g transform="translate(686 319) scale(0.67)" fill="none" stroke="#C3CAD6" stroke-width="2.62" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a4 4 0 100 8 4 4 0 000-8z"/><path d="M4.5 20a7.5 7.5 0 0115 0"/></g>
+<text x="708" y="331.9" font-size="14" fill="#C3CAD6" font-weight="600">No usa IA</text>
+</g>
+<text x="676" y="370.6" font-size="16" fill="#F1F3F7">Tú defines el nombre, la hora y la duración de cada submeta.</text>
+<text x="676" y="404.4" font-size="14" fill="#C3CAD6">Siempre disponible, también si la IA falla.</text>
+<g id="boton-7" data-name="Botón: Elegir desglose manual" data-interactive="button" data-orden-foco="10">
+<rect x="676" y="422" width="223" height="44" fill="none" data-hit="1"/>
+<rect x="677" y="423" width="221" height="42" rx="8" fill="#1C2128" stroke="#A5B4FC" stroke-width="2"/>
+<text x="787.5" y="449.6" font-size="16" fill="#A5B4FC" font-weight="600" text-anchor="middle">Elegir desglose manual</text>
+</g>
+</g>
+<g id="boton-8" data-name="Botón: ‹ Atrás" data-interactive="link" data-orden-foco="11">
+<rect x="40" y="494" width="96.65" height="44" fill="none" data-hit="1"/>
+<text x="40" y="521.6" font-size="16" fill="#A5B4FC" font-weight="600">‹ Atrás</text>
+<line x1="40" y1="524.6" x2="94.38" y2="524.6" stroke="#A5B4FC" stroke-width="1"/>
+</g>
+</g>
+</svg>
